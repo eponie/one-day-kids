@@ -73,6 +73,14 @@ for (let i = 0; i < TOTAL_RUNS; i++) {
   const dayBlueprint = createDayBlueprint(character, rng);
   const story = generateCharacterStory(character, lifeContext, { rng, seenWishIds: [], dayBlueprint });
   const events = matchDailyEvents(character, eventsData, rng, { dayBlueprint, seenEventIds: [] });
+  for (const ev of events) {
+    for (const p of ev.uses_params ?? []) {
+      const val = dayBlueprint.params?.[p];
+      if (val === "" || val === null || val === undefined) {
+        errors.push(`RUN ${i + 1}: event ${ev.id} uses_params "${p}" resolved to empty/null/undefined`);
+      }
+    }
+  }
 
   const lines = [];
   lines.push(`=== RUN ${i + 1}${mx ? ` [${mx.label}]` : ""} (${character.country.iso3}, ${character.age}yo, ${dayBlueprint.flags.day_schedule}) ===`);
