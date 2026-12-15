@@ -353,70 +353,107 @@ export function getLifeBeatForSlot(character, slot, rawCtx, opts = {}) {
         text_zh: `你讀的是下午班，早上還不用去學校！你在家裡先和${ctx.companion.label_zh}一起幫忙或練習，準備午後出門上課。`,
       };
     }
-    const companionPart = sc.is_displaced
-      ? sc.displacement_cause === "cross_border_refugee"
-        ? "你在安置社區裡和同樣新來的夥伴一起出門，練習聽懂當地的路標與語言。"
-        : "你在臨時安置區裡和鄰近的夥伴一起出門，慢慢記住每條巷子的路。"
-      : opts.blueprintSlot?.location === "home"
+
+    const loc = opts.blueprintSlot?.location ?? "home";
+    const displacedNote =
+      sc.is_displaced && loc !== "center"
+        ? sc.displacement_cause === "cross_border_refugee"
+          ? "你在安置社區裡和同樣新來的夥伴一起出門，練習聽懂當地的路標與語言。"
+          : "你在臨時安置區裡和鄰近的夥伴一起出門，慢慢記住每條巷子的路。"
+        : "";
+    const homeSiblingNote =
+      loc === "home" && ctx.companion.has_siblings && !sc.is_displaced
         ? `今天你和${ctx.companion.label_zh}一起準備開始上午的活動。`
         : "";
-    const activityPart =
-      schedule === "shift_school_morning"
-        ? "早上你背起書包出門去上上午班了，路上還能看見其他穿著整齊的同學。"
-        : goingToSchool
-          ? "早上你背起書包出門去上學了，路上還能看見其他穿著整齊的同學。"
-          : schedule === "full_time_work" || labor
-            ? `早上你出門前往「${workPlace}」，開始今天的工作。`
-            : "這段時間你留在家裡幫忙打理家事或自己看書練習。";
-    const marriageNote = sc.early_marriage_pressure
-      ? "聽著親戚最近提起的婚事話題，你更珍惜能專心學習的每一刻。"
-      : "";
+
+    let mainActivity = "這段時間你留在家裡幫忙打理家事或自己看書練習。";
+    switch (schedule) {
+      case "shift_school_morning":
+        mainActivity = "早上你背起書包出門去上上午班了，路上還能看見其他穿著整齊的同學。";
+        break;
+      case "full_day_school":
+      case "school_full_day":
+      case "school_half_day":
+      case "school_plus_work":
+        mainActivity = noSchoolToday
+          ? "今天不用去學校，你留在家裡幫忙打理家事或自己看書練習。"
+          : "早上你背起書包出門去上學了，路上還能看見其他穿著整齊的同學。";
+        break;
+      case "full_time_work":
+        mainActivity = `早上你出門前往「${workPlace}」，開始今天的工作。`;
+        break;
+      case "detention_center":
+      case "detention_center_day":
+        mainActivity = "上午在輔導室與教室裡跟著老師學習基礎知識和生活技能，和同伴一起練習。";
+        break;
+      default:
+        if (loc === "workplace" || labor) {
+          mainActivity = `早上你出門前往「${workPlace}」，開始今天的工作。`;
+        }
+        break;
+    }
+
+    const marriageNote =
+      sc.early_marriage_pressure && inSchool
+        ? "聽著親戚最近提起的婚事話題，你更珍惜能專心學習的每一刻。"
+        : "";
+
     return {
-      icon: goingToSchool ? "🎒" : "🛠️",
+      icon: loc === "school" && !noSchoolToday ? "🎒" : "🛠️",
       title_zh: "上午的生活實景",
-      text_zh: `${companionPart}${activityPart}${marriageNote}`,
+      text_zh: `${displacedNote}${homeSiblingNote}${mainActivity}${marriageNote}`,
     };
   }
 
   if (slot === "noon") {
-    let noonPrayer = "";
-    if (ctx.prayer_rhythm?.id === "muslim") noonPrayer = "遵守清真飲食享用午餐，";
-    else if (ctx.prayer_rhythm?.id === "hindu") noonPrayer = "飯前洗手感謝大地賜予的素食午餐，";
-    else if (ctx.prayer_rhythm?.id === "christian") noonPrayer = "開動前先做個簡短的謝飯禱告，";
-    else if (ctx.prayer_rhythm?.id === "buddhist_other") noonPrayer = "心懷感謝地享用今天的午餐，";
-    if (schedule === "shift_school_afternoon") {
-      return {
-        icon: "🎒",
-        title_zh: "中午的生活實景（準備上學）",
-        text_zh: `中午在家吃飽午飯後，你會背起書包出門去上下午班。${noonPrayer}現在先檢查好書包與水壺。`,
-      };
+    const NOON_PRAYER_MAP = {
+      muslim: "遵守清真飲食享用午餐，",
+      hindu: "飯前洗手感謝大地賜予的素食午餐，",
+      christian: "開動前先做個簡短的謝飯禱告，",
+      buddhist_other: "心懷感謝地享用今天的午餐，",
+    };
+    const noonPrayer = NOON_PRAYER_MAP[ctx.prayer_rhythm?.id] ?? "";
+
+    switch (schedule) {
+      case "shift_school_afternoon":
+        return {
+          icon: "🎒",
+          title_zh: "中午的生活實景（準備上學）",
+          text_zh: `中午在家吃飽午飯後，你會背起書包出門去上下午班。${noonPrayer}現在先檢查好書包與水壺。`,
+        };
+      case "shift_school_morning":
+        return {
+          icon: "🏡",
+          title_zh: "中午的生活實景（上午班放學）",
+          text_zh: `中午鐘聲響起，上午班放學了，你走回家準備吃午飯。${noonPrayer}一邊休息一邊補充體力。`,
+        };
+      case "school_plus_work":
+        return {
+          icon: "🏡",
+          title_zh: "中午的生活實景（放學回家）",
+          text_zh: `中午放學了，你先回到家準備吃午飯。${noonPrayer}${labor ? "吃完後下午還得去幫忙工作。" : "吃完後下午還得幫忙分擔家務。"}`,
+        };
+      default:
+        break;
     }
-    if (schedule === "shift_school_morning") {
-      return {
-        icon: "🏡",
-        title_zh: "中午的生活實景（上午班放學）",
-        text_zh: `中午鐘聲響起，上午班放學了，你走回家準備吃午飯。${noonPrayer}一邊休息一邊補充體力。`,
-      };
-    }
-    if (schedule === "school_plus_work") {
-      return {
-        icon: "🏡",
-        title_zh: "中午的生活實景（放學回家）",
-        text_zh: `中午放學了，你先回到家準備吃午飯。${noonPrayer}${labor ? "吃完後下午還得去幫忙工作。" : "吃完後下午還得幫忙分擔家務。"}`,
-      };
-    }
+
     const loc = opts.blueprintSlot?.location ?? (inSchool ? "school" : "home");
     let lunchPeer = "";
-    if (loc === "school") {
-      lunchPeer = "你在學校和同學一起吃午餐、聊著上午課堂上的趣事。";
-    } else if (loc === "workplace") {
-      lunchPeer = `你在「${workPlace}」旁趁午休短暫吃午飯、補充體力。`;
-    } else if (loc === "center") {
-      lunchPeer = "你在中心食堂安靜地吃午餐、稍作休息。";
-    } else {
-      lunchPeer = ctx.companion.has_siblings
-        ? `你和${ctx.companion.label_zh}在家裡熱好簡單午飯，一邊休息一邊補充體力。`
-        : "你在家裡熱好簡單午飯，一邊休息一邊補充體力。";
+    switch (loc) {
+      case "school":
+        lunchPeer = "你在學校和同學一起吃午餐、聊著上午課堂上的趣事。";
+        break;
+      case "workplace":
+        lunchPeer = `你在「${workPlace}」旁趁午休短暫吃午飯、補充體力。`;
+        break;
+      case "center":
+        lunchPeer = "你在中心食堂安靜地吃午餐、稍作休息。";
+        break;
+      default:
+        lunchPeer = ctx.companion.has_siblings
+          ? `你和${ctx.companion.label_zh}在家裡熱好簡單午飯，一邊休息一邊補充體力。`
+          : "你在家裡熱好簡單午飯，一邊休息一邊補充體力。";
+        break;
     }
     return {
       icon: "🍽️",
@@ -434,67 +471,74 @@ export function getLifeBeatForSlot(character, slot, rawCtx, opts = {}) {
   }
 
   if (slot === "afternoon" || slot === "after_school") {
-    if (schedule === "shift_school_afternoon") {
-      return {
-        icon: "🏫",
-        title_zh: "下午班的上課時光",
-        text_zh: "你來到教室，開始下午班的課程，專心聽講並和同學一起練習今天的新單元！",
-      };
-    }
-    if (schedule === "school_plus_work") {
-      if (labor) {
-        return {
-          icon: "🛠️",
-          title_zh: "下午的工作時間",
-          text_zh: `吃完午飯後，你前往「${workPlace}」開始幫忙工作，接下來要安排午後的 3 個小時。`,
-        };
-      }
-      return {
-        icon: "🧹",
-        title_zh: "下午的家務時間",
-        text_zh: "吃完午飯後，家裡還有不少日常家務等著你分擔，來安排午後的 3 個小時吧。",
-      };
-    }
-    if (schedule === "full_time_work") {
-      return {
-        icon: "🛠️",
-        title_zh: "下午的工作時間",
-        text_zh: `午休過後，你回到「${workPlace}」繼續下午的工作，接下來要安排午後的 3 個小時。`,
-      };
-    }
-    if (schedule === "shift_school_morning") {
-      return {
-        icon: "⏳",
-        title_zh: "上午班放學後的下午",
-        text_zh: `上午班放學後，你回到${ctx.room_desc_zh}附近，安排下午的時間學習或去「${ctx.play_spot_zh}」放鬆！`,
-      };
-    }
     const spec = dws.time_planner_spec;
-    if (spec.mode === "pre_dinner_2h" || schedule === "full_day_school" || schedule === "school_full_day") {
-      const lockNote =
-        spec.locked_hours > 0
-          ? `下午鐘聲響起，你放學回家了。晚餐前共有 2 小時，其中第 1 小時需要先「${ctx.locked_label_zh}」，剩下的時間`
-          : "下午鐘聲響起，你放學回家了。距離晚餐還有 2 小時自由時間，你可以決定";
-      return {
-        icon: "⏳",
-        title_zh: "傍晚前的生活實景",
-        text_zh: `${lockNote}要透過「${ctx.study_tool_zh}」來練習，還是在「${ctx.play_spot_zh}」度過放鬆時光！`,
-      };
-    }
-    const lockNote =
-      spec.locked_hours > 0
-        ? `下午需要先留 ${spec.locked_hours} 小時「${ctx.locked_label_zh}」，剩下的時間`
-        : inSchool
-          ? "半天課放學後，你可以自由決定"
-          : "到了下午，你可以自由決定";
     const marriageNote = sc.early_marriage_pressure
       ? "你心裡默默希望，今天也能多留點時間給自己看書練習。"
       : "";
-    return {
-      icon: "⏳",
-      title_zh: "下午的生活實景",
-      text_zh: `${lockNote}要透過「${ctx.study_tool_zh}」來練習，還是在「${ctx.play_spot_zh}」度過放鬆時光！${marriageNote}`,
-    };
+
+    switch (schedule) {
+      case "shift_school_afternoon":
+        return {
+          icon: "🏫",
+          title_zh: "下午班的上課時光",
+          text_zh: "你來到教室，開始下午班的課程，專心聽講並和同學一起練習今天的新單元！",
+        };
+      case "school_plus_work":
+        return labor
+          ? {
+              icon: "🛠️",
+              title_zh: "下午的工作時間",
+              text_zh: `吃完午飯後，你前往「${workPlace}」開始幫忙工作，接下來要安排午後的 3 個小時。`,
+            }
+          : {
+              icon: "🧹",
+              title_zh: "下午的家務時間",
+              text_zh: "吃完午飯後，家裡還有不少日常家務等著你分擔，來安排午後的 3 個小時吧。",
+            };
+      case "full_time_work":
+        return {
+          icon: "🛠️",
+          title_zh: "下午的工作時間",
+          text_zh: `午休過後，你回到「${workPlace}」繼續下午的工作，接下來要安排午後的 3 個小時。`,
+        };
+      case "shift_school_morning":
+        return {
+          icon: "⏳",
+          title_zh: "上午班放學後的下午",
+          text_zh: `上午班放學後，你回到${ctx.room_desc_zh}附近，安排下午的時間學習或去「${ctx.play_spot_zh}」放鬆！${marriageNote}`,
+        };
+      case "detention_center":
+      case "detention_center_day":
+        return {
+          icon: "⏳",
+          title_zh: "安置中心的下午",
+          text_zh: "下午結束輔導課程後，你可以自由選擇 2 堂中心活動，在閱讀室、手作教室或廣場透透氣。",
+        };
+      case "full_day_school":
+      case "school_full_day": {
+        const lockNote =
+          spec.locked_hours > 0
+            ? `下午鐘聲響起，你放學回家了。晚餐前共有 2 小時，其中第 1 小時需要先「${ctx.locked_label_zh}」，剩下的時間`
+            : "下午鐘聲響起，你放學回家了。距離晚餐還有 2 小時自由時間，你可以決定";
+        return {
+          icon: "⏳",
+          title_zh: "傍晚前的生活實景",
+          text_zh: `${lockNote}要透過「${ctx.study_tool_zh}」來練習，還是在「${ctx.play_spot_zh}」度過放鬆時光！${marriageNote}`,
+        };
+      }
+      case "not_in_school_home":
+      default: {
+        const lockNote =
+          spec.locked_hours > 0
+            ? `下午需要先留 ${spec.locked_hours} 小時「${ctx.locked_label_zh}」，剩下的時間`
+            : "到了下午，你可以自由決定";
+        return {
+          icon: "⏳",
+          title_zh: "下午的生活實景",
+          text_zh: `${lockNote}要透過「${ctx.study_tool_zh}」來練習，還是在「${ctx.play_spot_zh}」度過放鬆時光！${marriageNote}`,
+        };
+      }
+    }
   }
 
   // evening
@@ -506,14 +550,22 @@ export function getLifeBeatForSlot(character, slot, rawCtx, opts = {}) {
       : isLowerTier
         ? "頭頂的省電燈泡"
         : "明亮的電燈與書桌檯燈";
-  const eveningPrefix =
-    schedule === "shift_school_afternoon"
-      ? "傍晚下午班放學了，你背著書包走回到家。"
-      : schedule === "full_time_work"
-        ? `傍晚結束一整天在「${workPlace}」的工作回到家後，天色已經暗下來了。`
-        : schedule === "school_plus_work" && labor
-          ? `傍晚結束在「${workPlace}」的幫忙回到家後，天色已經暗下來了。`
-          : "";
+  let eveningPrefix = "";
+  switch (schedule) {
+    case "shift_school_afternoon":
+      eveningPrefix = "傍晚下午班放學了，你背著書包走回到家。";
+      break;
+    case "full_time_work":
+      eveningPrefix = `傍晚結束一整天在「${workPlace}」的工作回到家後，天色已經暗下來了。`;
+      break;
+    case "school_plus_work":
+      if (labor) {
+        eveningPrefix = `傍晚結束在「${workPlace}」的幫忙回到家後，天色已經暗下來了。`;
+      }
+      break;
+    default:
+      break;
+  }
   const lightPart = `${eveningPrefix}屋裡點起${eveningLight}。`;
   const prayerPart =
     ctx.prayer_rhythm?.id === "muslim" ? `${ctx.prayer_rhythm.meal_or_evening_zh}。` : "";
@@ -525,26 +577,33 @@ export function getLifeBeatForSlot(character, slot, rawCtx, opts = {}) {
   if (!inSchool) {
     eveningNote = eveningNote.replaceAll("功課", "閱讀與生活").replaceAll("聯絡簿", "生活點滴");
   }
-  const specialEvening = sc.is_displaced
+
+  const sleepSpaceFacet = sc.is_displaced
     ? sc.displacement_cause === "disaster_idp"
       ? "夜裡大家在收容所裡互相打氣，期待家園慢慢重建起來。"
       : "夜裡大家在臨時住所裡聊著家鄉的記憶，彼此打氣。"
-    : sc.early_marriage_pressure
-      ? "睡前你在筆記本寫下想繼續讀書的夢想。"
-      : schedule === "full_time_work"
-        ? "工作了一整天回到家，雖然身體有點疲憊，但洗把臉後終於可以好好休息。"
-        : sc.is_orphan
-          ? `睡前在${caregiverClean}陪伴下道聲晚安，心裡感到一份安穩。`
-          : ctx.has_own_room
-            ? "等會兒可以回到自己的小房間整理書桌準備睡覺。"
-            : `睡前大家會一起整理${ctx.room_desc_zh}準備休息。`;
-  const choresEvening = character.child_outcomes?.heavy_chores
-    ? "晚飯後還得幫忙洗碗、收衣服並整理空間，忙完才終於能休息。"
-    : "";
+    : ctx.has_own_room
+      ? "等會兒可以回到自己的小房間整理書桌準備睡覺。"
+      : `睡前大家會一起整理${ctx.room_desc_zh}準備休息。`;
+
+  const traits = [];
+  if (character.child_outcomes?.heavy_chores) {
+    traits.push("晚飯後還得幫忙洗碗、收衣服並整理空間，忙完才終於能休息。");
+  }
+  if (sc.early_marriage_pressure) {
+    traits.push("睡前你在筆記本寫下想繼續讀書的夢想。");
+  }
+  if (sc.is_orphan) {
+    traits.push(`在${caregiverClean}陪伴下道聲晚安，心裡感到一份安穩。`);
+  }
+  if (schedule === "full_time_work") {
+    traits.push("工作了一整天回到家，雖然身體有點疲憊，但洗把臉後終於可以好好休息。");
+  }
+
   return {
     icon: ctx.has_electricity ? "💡" : "🕯️",
     title_zh: "夜晚的生活實景",
-    text_zh: `${lightPart}${prayerPart}${eveningNote}。${choresEvening}${specialEvening}`,
+    text_zh: `${lightPart}${prayerPart}${eveningNote}。${traits.join("")}${sleepSpaceFacet}`,
   };
 }
 
