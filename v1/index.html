@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>世界上的某個 X 歲小孩的一天｜互動文字繪本原型</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Bar -->
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🌍</span>
+        <div>
+          <h1 class="brand-title">世界上的某個小孩的一天</h1>
+          <p class="brand-sub">8–12 歲全球兒童生活互動繪本（純靜態零個資原型）</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="btn-speech-toggle" class="pill-btn" type="button" aria-pressed="false">
+          <span aria-hidden="true">🔇</span> 語音朗讀：關
+        </button>
+        <button id="btn-encyclopedia" class="pill-btn pill-btn-accent" type="button">
+          <span aria-hidden="true">📖</span> 世界生活圖鑑 (<span id="collection-count">0</span>)
+        </button>
+      </div>
+    </header>
+
+    <!-- Loading Banner -->
+    <div id="loading-banner" class="card center-card">
+      <p class="loading-text">正在載入全球 202 個國家與地區的兒童資料與故事庫⋯⋯</p>
+    </div>
+
+    <!-- Screen 1: Start Screen & Tuning Drawer -->
+    <main id="screen-start" class="screen hidden">
+      <section class="card hero-card">
+        <div class="hero-badge">🌍 真實世界數據 × 8–12歲兒童的一天</div>
+        <h2 class="hero-heading">如果今天你出生在世界的另一個角落，會過著怎樣的一天？</h2>
+        <p class="hero-desc">
+          選擇你的年齡後，系統將依照聯合國與世界銀行真實人口比例，為你抽出一位同齡的地球朋友。
+          一起體驗他／她的清晨、上學或工作、午餐、午後與夜晚吧！
+        </p>
+
+        <div class="flow-chips" aria-label="遊戲流程">
+          <span class="flow-chip">🎲 抽角色</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-chip">📖 體驗一天</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-chip">🧭 反思對照</span>
+        </div>
+
+        <div class="age-picker-block">
+          <label class="block-label">1. 選擇主角年齡（歲）</label>
+          <div id="age-selector" class="age-pills" role="radiogroup" aria-label="選擇主角年齡">
+            <button type="button" class="age-pill" data-age="8">8 歲</button>
+            <button type="button" class="age-pill" data-age="9">9 歲</button>
+            <button type="button" class="age-pill active" data-age="10">10 歲</button>
+            <button type="button" class="age-pill" data-age="11">11 歲</button>
+            <button type="button" class="age-pill" data-age="12">12 歲</button>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <button id="btn-draw-character" class="primary-btn" type="button">
+            🎲 開始認識一位世界各地的小孩
+          </button>
+        </div>
+
+        <div id="draw-error-banner" class="draw-error-banner hidden" role="alert"></div>
+
+        <!-- Collapsible Tuning Drawer -->
+        <details class="tuning-drawer">
+          <summary>⚙️ 進階測試／指定條件</summary>
+          <div class="tuning-body">
+            <div class="field-row">
+              <label for="input-include-countries">指定國家 ISO-3（例如：IND, IDN, ETH, JPN, TWN）</label>
+              <input id="input-include-countries" type="text" placeholder="留空則依全球兒童人口比例隨機抽選" />
+              <div class="quick-chips" aria-label="快速測試國家">
+                <button type="button" class="chip-btn" data-iso="TWN">🇹🇼 TWN 台灣</button>
+                <button type="button" class="chip-btn" data-iso="IND">🇮🇳 IND 印度</button>
+                <button type="button" class="chip-btn" data-iso="IDN">🇮🇩 IDN 印尼</button>
+                <button type="button" class="chip-btn" data-iso="ETH">🇪🇹 ETH 衣索比亞</button>
+                <button type="button" class="chip-btn" data-iso="NGA">🇳🇬 NGA 奈及利亞</button>
+                <button type="button" class="chip-btn" data-iso="JPN">🇯🇵 JPN 日本</button>
+                <button type="button" class="chip-btn" data-iso="PER">🇵🇪 PER 秘魯</button>
+                <button type="button" class="chip-btn" data-iso="">清除</button>
+              </div>
+            </div>
+            <div class="field-grid">
+              <div class="field-row">
+                <label for="input-exclude-countries">排除國家 ISO-3（選填，逗號分隔）</label>
+                <input id="input-exclude-countries" type="text" placeholder="例如：USA, CHN" />
+              </div>
+              <div class="field-row">
+                <label for="input-seed">隨機種子 Seed（選填，可重現相同角色）</label>
+                <input id="input-seed" type="text" placeholder="例如：2026-demo" />
+              </div>
+            </div>
+            <div class="field-grid">
+              <div class="field-row">
+                <label for="select-force-household">指定家庭型態（測試用）</label>
+                <select id="select-force-household">
+                  <option value="">依真實機率</option>
+                  <option value="nuclear">核心家庭（nuclear）</option>
+                  <option value="extended">三代同堂／大家庭（extended）</option>
+                  <option value="single_parent">單親家庭（single_parent）</option>
+                  <option value="grandparent_or_kinship">隔代教養／親屬同住（grandparent_or_kinship）</option>
+                  <option value="orphan_or_institutional">安置家園／寄養家庭（orphan_or_institutional）</option>
+                </select>
+              </div>
+              <div class="field-row">
+                <label for="select-force-special">指定特殊處境（測試用）</label>
+                <select id="select-force-special">
+                  <option value="">依真實機率</option>
+                  <option value="is_orphan">失親／孤兒（is_orphan）</option>
+                  <option value="is_displaced">難民／流離失所（is_displaced）</option>
+                  <option value="early_marriage_pressure">12歲女童早婚壓力（early_marriage_pressure）</option>
+                  <option value="in_detention">兒少司法安置（in_detention）</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-grid">
+              <div class="field-row">
+                <label for="select-force-outcome">指定就學／日常狀態（測試用）</label>
+                <select id="select-force-outcome">
+                  <option value="">依真實機率</option>
+                  <option value="not_in_school">未就學（not_in_school）</option>
+                  <option value="child_labor">未就學＋幫忙工作（child_labor）</option>
+                  <option value="heavy_chores">負擔重度家務（heavy_chores）</option>
+                </select>
+              </div>
+              <div class="field-row">
+                <label for="opt-ppp-tier">指定收入等級（PPP Tier）</label>
+                <select id="opt-ppp-tier">
+                  <option value="">不限（依真實機率）</option>
+                  <option value="tier_1">Tier 1 極低收入（&lt; $2.15/日）</option>
+                  <option value="tier_2">Tier 2 低中收入（$2.15–$6.85/日）</option>
+                  <option value="tier_3">Tier 3 中高收入（$6.85–$32/日）</option>
+                  <option value="tier_4">Tier 4 高收入（&gt; $32/日）</option>
+                </select>
+              </div>
+            </div>
+            <div class="cta-row" style="margin-top:6px;">
+              <button id="btn-reset-seen-events" class="chip-btn" type="button">
+                🧹 重置已看過事件紀錄（目前 <span id="seen-events-count">0</span> 筆）
+              </button>
+            </div>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <!-- Screen 2: Persistent Chronological Story Feed -->
+    <main id="screen-story" class="screen hidden">
+      <!-- Sticky Top HUD -->
+      <section class="hud-card card sticky-hud">
+        <div class="hud-top-row">
+          <div id="hud-char-badges" class="tag-row"></div>
+          <button id="btn-hud-redraw" class="pill-btn" type="button">🔄 重抽</button>
+        </div>
+        <div id="slot-stepper" class="slot-stepper" aria-label="今日時段進度"></div>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-head"><span>⚡ 體力</span><strong id="stat-val-energy">3</strong></div>
+            <div id="stat-bar-energy" class="stat-blocks"></div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-head"><span>📚 學習</span><strong id="stat-val-learning">3</strong></div>
+            <div id="stat-bar-learning" class="stat-blocks"></div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-head"><span>💛 心情</span><strong id="stat-val-mood">3</strong></div>
+            <div id="stat-bar-mood" class="stat-blocks"></div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-head"><span>🏡 幫家裡</span><strong id="stat-val-family_help">3</strong></div>
+            <div id="stat-bar-family_help" class="stat-blocks"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Persistent Chronological Cards Container -->
+      <div id="story-feed" class="story-feed"></div>
+    </main>
+  </div>
+
+  <!-- Encyclopedia Modal -->
+  <dialog id="modal-encyclopedia" class="encyclopedia-modal">
+    <div class="modal-head">
+      <h2>📖 我的世界生活圖鑑</h2>
+      <button id="btn-close-encyclopedia" class="pill-btn" type="button">關閉 ✕</button>
+    </div>
+    <p class="modal-sub">
+      你在不同國家探索到的餐點、書包、天氣與生活物件都會保存在這台裝置的瀏覽器裡（零伺服器上傳，完全保護隱私）。
+    </p>
+    <div id="encyclopedia-list" class="encyclopedia-list"></div>
+    <div class="modal-foot">
+      <button id="btn-clear-encyclopedia" class="secondary-btn" type="button">清空本機圖鑑紀錄</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

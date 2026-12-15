@@ -1,0 +1,6153 @@
+{
+  "provenance": {
+    "domain": "economy_ppp_occupation",
+    "generated_at": "2026-12-14T17:09:10Z",
+    "reference_year": 2023,
+    "country_count": 237,
+    "ppp_version": 2017,
+    "ppp_tiers_usd_per_day": {
+      "tier_1": "< 2.15",
+      "tier_2": "2.15 - 6.85",
+      "tier_3": "6.85 - 32.00",
+      "tier_4": "> 32.00"
+    },
+    "sources": [
+      {
+        "name": "World Bank WDI API v2",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/<CODE>?format=json&per_page=20000&date=2018:2024",
+        "indicators": [
+          "SP.URB.TOTL.IN.ZS",
+          "SL.AGR.EMPL.ZS",
+          "SL.IND.EMPL.ZS",
+          "SL.SRV.EMPL.ZS"
+        ],
+        "notes": "Preferred 2023 else latest <= 2024; percentages divided by 100 and employment sectors normalized to 1.0."
+      },
+      {
+        "name": "World Bank PIP API v1",
+        "url": "https://api.worldbank.org/pip/v1/pip",
+        "params": {
+          "country": "all",
+          "year": "all",
+          "povline": [
+            2.15,
+            6.85,
+            32
+          ],
+          "reporting_level": "all",
+          "ppp_version": 2017,
+          "fill_gaps": true
+        },
+        "notes": "Preferred reporting_year 2023 else latest <= 2024 per reporting_level (national, urban, rural); missing urban/rural kept null."
+      }
+    ],
+    "notes": "Raw official data filtered to 237 Master Country Registry ISO3 keys; missing values preserved as null (no sub-region imputation)."
+  },
+  "countries": {
+    "ABW": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.618351,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0048,
+        "tier_2": 0.043,
+        "tier_3": 0.4824,
+        "tier_4": 0.4698
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "AFG": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.254731,
+      "employment_sector": {
+        "agriculture": 0.512913,
+        "industry": 0.192102,
+        "services": 0.294985
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3865,
+        "tier_2": 0.5477,
+        "tier_3": 0.0647,
+        "tier_4": 0.0011
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "AGO": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.698515,
+      "employment_sector": {
+        "agriculture": 0.524067,
+        "industry": 0.07067,
+        "services": 0.405263
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3431,
+        "tier_2": 0.4633,
+        "tier_3": 0.1848,
+        "tier_4": 0.0088
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "AIA": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ALB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.582106,
+      "employment_sector": {
+        "agriculture": 0.320386,
+        "industry": 0.216489,
+        "services": 0.463125
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0962,
+        "tier_3": 0.846,
+        "tier_4": 0.0578
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "AND": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.888202,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0017,
+        "tier_3": 0.1874,
+        "tier_4": 0.8109
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ARE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.856681,
+      "employment_sector": {
+        "agriculture": 0.015161,
+        "industry": 0.307827,
+        "services": 0.677012
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0006,
+        "tier_3": 0.0526,
+        "tier_4": 0.9468
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ARG": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": 2023,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.921945,
+      "employment_sector": {
+        "agriculture": 0.073652,
+        "industry": 0.214115,
+        "services": 0.712233
+      },
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": {
+          "tier_1": 0.005,
+          "tier_2": 0.1285,
+          "tier_3": 0.6573,
+          "tier_4": 0.2092
+        },
+        "rural": null
+      },
+      "gini": null
+    },
+    "ARM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.656957,
+      "employment_sector": {
+        "agriculture": 0.280666,
+        "industry": 0.204688,
+        "services": 0.514646
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0058,
+        "tier_2": 0.514,
+        "tier_3": 0.4755,
+        "tier_4": 0.0047
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ASM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.813722,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0003,
+        "tier_2": 0.0107,
+        "tier_3": 0.5744,
+        "tier_4": 0.4146
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ATG": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.2445,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0143,
+        "tier_2": 0.1165,
+        "tier_3": 0.6412,
+        "tier_4": 0.228
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "AUS": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.874867,
+      "employment_sector": {
+        "agriculture": 0.021497,
+        "industry": 0.196802,
+        "services": 0.781701
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0073,
+        "tier_2": 0.006,
+        "tier_3": 0.1247,
+        "tier_4": 0.862
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "AUT": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.692265,
+      "employment_sector": {
+        "agriculture": 0.031172,
+        "industry": 0.25721,
+        "services": 0.711618
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0052,
+        "tier_2": 0.0046,
+        "tier_3": 0.1196,
+        "tier_4": 0.8706
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "AZE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.585075,
+      "employment_sector": {
+        "agriculture": 0.351386,
+        "industry": 0.154046,
+        "services": 0.494568
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0068,
+        "tier_3": 0.9367,
+        "tier_4": 0.0565
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BDI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.235535,
+      "employment_sector": {
+        "agriculture": 0.855879,
+        "industry": 0.030775,
+        "services": 0.113346
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.6188,
+        "tier_2": 0.349,
+        "tier_3": 0.0319,
+        "tier_4": 0.0003
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BEL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.875515,
+      "employment_sector": {
+        "agriculture": 0.010855,
+        "industry": 0.201484,
+        "services": 0.787661
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0006,
+        "tier_2": 0.0017,
+        "tier_3": 0.1307,
+        "tier_4": 0.867
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BEN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.517458,
+      "employment_sector": {
+        "agriculture": 0.41857,
+        "industry": 0.183031,
+        "services": 0.398399
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1216,
+        "tier_2": 0.6851,
+        "tier_3": 0.1901,
+        "tier_4": 0.0032
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BES": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BFA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.277872,
+      "employment_sector": {
+        "agriculture": 0.526974,
+        "industry": 0.165608,
+        "services": 0.307418
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2511,
+        "tier_2": 0.6297,
+        "tier_3": 0.1164,
+        "tier_4": 0.0028
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BGD": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.321578,
+      "employment_sector": {
+        "agriculture": 0.453663,
+        "industry": 0.176259,
+        "services": 0.370078
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0312,
+        "tier_2": 0.6886,
+        "tier_3": 0.2776,
+        "tier_4": 0.0026
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BGR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.737323,
+      "employment_sector": {
+        "agriculture": 0.062451,
+        "industry": 0.295905,
+        "services": 0.641644
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0076,
+        "tier_2": 0.0316,
+        "tier_3": 0.5634,
+        "tier_4": 0.3974
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BHR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": {
+        "agriculture": 0.00881,
+        "industry": 0.351413,
+        "services": 0.639777
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0002,
+        "tier_2": 0.0047,
+        "tier_3": 0.232,
+        "tier_4": 0.7631
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BHS": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.813214,
+      "employment_sector": {
+        "agriculture": 0.008306,
+        "industry": 0.148871,
+        "services": 0.842823
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0056,
+        "tier_2": 0.0499,
+        "tier_3": 0.5138,
+        "tier_4": 0.4307
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BIH": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.515657,
+      "employment_sector": {
+        "agriculture": 0.175725,
+        "industry": 0.306296,
+        "services": 0.517979
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0011,
+        "tier_2": 0.0624,
+        "tier_3": 0.8413,
+        "tier_4": 0.0952
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BLM": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BLR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.788146,
+      "employment_sector": {
+        "agriculture": 0.101122,
+        "industry": 0.309801,
+        "services": 0.589077
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0065,
+        "tier_3": 0.8823,
+        "tier_4": 0.1112
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BLZ": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.419459,
+      "employment_sector": {
+        "agriculture": 0.168367,
+        "industry": 0.153823,
+        "services": 0.67781
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0048,
+        "tier_2": 0.1798,
+        "tier_3": 0.7061,
+        "tier_4": 0.1093
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BMU": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0008,
+        "tier_3": 0.0464,
+        "tier_4": 0.9528
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BOL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.709151,
+      "employment_sector": {
+        "agriculture": 0.250789,
+        "industry": 0.201135,
+        "services": 0.548076
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.018,
+        "tier_2": 0.1231,
+        "tier_3": 0.6989,
+        "tier_4": 0.16
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BRA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.87616,
+      "employment_sector": {
+        "agriculture": 0.082028,
+        "industry": 0.201716,
+        "services": 0.716256
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0266,
+        "tier_2": 0.1896,
+        "tier_3": 0.6148,
+        "tier_4": 0.169
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BRB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.594236,
+      "employment_sector": {
+        "agriculture": 0.013697,
+        "industry": 0.162315,
+        "services": 0.823988
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.011,
+        "tier_2": 0.0937,
+        "tier_3": 0.7965,
+        "tier_4": 0.0988
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BRN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.748199,
+      "employment_sector": {
+        "agriculture": 0.012713,
+        "industry": 0.2045,
+        "services": 0.782787
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0003,
+        "tier_2": 0.0054,
+        "tier_3": 0.2592,
+        "tier_4": 0.7351
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BTN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.417352,
+      "employment_sector": {
+        "agriculture": 0.438136,
+        "industry": 0.152548,
+        "services": 0.409316
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0689,
+        "tier_3": 0.8707,
+        "tier_4": 0.0604
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "BWA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.670213,
+      "employment_sector": {
+        "agriculture": 0.179989,
+        "industry": 0.157905,
+        "services": 0.662106
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1172,
+        "tier_2": 0.4596,
+        "tier_3": 0.368,
+        "tier_4": 0.0552
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CAF": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.436984,
+      "employment_sector": {
+        "agriculture": 0.658704,
+        "industry": 0.13512,
+        "services": 0.206176
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.6559,
+        "tier_2": 0.3055,
+        "tier_3": 0.0383,
+        "tier_4": 0.0003
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CAN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.825251,
+      "employment_sector": {
+        "agriculture": 0.012715,
+        "industry": 0.192139,
+        "services": 0.795146
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0018,
+        "tier_2": 0.0036,
+        "tier_3": 0.1394,
+        "tier_4": 0.8552
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CHE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.851854,
+      "employment_sector": {
+        "agriculture": 0.022419,
+        "industry": 0.199141,
+        "services": 0.77844
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0005,
+        "tier_2": 0.0026,
+        "tier_3": 0.1049,
+        "tier_4": 0.892
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CHL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.888159,
+      "employment_sector": {
+        "agriculture": 0.062084,
+        "industry": 0.221061,
+        "services": 0.716855
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0046,
+        "tier_2": 0.0447,
+        "tier_3": 0.6973,
+        "tier_4": 0.2534
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CHN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": 2023,
+        "ppp_tier_rural": 2023,
+        "gini": null
+      },
+      "urban_rate": 0.655301,
+      "employment_sector": {
+        "agriculture": 0.228009,
+        "industry": 0.314267,
+        "services": 0.457724
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.1458,
+        "tier_3": 0.7687,
+        "tier_4": 0.0855
+      },
+      "ppp_tier_by_urban": {
+        "urban": {
+          "tier_1": 0.0,
+          "tier_2": 0.1076,
+          "tier_3": 0.7798,
+          "tier_4": 0.1126
+        },
+        "rural": {
+          "tier_1": 0.0,
+          "tier_2": 0.2185,
+          "tier_3": 0.7475,
+          "tier_4": 0.034
+        }
+      },
+      "gini": null
+    },
+    "CIV": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.534075,
+      "employment_sector": {
+        "agriculture": 0.470774,
+        "industry": 0.137922,
+        "services": 0.391304
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0922,
+        "tier_2": 0.666,
+        "tier_3": 0.2378,
+        "tier_4": 0.004
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CMR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.551287,
+      "employment_sector": {
+        "agriculture": 0.429033,
+        "industry": 0.14571,
+        "services": 0.425257
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2265,
+        "tier_2": 0.53,
+        "tier_3": 0.2389,
+        "tier_4": 0.0046
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "COD": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.443755,
+      "employment_sector": {
+        "agriculture": 0.595243,
+        "industry": 0.079775,
+        "services": 0.324982
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.7506,
+        "tier_2": 0.2208,
+        "tier_3": 0.0272,
+        "tier_4": 0.0014
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "COG": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.636627,
+      "employment_sector": {
+        "agriculture": 0.371039,
+        "industry": 0.196307,
+        "services": 0.432654
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.4571,
+        "tier_2": 0.4466,
+        "tier_3": 0.0925,
+        "tier_4": 0.0038
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "COK": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "COL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.782756,
+      "employment_sector": {
+        "agriculture": 0.143965,
+        "industry": 0.199926,
+        "services": 0.656109
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0552,
+        "tier_2": 0.2837,
+        "tier_3": 0.5365,
+        "tier_4": 0.1246
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "COM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.331502,
+      "employment_sector": {
+        "agriculture": 0.346186,
+        "industry": 0.147483,
+        "services": 0.506331
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0115,
+        "tier_2": 0.5497,
+        "tier_3": 0.432,
+        "tier_4": 0.0068
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CPV": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.759064,
+      "employment_sector": {
+        "agriculture": 0.098997,
+        "industry": 0.227161,
+        "services": 0.673842
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0272,
+        "tier_2": 0.398,
+        "tier_3": 0.5322,
+        "tier_4": 0.0426
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CRI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.788819,
+      "employment_sector": {
+        "agriculture": 0.134111,
+        "industry": 0.202061,
+        "services": 0.663828
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0088,
+        "tier_2": 0.1179,
+        "tier_3": 0.6311,
+        "tier_4": 0.2422
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CUB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.77126,
+      "employment_sector": {
+        "agriculture": 0.161388,
+        "industry": 0.170778,
+        "services": 0.667834
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0139,
+        "tier_2": 0.1146,
+        "tier_3": 0.6418,
+        "tier_4": 0.2297
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CUW": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.914081,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0124,
+        "tier_2": 0.1027,
+        "tier_3": 0.6301,
+        "tier_4": 0.2548
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CYM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0006,
+        "tier_2": 0.006,
+        "tier_3": 0.123,
+        "tier_4": 0.8704
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CYP": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.666739,
+      "employment_sector": {
+        "agriculture": 0.024608,
+        "industry": 0.161299,
+        "services": 0.814093
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0006,
+        "tier_3": 0.2146,
+        "tier_4": 0.7848
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "CZE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.727352,
+      "employment_sector": {
+        "agriculture": 0.029076,
+        "industry": 0.365052,
+        "services": 0.605872
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0066,
+        "tier_3": 0.4079,
+        "tier_4": 0.5855
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "DEU": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.819034,
+      "employment_sector": {
+        "agriculture": 0.012117,
+        "industry": 0.263957,
+        "services": 0.723926
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0064,
+        "tier_2": 0.008,
+        "tier_3": 0.146,
+        "tier_4": 0.8396
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "DJI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.728408,
+      "employment_sector": {
+        "agriculture": 0.012384,
+        "industry": 0.063325,
+        "services": 0.924291
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1536,
+        "tier_2": 0.564,
+        "tier_3": 0.2728,
+        "tier_4": 0.0096
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "DMA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.731105,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0505,
+        "tier_2": 0.3053,
+        "tier_3": 0.5697,
+        "tier_4": 0.0745
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "DNK": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.885526,
+      "employment_sector": {
+        "agriculture": 0.020203,
+        "industry": 0.192576,
+        "services": 0.787221
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0034,
+        "tier_2": 0.0027,
+        "tier_3": 0.1021,
+        "tier_4": 0.8918
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "DOM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.723578,
+      "employment_sector": {
+        "agriculture": 0.073857,
+        "industry": 0.191778,
+        "services": 0.734365
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0093,
+        "tier_2": 0.1699,
+        "tier_3": 0.734,
+        "tier_4": 0.0868
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "DZA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.747328,
+      "employment_sector": {
+        "agriculture": 0.098479,
+        "industry": 0.319608,
+        "services": 0.581913
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.2922,
+        "tier_3": 0.6962,
+        "tier_4": 0.0116
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ECU": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.631308,
+      "employment_sector": {
+        "agriculture": 0.299978,
+        "industry": 0.174667,
+        "services": 0.525355
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0378,
+        "tier_2": 0.258,
+        "tier_3": 0.6152,
+        "tier_4": 0.089
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "EGY": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.427098,
+      "employment_sector": {
+        "agriculture": 0.18288,
+        "industry": 0.291994,
+        "services": 0.525126
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.008,
+        "tier_2": 0.6434,
+        "tier_3": 0.3439,
+        "tier_4": 0.0047
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ERI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.346964,
+      "employment_sector": {
+        "agriculture": 0.563554,
+        "industry": 0.126054,
+        "services": 0.310392
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1674,
+        "tier_2": 0.6339,
+        "tier_3": 0.1941,
+        "tier_4": 0.0046
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ESH": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ESP": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.801285,
+      "employment_sector": {
+        "agriculture": 0.034978,
+        "industry": 0.200268,
+        "services": 0.764754
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.007,
+        "tier_2": 0.0126,
+        "tier_3": 0.3006,
+        "tier_4": 0.6798
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "EST": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.70677,
+      "employment_sector": {
+        "agriculture": 0.025943,
+        "industry": 0.273722,
+        "services": 0.700335
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0028,
+        "tier_2": 0.008,
+        "tier_3": 0.447,
+        "tier_4": 0.5422
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ETH": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.230586,
+      "employment_sector": {
+        "agriculture": 0.621745,
+        "industry": 0.063615,
+        "services": 0.31464
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2835,
+        "tier_2": 0.6505,
+        "tier_3": 0.0658,
+        "tier_4": 0.0002
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "FIN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.740063,
+      "employment_sector": {
+        "agriculture": 0.036167,
+        "industry": 0.213672,
+        "services": 0.750161
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0015,
+        "tier_2": 0.0027,
+        "tier_3": 0.1531,
+        "tier_4": 0.8427
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "FJI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.586069,
+      "employment_sector": {
+        "agriculture": 0.367644,
+        "industry": 0.125828,
+        "services": 0.506528
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0098,
+        "tier_2": 0.4884,
+        "tier_3": 0.4962,
+        "tier_4": 0.0056
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "FLK": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "FRA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.787804,
+      "employment_sector": {
+        "agriculture": 0.025055,
+        "industry": 0.192458,
+        "services": 0.782487
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0006,
+        "tier_2": 0.0021,
+        "tier_3": 0.2127,
+        "tier_4": 0.7846
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "FRO": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.391975,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0017,
+        "tier_3": 0.1864,
+        "tier_4": 0.8119
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "FSM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.224334,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.1574,
+        "tier_2": 0.5782,
+        "tier_3": 0.2594,
+        "tier_4": 0.005
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GAB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.916376,
+      "employment_sector": {
+        "agriculture": 0.293151,
+        "industry": 0.182791,
+        "services": 0.524058
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.033,
+        "tier_2": 0.3322,
+        "tier_3": 0.605,
+        "tier_4": 0.0298
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GBR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.831602,
+      "employment_sector": {
+        "agriculture": 0.008767,
+        "industry": 0.159171,
+        "services": 0.832062
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0031,
+        "tier_2": 0.0043,
+        "tier_3": 0.2353,
+        "tier_4": 0.7573
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GEO": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.607523,
+      "employment_sector": {
+        "agriculture": 0.356339,
+        "industry": 0.161028,
+        "services": 0.482633
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.023,
+        "tier_2": 0.3836,
+        "tier_3": 0.577,
+        "tier_4": 0.0164
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GGY": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GHA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.578075,
+      "employment_sector": {
+        "agriculture": 0.360072,
+        "industry": 0.176354,
+        "services": 0.463574
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2203,
+        "tier_2": 0.5224,
+        "tier_3": 0.2517,
+        "tier_4": 0.0056
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GIB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0001,
+        "tier_2": 0.0034,
+        "tier_3": 0.3147,
+        "tier_4": 0.6818
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GIN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.376454,
+      "employment_sector": {
+        "agriculture": 0.490242,
+        "industry": 0.139586,
+        "services": 0.370172
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1106,
+        "tier_2": 0.7222,
+        "tier_3": 0.1671,
+        "tier_4": 0.0001
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GLP": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GMB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.63802,
+      "employment_sector": {
+        "agriculture": 0.290675,
+        "industry": 0.185958,
+        "services": 0.523367
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.147,
+        "tier_2": 0.63,
+        "tier_3": 0.2176,
+        "tier_4": 0.0054
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GNB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.455924,
+      "employment_sector": {
+        "agriculture": 0.622114,
+        "industry": 0.096508,
+        "services": 0.281378
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2424,
+        "tier_2": 0.6428,
+        "tier_3": 0.1146,
+        "tier_4": 0.0002
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GNQ": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.711291,
+      "employment_sector": {
+        "agriculture": 0.554354,
+        "industry": 0.101188,
+        "services": 0.344458
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0408,
+        "tier_2": 0.5041,
+        "tier_3": 0.4417,
+        "tier_4": 0.0134
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GRC": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.787746,
+      "employment_sector": {
+        "agriculture": 0.11476,
+        "industry": 0.159526,
+        "services": 0.725714
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0042,
+        "tier_2": 0.0208,
+        "tier_3": 0.6095,
+        "tier_4": 0.3655
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GRD": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.364621,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0028,
+        "tier_2": 0.1342,
+        "tier_3": 0.6881,
+        "tier_4": 0.1749
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GRL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.880631,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0001,
+        "tier_2": 0.0021,
+        "tier_3": 0.2234,
+        "tier_4": 0.7744
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GTM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.556082,
+      "employment_sector": {
+        "agriculture": 0.298079,
+        "industry": 0.225149,
+        "services": 0.476772
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1089,
+        "tier_2": 0.4701,
+        "tier_3": 0.3974,
+        "tier_4": 0.0236
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GUF": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GUM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.941349,
+      "employment_sector": {
+        "agriculture": 0.016646,
+        "industry": 0.194702,
+        "services": 0.788652
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0002,
+        "tier_2": 0.0072,
+        "tier_3": 0.478,
+        "tier_4": 0.5146
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "GUY": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.264651,
+      "employment_sector": {
+        "agriculture": 0.131731,
+        "industry": 0.283156,
+        "services": 0.585113
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0284,
+        "tier_2": 0.0256,
+        "tier_3": 0.3572,
+        "tier_4": 0.5888
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "HKG": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": {
+        "agriculture": 0.001911,
+        "industry": 0.140266,
+        "services": 0.857823
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0001,
+        "tier_2": 0.002,
+        "tier_3": 0.1143,
+        "tier_4": 0.8836
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "HND": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.583132,
+      "employment_sector": {
+        "agriculture": 0.229822,
+        "industry": 0.21787,
+        "services": 0.552308
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1212,
+        "tier_2": 0.3736,
+        "tier_3": 0.4676,
+        "tier_4": 0.0376
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "HRV": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.572432,
+      "employment_sector": {
+        "agriculture": 0.0466,
+        "industry": 0.274428,
+        "services": 0.678972
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0021,
+        "tier_2": 0.0157,
+        "tier_3": 0.4488,
+        "tier_4": 0.5334
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "HTI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.544497,
+      "employment_sector": {
+        "agriculture": 0.466745,
+        "industry": 0.091131,
+        "services": 0.442124
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3362,
+        "tier_2": 0.5476,
+        "tier_3": 0.1128,
+        "tier_4": 0.0034
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "HUN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.702923,
+      "employment_sector": {
+        "agriculture": 0.044278,
+        "industry": 0.310319,
+        "services": 0.645403
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.005,
+        "tier_2": 0.0253,
+        "tier_3": 0.6503,
+        "tier_4": 0.3194
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "IDN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.581179,
+      "employment_sector": {
+        "agriculture": 0.287792,
+        "industry": 0.219516,
+        "services": 0.492692
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0182,
+        "tier_2": 0.5994,
+        "tier_3": 0.37,
+        "tier_4": 0.0124
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "IMN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.521833,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0004,
+        "tier_2": 0.0152,
+        "tier_3": 0.6654,
+        "tier_4": 0.319
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "IND": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.350677,
+      "employment_sector": {
+        "agriculture": 0.435136,
+        "industry": 0.250292,
+        "services": 0.314572
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.017,
+        "tier_2": 0.7927,
+        "tier_3": 0.1897,
+        "tier_4": 0.0006
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "IRL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.641152,
+      "employment_sector": {
+        "agriculture": 0.046323,
+        "industry": 0.172769,
+        "services": 0.780908
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0007,
+        "tier_2": 0.0013,
+        "tier_3": 0.1559,
+        "tier_4": 0.8421
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "IRN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.76676,
+      "employment_sector": {
+        "agriculture": 0.140725,
+        "industry": 0.35004,
+        "services": 0.509235
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0044,
+        "tier_2": 0.2021,
+        "tier_3": 0.7435,
+        "tier_4": 0.05
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "IRQ": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.698683,
+      "employment_sector": {
+        "agriculture": 0.083606,
+        "industry": 0.266213,
+        "services": 0.650181
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.001,
+        "tier_2": 0.2033,
+        "tier_3": 0.7727,
+        "tier_4": 0.023
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ISL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.941518,
+      "employment_sector": {
+        "agriculture": 0.037767,
+        "industry": 0.182479,
+        "services": 0.779754
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0006,
+        "tier_2": 0.0026,
+        "tier_3": 0.1022,
+        "tier_4": 0.8946
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ISR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.91509,
+      "employment_sector": {
+        "agriculture": 0.008124,
+        "industry": 0.154237,
+        "services": 0.837639
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0026,
+        "tier_2": 0.0325,
+        "tier_3": 0.4389,
+        "tier_4": 0.526
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ITA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.695382,
+      "employment_sector": {
+        "agriculture": 0.035944,
+        "industry": 0.266375,
+        "services": 0.697681
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0086,
+        "tier_2": 0.009,
+        "tier_3": 0.3036,
+        "tier_4": 0.6788
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "JAM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.58451,
+      "employment_sector": {
+        "agriculture": 0.145503,
+        "industry": 0.172436,
+        "services": 0.682061
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.003,
+        "tier_2": 0.119,
+        "tier_3": 0.7016,
+        "tier_4": 0.1764
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "JEY": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "JOR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.926822,
+      "employment_sector": {
+        "agriculture": 0.032786,
+        "industry": 0.163692,
+        "services": 0.803522
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0005,
+        "tier_2": 0.1257,
+        "tier_3": 0.8086,
+        "tier_4": 0.0652
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "JPN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.920827,
+      "employment_sector": {
+        "agriculture": 0.030051,
+        "industry": 0.237088,
+        "services": 0.732861
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0077,
+        "tier_2": 0.0126,
+        "tier_3": 0.2838,
+        "tier_4": 0.6959
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "KAZ": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.617561,
+      "employment_sector": {
+        "agriculture": 0.120248,
+        "industry": 0.198082,
+        "services": 0.68167
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0001,
+        "tier_2": 0.0774,
+        "tier_3": 0.8823,
+        "tier_4": 0.0402
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "KEN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.31633,
+      "employment_sector": {
+        "agriculture": 0.471556,
+        "industry": 0.121596,
+        "services": 0.406848
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3462,
+        "tier_2": 0.5525,
+        "tier_3": 0.0999,
+        "tier_4": 0.0014
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "KGZ": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.347064,
+      "employment_sector": {
+        "agriculture": 0.16771,
+        "industry": 0.260019,
+        "services": 0.572271
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0026,
+        "tier_2": 0.5479,
+        "tier_3": 0.4455,
+        "tier_4": 0.004
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "KHM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.406291,
+      "employment_sector": {
+        "agriculture": 0.353046,
+        "industry": 0.27563,
+        "services": 0.371324
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0574,
+        "tier_2": 0.5213,
+        "tier_3": 0.4099,
+        "tier_4": 0.0114
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "KIR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.615245,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0028,
+        "tier_2": 0.4818,
+        "tier_3": 0.5138,
+        "tier_4": 0.0016
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "KNA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.317008,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0102,
+        "tier_2": 0.0862,
+        "tier_3": 0.6094,
+        "tier_4": 0.2942
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "KOR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.811646,
+      "employment_sector": {
+        "agriculture": 0.053243,
+        "industry": 0.239914,
+        "services": 0.706843
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0004,
+        "tier_2": 0.0028,
+        "tier_3": 0.191,
+        "tier_4": 0.8058
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "KWT": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": {
+        "agriculture": 0.019505,
+        "industry": 0.252041,
+        "services": 0.728454
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0005,
+        "tier_2": 0.0099,
+        "tier_3": 0.3894,
+        "tier_4": 0.6002
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LAO": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.38807,
+      "employment_sector": {
+        "agriculture": 0.693877,
+        "industry": 0.072489,
+        "services": 0.233634
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0366,
+        "tier_2": 0.629,
+        "tier_3": 0.3252,
+        "tier_4": 0.0092
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LBN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.904524,
+      "employment_sector": {
+        "agriculture": 0.03513,
+        "industry": 0.201234,
+        "services": 0.763636
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0032,
+        "tier_2": 0.3074,
+        "tier_3": 0.6591,
+        "tier_4": 0.0303
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LBR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.549979,
+      "employment_sector": {
+        "agriculture": 0.425856,
+        "industry": 0.082014,
+        "services": 0.49213
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2835,
+        "tier_2": 0.6097,
+        "tier_3": 0.1058,
+        "tier_4": 0.001
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LBY": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.878647,
+      "employment_sector": {
+        "agriculture": 0.105958,
+        "industry": 0.182845,
+        "services": 0.711197
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0189,
+        "tier_2": 0.284,
+        "tier_3": 0.6619,
+        "tier_4": 0.0352
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LCA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.290976,
+      "employment_sector": {
+        "agriculture": 0.099292,
+        "industry": 0.15073,
+        "services": 0.749978
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0001,
+        "tier_2": 0.0773,
+        "tier_3": 0.6704,
+        "tier_4": 0.2522
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LIE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.146784,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0005,
+        "tier_2": 0.019,
+        "tier_3": 0.7089,
+        "tier_4": 0.2716
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LKA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.201455,
+      "employment_sector": {
+        "agriculture": 0.26456,
+        "industry": 0.262644,
+        "services": 0.472796
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0152,
+        "tier_2": 0.5337,
+        "tier_3": 0.4325,
+        "tier_4": 0.0186
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LSO": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.426782,
+      "employment_sector": {
+        "agriculture": 0.315399,
+        "industry": 0.329751,
+        "services": 0.35485
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.356,
+        "tier_2": 0.48,
+        "tier_3": 0.161,
+        "tier_4": 0.003
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LTU": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.685755,
+      "employment_sector": {
+        "agriculture": 0.050592,
+        "industry": 0.258085,
+        "services": 0.691323
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0088,
+        "tier_2": 0.0187,
+        "tier_3": 0.4407,
+        "tier_4": 0.5318
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LUX": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.948015,
+      "employment_sector": {
+        "agriculture": 0.009465,
+        "industry": 0.090028,
+        "services": 0.900507
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0004,
+        "tier_2": 0.0012,
+        "tier_3": 0.0624,
+        "tier_4": 0.936
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "LVA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.683586,
+      "employment_sector": {
+        "agriculture": 0.058352,
+        "industry": 0.233245,
+        "services": 0.708403
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0039,
+        "tier_2": 0.0183,
+        "tier_3": 0.5236,
+        "tier_4": 0.4542
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MAC": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": {
+        "agriculture": 0.00389,
+        "industry": 0.113313,
+        "services": 0.882797
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0008,
+        "tier_3": 0.0463,
+        "tier_4": 0.9529
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MAF": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0028,
+        "tier_2": 0.0259,
+        "tier_3": 0.3729,
+        "tier_4": 0.5984
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MAR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.626738,
+      "employment_sector": {
+        "agriculture": 0.290972,
+        "industry": 0.232573,
+        "services": 0.476455
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0092,
+        "tier_2": 0.3575,
+        "tier_3": 0.5906,
+        "tier_4": 0.0427
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MCO": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0016,
+        "tier_3": 0.174,
+        "tier_4": 0.8244
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MDA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.430012,
+      "employment_sector": {
+        "agriculture": 0.511234,
+        "industry": 0.133163,
+        "services": 0.355603
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.1894,
+        "tier_3": 0.7964,
+        "tier_4": 0.0142
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MDG": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.319799,
+      "employment_sector": {
+        "agriculture": 0.698916,
+        "industry": 0.098359,
+        "services": 0.202725
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.5124,
+        "tier_2": 0.4406,
+        "tier_3": 0.047,
+        "tier_4": 0.0
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MDV": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.415097,
+      "employment_sector": {
+        "agriculture": 0.120214,
+        "industry": 0.169472,
+        "services": 0.710314
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.014,
+        "tier_3": 0.8258,
+        "tier_4": 0.1602
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MEX": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.794735,
+      "employment_sector": {
+        "agriculture": 0.119648,
+        "industry": 0.250311,
+        "services": 0.630041
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0092,
+        "tier_2": 0.1746,
+        "tier_3": 0.7062,
+        "tier_4": 0.11
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MHL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.783594,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0081,
+        "tier_2": 0.2929,
+        "tier_3": 0.6652,
+        "tier_4": 0.0338
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MKD": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.622518,
+      "employment_sector": {
+        "agriculture": 0.077708,
+        "industry": 0.310402,
+        "services": 0.61189
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.024,
+        "tier_2": 0.1261,
+        "tier_3": 0.7613,
+        "tier_4": 0.0886
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MLI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.310032,
+      "employment_sector": {
+        "agriculture": 0.638459,
+        "industry": 0.086428,
+        "services": 0.275113
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2014,
+        "tier_2": 0.6528,
+        "tier_3": 0.1449,
+        "tier_4": 0.0009
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MLT": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.956272,
+      "employment_sector": {
+        "agriculture": 0.011104,
+        "industry": 0.180199,
+        "services": 0.808697
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0035,
+        "tier_2": 0.007,
+        "tier_3": 0.19,
+        "tier_4": 0.7995
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MMR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.303821,
+      "employment_sector": {
+        "agriculture": 0.452454,
+        "industry": 0.187442,
+        "services": 0.360104
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0294,
+        "tier_2": 0.7032,
+        "tier_3": 0.2643,
+        "tier_4": 0.0031
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MNE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.654732,
+      "employment_sector": {
+        "agriculture": 0.044593,
+        "industry": 0.184342,
+        "services": 0.771065
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0154,
+        "tier_2": 0.0622,
+        "tier_3": 0.7198,
+        "tier_4": 0.2026
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MNG": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.704464,
+      "employment_sector": {
+        "agriculture": 0.283917,
+        "industry": 0.226332,
+        "services": 0.489751
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0017,
+        "tier_2": 0.1907,
+        "tier_3": 0.7742,
+        "tier_4": 0.0334
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MNP": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.919754,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0001,
+        "tier_2": 0.004,
+        "tier_3": 0.3371,
+        "tier_4": 0.6588
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MOZ": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.35715,
+      "employment_sector": {
+        "agriculture": 0.730512,
+        "industry": 0.064017,
+        "services": 0.205471
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.7224,
+        "tier_2": 0.2318,
+        "tier_3": 0.0439,
+        "tier_4": 0.0019
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MRT": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.597142,
+      "employment_sector": {
+        "agriculture": 0.334051,
+        "industry": 0.148268,
+        "services": 0.517681
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0498,
+        "tier_2": 0.6122,
+        "tier_3": 0.3356,
+        "tier_4": 0.0024
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MSR": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MTQ": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MUS": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.39004,
+      "employment_sector": {
+        "agriculture": 0.050717,
+        "industry": 0.211578,
+        "services": 0.737705
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0012,
+        "tier_2": 0.1303,
+        "tier_3": 0.7871,
+        "tier_4": 0.0814
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MWI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.169749,
+      "employment_sector": {
+        "agriculture": 0.652994,
+        "industry": 0.073287,
+        "services": 0.273719
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.7058,
+        "tier_2": 0.2678,
+        "tier_3": 0.026,
+        "tier_4": 0.0004
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MYS": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.764435,
+      "employment_sector": {
+        "agriculture": 0.097497,
+        "industry": 0.259967,
+        "services": 0.642536
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0159,
+        "tier_3": 0.5541,
+        "tier_4": 0.43
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "MYT": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NAM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.499546,
+      "employment_sector": {
+        "agriculture": 0.229421,
+        "industry": 0.163924,
+        "services": 0.606655
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1572,
+        "tier_2": 0.4174,
+        "tier_3": 0.3517,
+        "tier_4": 0.0737
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NCL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.677515,
+      "employment_sector": {
+        "agriculture": 0.018095,
+        "industry": 0.218814,
+        "services": 0.763091
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0003,
+        "tier_2": 0.0113,
+        "tier_3": 0.5877,
+        "tier_4": 0.4007
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NER": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.177507,
+      "employment_sector": {
+        "agriculture": 0.741908,
+        "industry": 0.092132,
+        "services": 0.16596
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.494,
+        "tier_2": 0.4676,
+        "tier_3": 0.0382,
+        "tier_4": 0.0002
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NGA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.621747,
+      "employment_sector": {
+        "agriculture": 0.347048,
+        "industry": 0.168219,
+        "services": 0.484733
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3785,
+        "tier_2": 0.5672,
+        "tier_3": 0.0539,
+        "tier_4": 0.0004
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NIC": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.591251,
+      "employment_sector": {
+        "agriculture": 0.310025,
+        "industry": 0.169165,
+        "services": 0.52081
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0249,
+        "tier_2": 0.3416,
+        "tier_3": 0.5755,
+        "tier_4": 0.058
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NIU": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NLD": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.953222,
+      "employment_sector": {
+        "agriculture": 0.018127,
+        "industry": 0.143319,
+        "services": 0.838554
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0006,
+        "tier_2": 0.0021,
+        "tier_3": 0.0805,
+        "tier_4": 0.9168
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NOR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.830719,
+      "employment_sector": {
+        "agriculture": 0.023953,
+        "industry": 0.187172,
+        "services": 0.788875
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0015,
+        "tier_2": 0.0016,
+        "tier_3": 0.0663,
+        "tier_4": 0.9306
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NPL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.665433,
+      "employment_sector": {
+        "agriculture": 0.239507,
+        "industry": 0.308488,
+        "services": 0.452005
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0031,
+        "tier_2": 0.4327,
+        "tier_3": 0.5568,
+        "tier_4": 0.0074
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NRU": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.008,
+        "tier_2": 0.529,
+        "tier_3": 0.4539,
+        "tier_4": 0.0091
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "NZL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.838899,
+      "employment_sector": {
+        "agriculture": 0.056113,
+        "industry": 0.205377,
+        "services": 0.73851
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0003,
+        "tier_2": 0.0072,
+        "tier_3": 0.3159,
+        "tier_4": 0.6766
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "OMN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.795703,
+      "employment_sector": {
+        "agriculture": 0.06143,
+        "industry": 0.397192,
+        "services": 0.541378
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0011,
+        "tier_2": 0.0227,
+        "tier_3": 0.5824,
+        "tier_4": 0.3938
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PAK": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.388192,
+      "employment_sector": {
+        "agriculture": 0.36774,
+        "industry": 0.251522,
+        "services": 0.380738
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.089,
+        "tier_2": 0.747,
+        "tier_3": 0.1608,
+        "tier_4": 0.0032
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PAN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.658601,
+      "employment_sector": {
+        "agriculture": 0.147077,
+        "industry": 0.17462,
+        "services": 0.678303
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0129,
+        "tier_2": 0.1165,
+        "tier_3": 0.5792,
+        "tier_4": 0.2914
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PER": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.84781,
+      "employment_sector": {
+        "agriculture": 0.239668,
+        "industry": 0.163581,
+        "services": 0.596751
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0322,
+        "tier_2": 0.2947,
+        "tier_3": 0.6241,
+        "tier_4": 0.049
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PHL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.551243,
+      "employment_sector": {
+        "agriculture": 0.220371,
+        "industry": 0.189439,
+        "services": 0.59019
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0409,
+        "tier_2": 0.6293,
+        "tier_3": 0.323,
+        "tier_4": 0.0068
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PLW": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.791532,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.015,
+        "tier_2": 0.2409,
+        "tier_3": 0.7,
+        "tier_4": 0.0441
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PNG": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.150581,
+      "employment_sector": {
+        "agriculture": 0.380782,
+        "industry": 0.075307,
+        "services": 0.543911
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3404,
+        "tier_2": 0.5297,
+        "tier_3": 0.129,
+        "tier_4": 0.0009
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "POL": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.59886,
+      "employment_sector": {
+        "agriculture": 0.084867,
+        "industry": 0.295363,
+        "services": 0.61977
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0022,
+        "tier_2": 0.0072,
+        "tier_3": 0.4169,
+        "tier_4": 0.5737
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PRI": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.941774,
+      "employment_sector": {
+        "agriculture": 0.012038,
+        "industry": 0.151687,
+        "services": 0.836275
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0046,
+        "tier_2": 0.0409,
+        "tier_3": 0.4718,
+        "tier_4": 0.4827
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PRK": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.635382,
+      "employment_sector": {
+        "agriculture": 0.544932,
+        "industry": 0.226565,
+        "services": 0.228503
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.031,
+        "tier_2": 0.5191,
+        "tier_3": 0.4435,
+        "tier_4": 0.0064
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PRT": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.612049,
+      "employment_sector": {
+        "agriculture": 0.031071,
+        "industry": 0.254766,
+        "services": 0.714163
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0033,
+        "tier_2": 0.0155,
+        "tier_3": 0.5171,
+        "tier_4": 0.4641
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PRY": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.693466,
+      "employment_sector": {
+        "agriculture": 0.171714,
+        "industry": 0.180098,
+        "services": 0.648188
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0112,
+        "tier_2": 0.1642,
+        "tier_3": 0.697,
+        "tier_4": 0.1276
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PSE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2022,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.868577,
+      "employment_sector": {
+        "agriculture": 0.063434,
+        "industry": 0.298801,
+        "services": 0.637765
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0041,
+        "tier_2": 0.2167,
+        "tier_3": 0.7214,
+        "tier_4": 0.0578
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "PYF": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.616967,
+      "employment_sector": {
+        "agriculture": 0.020675,
+        "industry": 0.144774,
+        "services": 0.834551
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0002,
+        "tier_2": 0.0059,
+        "tier_3": 0.4324,
+        "tier_4": 0.5615
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "QAT": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.992835,
+      "employment_sector": {
+        "agriculture": 0.016906,
+        "industry": 0.389613,
+        "services": 0.593481
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0,
+        "tier_3": 0.1171,
+        "tier_4": 0.8829
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "REU": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ROU": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.521646,
+      "employment_sector": {
+        "agriculture": 0.119147,
+        "industry": 0.331647,
+        "services": 0.549206
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0056,
+        "tier_2": 0.0398,
+        "tier_3": 0.602,
+        "tier_4": 0.3526
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "RUS": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.749805,
+      "employment_sector": {
+        "agriculture": 0.054593,
+        "industry": 0.259426,
+        "services": 0.685981
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0008,
+        "tier_2": 0.0072,
+        "tier_3": 0.5588,
+        "tier_4": 0.4332
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "RWA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.288555,
+      "employment_sector": {
+        "agriculture": 0.518691,
+        "industry": 0.142311,
+        "services": 0.338998
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.28,
+        "tier_2": 0.6126,
+        "tier_3": 0.1031,
+        "tier_4": 0.0043
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SAU": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.842962,
+      "employment_sector": {
+        "agriculture": 0.027411,
+        "industry": 0.23057,
+        "services": 0.742019
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0002,
+        "tier_2": 0.0041,
+        "tier_3": 0.2094,
+        "tier_4": 0.7863
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SDN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2022,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.34796,
+      "employment_sector": {
+        "agriculture": 0.39775,
+        "industry": 0.139808,
+        "services": 0.462442
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.4406,
+        "tier_2": 0.5176,
+        "tier_3": 0.0404,
+        "tier_4": 0.0014
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SEN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.546992,
+      "employment_sector": {
+        "agriculture": 0.314643,
+        "industry": 0.222534,
+        "services": 0.462823
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0921,
+        "tier_2": 0.6567,
+        "tier_3": 0.245,
+        "tier_4": 0.0062
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SGP": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": {
+        "agriculture": 0.000796,
+        "industry": 0.138433,
+        "services": 0.860771
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0005,
+        "tier_3": 0.0301,
+        "tier_4": 0.9694
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SHN": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SLB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.300089,
+      "employment_sector": {
+        "agriculture": 0.430379,
+        "industry": 0.077629,
+        "services": 0.491992
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3382,
+        "tier_2": 0.574,
+        "tier_3": 0.0866,
+        "tier_4": 0.0012
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SLE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.448093,
+      "employment_sector": {
+        "agriculture": 0.45556,
+        "industry": 0.112104,
+        "services": 0.432336
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2242,
+        "tier_2": 0.6598,
+        "tier_3": 0.1143,
+        "tier_4": 0.0017
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SLV": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.746081,
+      "employment_sector": {
+        "agriculture": 0.142303,
+        "industry": 0.23302,
+        "services": 0.624677
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.031,
+        "tier_2": 0.217,
+        "tier_3": 0.6854,
+        "tier_4": 0.0666
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SMR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.971317,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0005,
+        "tier_3": 0.0599,
+        "tier_4": 0.9396
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SOM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.540714,
+      "employment_sector": {
+        "agriculture": 0.305261,
+        "industry": 0.176952,
+        "services": 0.517787
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.5304,
+        "tier_2": 0.4241,
+        "tier_3": 0.0445,
+        "tier_4": 0.001
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SPM": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SRB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.621435,
+      "employment_sector": {
+        "agriculture": 0.184539,
+        "industry": 0.276231,
+        "services": 0.53923
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0075,
+        "tier_2": 0.0641,
+        "tier_3": 0.7625,
+        "tier_4": 0.1659
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SSD": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.210738,
+      "employment_sector": {
+        "agriculture": 0.637605,
+        "industry": 0.01672,
+        "services": 0.345675
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.7448,
+        "tier_2": 0.2358,
+        "tier_3": 0.019,
+        "tier_4": 0.0004
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "STP": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.686044,
+      "employment_sector": {
+        "agriculture": 0.124807,
+        "industry": 0.225889,
+        "services": 0.649304
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1548,
+        "tier_2": 0.6402,
+        "tier_3": 0.198,
+        "tier_4": 0.007
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SUR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.657562,
+      "employment_sector": {
+        "agriculture": 0.072091,
+        "industry": 0.261491,
+        "services": 0.666418
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0108,
+        "tier_2": 0.1637,
+        "tier_3": 0.7366,
+        "tier_4": 0.0889
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SVK": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.531908,
+      "employment_sector": {
+        "agriculture": 0.031235,
+        "industry": 0.346834,
+        "services": 0.621931
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0027,
+        "tier_2": 0.0326,
+        "tier_3": 0.8223,
+        "tier_4": 0.1424
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SVN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.555379,
+      "employment_sector": {
+        "agriculture": 0.040242,
+        "industry": 0.321155,
+        "services": 0.638603
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0007,
+        "tier_3": 0.2131,
+        "tier_4": 0.7862
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SWE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.886312,
+      "employment_sector": {
+        "agriculture": 0.017688,
+        "industry": 0.172817,
+        "services": 0.809495
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.007,
+        "tier_2": 0.006,
+        "tier_3": 0.1674,
+        "tier_4": 0.8196
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SWZ": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.258082,
+      "employment_sector": {
+        "agriculture": 0.15246,
+        "industry": 0.260967,
+        "services": 0.586573
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3328,
+        "tier_2": 0.4368,
+        "tier_3": 0.2102,
+        "tier_4": 0.0202
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SXM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 1.0,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0037,
+        "tier_2": 0.033,
+        "tier_3": 0.4251,
+        "tier_4": 0.5382
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SYC": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.450971,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0064,
+        "tier_2": 0.0714,
+        "tier_3": 0.7856,
+        "tier_4": 0.1366
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "SYR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.721674,
+      "employment_sector": {
+        "agriculture": 0.165693,
+        "industry": 0.257531,
+        "services": 0.576776
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2908,
+        "tier_2": 0.683,
+        "tier_3": 0.0262,
+        "tier_4": 0.0
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TCA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.939325,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0022,
+        "tier_2": 0.02,
+        "tier_3": 0.3163,
+        "tier_4": 0.6615
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TCD": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.263305,
+      "employment_sector": {
+        "agriculture": 0.719285,
+        "industry": 0.086291,
+        "services": 0.194424
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3114,
+        "tier_2": 0.5773,
+        "tier_3": 0.1105,
+        "tier_4": 0.0008
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TGO": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.432497,
+      "employment_sector": {
+        "agriculture": 0.388057,
+        "industry": 0.181832,
+        "services": 0.430111
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2495,
+        "tier_2": 0.6071,
+        "tier_3": 0.141,
+        "tier_4": 0.0024
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "THA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.609342,
+      "employment_sector": {
+        "agriculture": 0.302204,
+        "industry": 0.219242,
+        "services": 0.478554
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0826,
+        "tier_3": 0.8244,
+        "tier_4": 0.093
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TJK": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.26189,
+      "employment_sector": {
+        "agriculture": 0.450625,
+        "industry": 0.168134,
+        "services": 0.381241
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0264,
+        "tier_2": 0.4511,
+        "tier_3": 0.5089,
+        "tier_4": 0.0136
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TKL": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TKM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.470679,
+      "employment_sector": {
+        "agriculture": 0.222639,
+        "industry": 0.290743,
+        "services": 0.486618
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0407,
+        "tier_2": 0.4857,
+        "tier_3": 0.4512,
+        "tier_4": 0.0224
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TLS": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.285955,
+      "employment_sector": {
+        "agriculture": 0.483872,
+        "industry": 0.031015,
+        "services": 0.485113
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.2422,
+        "tier_2": 0.7037,
+        "tier_3": 0.0537,
+        "tier_4": 0.0004
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TON": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.211479,
+      "employment_sector": {
+        "agriculture": 0.247807,
+        "industry": 0.230379,
+        "services": 0.521814
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.1705,
+        "tier_3": 0.8149,
+        "tier_4": 0.0146
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TTO": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.539537,
+      "employment_sector": {
+        "agriculture": 0.046236,
+        "industry": 0.248002,
+        "services": 0.705762
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.056,
+        "tier_3": 0.607,
+        "tier_4": 0.337
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TUN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.700267,
+      "employment_sector": {
+        "agriculture": 0.128477,
+        "industry": 0.333169,
+        "services": 0.538354
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0022,
+        "tier_2": 0.1542,
+        "tier_3": 0.7951,
+        "tier_4": 0.0485
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TUR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.890218,
+      "employment_sector": {
+        "agriculture": 0.146427,
+        "industry": 0.275933,
+        "services": 0.57764
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0005,
+        "tier_2": 0.02,
+        "tier_3": 0.5477,
+        "tier_4": 0.4318
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TUV": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.640117,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0014,
+        "tier_2": 0.3279,
+        "tier_3": 0.631,
+        "tier_4": 0.0397
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TWN": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0,
+        "tier_2": 0.0018,
+        "tier_3": 0.2668,
+        "tier_4": 0.7314
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "TZA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.354748,
+      "employment_sector": {
+        "agriculture": 0.651617,
+        "industry": 0.080445,
+        "services": 0.267938
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.4184,
+        "tier_2": 0.4966,
+        "tier_3": 0.083,
+        "tier_4": 0.002
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "UGA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.306059,
+      "employment_sector": {
+        "agriculture": 0.658927,
+        "industry": 0.07184,
+        "services": 0.269233
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3608,
+        "tier_2": 0.5414,
+        "tier_3": 0.0968,
+        "tier_4": 0.001
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "UKR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2021,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.694754,
+      "employment_sector": {
+        "agriculture": 0.141162,
+        "industry": 0.252186,
+        "services": 0.606652
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0003,
+        "tier_2": 0.0839,
+        "tier_3": 0.8892,
+        "tier_4": 0.0266
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "URY": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.95544,
+      "employment_sector": {
+        "agriculture": 0.085664,
+        "industry": 0.187932,
+        "services": 0.726404
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0011,
+        "tier_2": 0.0655,
+        "tier_3": 0.6534,
+        "tier_4": 0.28
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "USA": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.800716,
+      "employment_sector": {
+        "agriculture": 0.015696,
+        "industry": 0.193357,
+        "services": 0.790947
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0112,
+        "tier_2": 0.0074,
+        "tier_3": 0.1728,
+        "tier_4": 0.8086
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "UZB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.509965,
+      "employment_sector": {
+        "agriculture": 0.261279,
+        "industry": 0.241342,
+        "services": 0.497379
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0213,
+        "tier_2": 0.1125,
+        "tier_3": 0.7708,
+        "tier_4": 0.0954
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "VAT": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "VCT": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.47717,
+      "employment_sector": {
+        "agriculture": 0.096249,
+        "industry": 0.210025,
+        "services": 0.693726
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0382,
+        "tier_2": 0.2539,
+        "tier_3": 0.6107,
+        "tier_4": 0.0972
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "VEN": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.892496,
+      "employment_sector": {
+        "agriculture": 0.091809,
+        "industry": 0.173277,
+        "services": 0.734914
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0246,
+        "tier_2": 0.1845,
+        "tier_3": 0.6483,
+        "tier_4": 0.1426
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "VGB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.556408,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0072,
+        "tier_2": 0.063,
+        "tier_3": 0.562,
+        "tier_4": 0.3678
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "VIR": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.952741,
+      "employment_sector": {
+        "agriculture": 0.016733,
+        "industry": 0.171055,
+        "services": 0.812212
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0029,
+        "tier_2": 0.0262,
+        "tier_3": 0.376,
+        "tier_4": 0.5949
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "VNM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.381299,
+      "employment_sector": {
+        "agriculture": 0.269827,
+        "industry": 0.334679,
+        "services": 0.395494
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0088,
+        "tier_2": 0.1747,
+        "tier_3": 0.7604,
+        "tier_4": 0.0561
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "VUT": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.222652,
+      "employment_sector": {
+        "agriculture": 0.446287,
+        "industry": 0.105694,
+        "services": 0.448019
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.1172,
+        "tier_2": 0.6748,
+        "tier_3": 0.207,
+        "tier_4": 0.001
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "WLF": {
+      "source_years": {
+        "urban_rate": null,
+        "employment_sector": null,
+        "ppp_tier_national": null,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": null,
+      "employment_sector": null,
+      "ppp_tier_national": null,
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "WSM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.175013,
+      "employment_sector": {
+        "agriculture": 0.291876,
+        "industry": 0.141807,
+        "services": 0.566317
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.006,
+        "tier_2": 0.345,
+        "tier_3": 0.6091,
+        "tier_4": 0.0399
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "XKX": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": null,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.491106,
+      "employment_sector": null,
+      "ppp_tier_national": {
+        "tier_1": 0.0661,
+        "tier_2": 0.2009,
+        "tier_3": 0.6898,
+        "tier_4": 0.0432
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "YEM": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.365708,
+      "employment_sector": {
+        "agriculture": 0.319626,
+        "industry": 0.11613,
+        "services": 0.564244
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.5646,
+        "tier_2": 0.3948,
+        "tier_3": 0.04,
+        "tier_4": 0.0006
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ZAF": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.635824,
+      "employment_sector": {
+        "agriculture": 0.054973,
+        "industry": 0.205774,
+        "services": 0.739253
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.0853,
+        "tier_2": 0.4462,
+        "tier_3": 0.3863,
+        "tier_4": 0.0822
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ZMB": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.450286,
+      "employment_sector": {
+        "agriculture": 0.559689,
+        "industry": 0.099236,
+        "services": 0.341075
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.637,
+        "tier_2": 0.2926,
+        "tier_3": 0.069,
+        "tier_4": 0.0014
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    },
+    "ZWE": {
+      "source_years": {
+        "urban_rate": 2023,
+        "employment_sector": 2023,
+        "ppp_tier_national": 2023,
+        "ppp_tier_urban": null,
+        "ppp_tier_rural": null,
+        "gini": null
+      },
+      "urban_rate": 0.392919,
+      "employment_sector": {
+        "agriculture": 0.554494,
+        "industry": 0.113922,
+        "services": 0.331584
+      },
+      "ppp_tier_national": {
+        "tier_1": 0.3804,
+        "tier_2": 0.4642,
+        "tier_3": 0.144,
+        "tier_4": 0.0114
+      },
+      "ppp_tier_by_urban": {
+        "urban": null,
+        "rural": null
+      },
+      "gini": null
+    }
+  }
+}

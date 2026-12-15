@@ -1,0 +1,4536 @@
+{
+  "provenance": {
+    "domain": "demographics",
+    "generated_at": "2026-12-14T17:03:17Z",
+    "reference_year": 2023,
+    "country_count": 237,
+    "global_children_8_to_12_total": 687828990,
+    "climate_geo_tag_enum": [
+      "tropical_wet",
+      "tropical_dry",
+      "arid",
+      "temperate",
+      "mediterranean",
+      "continental_cold",
+      "highland"
+    ],
+    "sources": [
+      {
+        "name": "UN World Population Prospects 2024 - Population on 1 January by single age and sex (Medium)",
+        "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Population1JanuaryBySingleAgeSex_Medium_1950-2023.csv.gz",
+        "notes": "Filtered Time == 2023, Variant == Medium, AgeGrp in {8, 9, 10, 11, 12}; values multiplied by 1000."
+      },
+      {
+        "name": "UN World Population Prospects 2024 - Demographic Indicators (Medium)",
+        "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+        "notes": "Filtered Time == 2023, Variant == Medium; extracted TFR, TPopulation1July (* 1000), and UN M49 sub-region."
+      }
+    ],
+    "notes": "Master Country Registry keyed by uppercase ISO-3166-1 alpha-3. Includes all 237 countries/territories with non-empty ISO3_code in UN WPP 2024; regional aggregates excluded."
+  },
+  "countries": {
+    "ABW": {
+      "iso3": "ABW",
+      "name_en": "Aruba",
+      "name_zh": "阿魯巴",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 6869,
+      "pop_8_to_12_male": 3502,
+      "pop_8_to_12_female": 3367,
+      "global_weight": 9.9865e-06,
+      "sex_ratio_male": 0.509827,
+      "tfr_2023": 1.6023,
+      "total_pop_2023": 107939
+    },
+    "AFG": {
+      "iso3": "AFG",
+      "name_en": "Afghanistan",
+      "name_zh": "阿富汗",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 5507197,
+      "pop_8_to_12_male": 2818928,
+      "pop_8_to_12_female": 2688269,
+      "global_weight": 0.0080066369,
+      "sex_ratio_male": 0.511863,
+      "tfr_2023": 4.8403,
+      "total_pop_2023": 41454761
+    },
+    "AGO": {
+      "iso3": "AGO",
+      "name_en": "Angola",
+      "name_zh": "安哥拉",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4944856,
+      "pop_8_to_12_male": 2479969,
+      "pop_8_to_12_female": 2464887,
+      "global_weight": 0.0071890776,
+      "sex_ratio_male": 0.501525,
+      "tfr_2023": 5.1239,
+      "total_pop_2023": 36749906
+    },
+    "AIA": {
+      "iso3": "AIA",
+      "name_en": "Anguilla",
+      "name_zh": "安圭拉",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 941,
+      "pop_8_to_12_male": 472,
+      "pop_8_to_12_female": 469,
+      "global_weight": 1.3681e-06,
+      "sex_ratio_male": 0.501594,
+      "tfr_2023": 1.3644,
+      "total_pop_2023": 14410
+    },
+    "ALB": {
+      "iso3": "ALB",
+      "name_en": "Albania",
+      "name_zh": "阿爾巴尼亞",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 173457,
+      "pop_8_to_12_male": 90678,
+      "pop_8_to_12_female": 82779,
+      "global_weight": 0.0002521804,
+      "sex_ratio_male": 0.522769,
+      "tfr_2023": 1.3479,
+      "total_pop_2023": 2811655
+    },
+    "AND": {
+      "iso3": "AND",
+      "name_en": "Andorra",
+      "name_zh": "安道爾",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3855,
+      "pop_8_to_12_male": 1940,
+      "pop_8_to_12_female": 1915,
+      "global_weight": 5.6046e-06,
+      "sex_ratio_male": 0.503243,
+      "tfr_2023": 1.0815,
+      "total_pop_2023": 80856
+    },
+    "ARE": {
+      "iso3": "ARE",
+      "name_en": "United Arab Emirates",
+      "name_zh": "阿拉伯聯合大公國",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 592748,
+      "pop_8_to_12_male": 299590,
+      "pop_8_to_12_female": 293158,
+      "global_weight": 0.0008617665,
+      "sex_ratio_male": 0.505426,
+      "tfr_2023": 1.2,
+      "total_pop_2023": 10642081
+    },
+    "ARG": {
+      "iso3": "ARG",
+      "name_en": "Argentina",
+      "name_zh": "阿根廷",
+      "sub_region": "South America",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3724787,
+      "pop_8_to_12_male": 1915261,
+      "pop_8_to_12_female": 1809526,
+      "global_weight": 0.0054152806,
+      "sex_ratio_male": 0.514193,
+      "tfr_2023": 1.5,
+      "total_pop_2023": 45538401
+    },
+    "ARM": {
+      "iso3": "ARM",
+      "name_en": "Armenia",
+      "name_zh": "亞美尼亞",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 202823,
+      "pop_8_to_12_male": 105920,
+      "pop_8_to_12_female": 96903,
+      "global_weight": 0.0002948742,
+      "sex_ratio_male": 0.522229,
+      "tfr_2023": 1.714,
+      "total_pop_2023": 2943393
+    },
+    "ASM": {
+      "iso3": "ASM",
+      "name_en": "American Samoa",
+      "name_zh": "美屬薩摩亞",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4680,
+      "pop_8_to_12_male": 2368,
+      "pop_8_to_12_female": 2312,
+      "global_weight": 6.804e-06,
+      "sex_ratio_male": 0.505983,
+      "tfr_2023": 2.2859,
+      "total_pop_2023": 47521
+    },
+    "ATG": {
+      "iso3": "ATG",
+      "name_en": "Antigua and Barbuda",
+      "name_zh": "安地卡及巴布達",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 5808,
+      "pop_8_to_12_male": 2947,
+      "pop_8_to_12_female": 2861,
+      "global_weight": 8.444e-06,
+      "sex_ratio_male": 0.507404,
+      "tfr_2023": 1.5783,
+      "total_pop_2023": 93316
+    },
+    "AUS": {
+      "iso3": "AUS",
+      "name_en": "Australia",
+      "name_zh": "澳洲",
+      "sub_region": "Australia/New Zealand",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1638015,
+      "pop_8_to_12_male": 841697,
+      "pop_8_to_12_female": 796318,
+      "global_weight": 0.0023814277,
+      "sex_ratio_male": 0.513852,
+      "tfr_2023": 1.638,
+      "total_pop_2023": 26451124
+    },
+    "AUT": {
+      "iso3": "AUT",
+      "name_en": "Austria",
+      "name_zh": "奧地利",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 434529,
+      "pop_8_to_12_male": 223966,
+      "pop_8_to_12_female": 210563,
+      "global_weight": 0.0006317399,
+      "sex_ratio_male": 0.515422,
+      "tfr_2023": 1.3175,
+      "total_pop_2023": 9130429
+    },
+    "AZE": {
+      "iso3": "AZE",
+      "name_en": "Azerbaijan",
+      "name_zh": "亞塞拜然",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 861111,
+      "pop_8_to_12_male": 453020,
+      "pop_8_to_12_female": 408091,
+      "global_weight": 0.001251926,
+      "sex_ratio_male": 0.526088,
+      "tfr_2023": 1.6705,
+      "total_pop_2023": 10318207
+    },
+    "BDI": {
+      "iso3": "BDI",
+      "name_en": "Burundi",
+      "name_zh": "蒲隆地",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2032209,
+      "pop_8_to_12_male": 1019849,
+      "pop_8_to_12_female": 1012360,
+      "global_weight": 0.0029545265,
+      "sex_ratio_male": 0.501843,
+      "tfr_2023": 4.8784,
+      "total_pop_2023": 13689450
+    },
+    "BEL": {
+      "iso3": "BEL",
+      "name_en": "Belgium",
+      "name_zh": "比利時",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 675711,
+      "pop_8_to_12_male": 345603,
+      "pop_8_to_12_female": 330108,
+      "global_weight": 0.0009823823,
+      "sex_ratio_male": 0.511466,
+      "tfr_2023": 1.3795,
+      "total_pop_2023": 11712893
+    },
+    "BEN": {
+      "iso3": "BEN",
+      "name_en": "Benin",
+      "name_zh": "貝南",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1815753,
+      "pop_8_to_12_male": 919942,
+      "pop_8_to_12_female": 895811,
+      "global_weight": 0.002639832,
+      "sex_ratio_male": 0.506645,
+      "tfr_2023": 4.5564,
+      "total_pop_2023": 14111034
+    },
+    "BES": {
+      "iso3": "BES",
+      "name_en": "Bonaire, Sint Eustatius and Saba",
+      "name_zh": "荷屬加勒比區",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1691,
+      "pop_8_to_12_male": 870,
+      "pop_8_to_12_female": 821,
+      "global_weight": 2.4585e-06,
+      "sex_ratio_male": 0.514488,
+      "tfr_2023": 1.4732,
+      "total_pop_2023": 29898
+    },
+    "BFA": {
+      "iso3": "BFA",
+      "name_en": "Burkina Faso",
+      "name_zh": "布吉納法索",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3178481,
+      "pop_8_to_12_male": 1613507,
+      "pop_8_to_12_female": 1564974,
+      "global_weight": 0.0046210338,
+      "sex_ratio_male": 0.507635,
+      "tfr_2023": 4.1857,
+      "total_pop_2023": 23025776
+    },
+    "BGD": {
+      "iso3": "BGD",
+      "name_en": "Bangladesh",
+      "name_zh": "孟加拉",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 16102878,
+      "pop_8_to_12_male": 8409729,
+      "pop_8_to_12_female": 7693149,
+      "global_weight": 0.023411165,
+      "sex_ratio_male": 0.52225,
+      "tfr_2023": 2.163,
+      "total_pop_2023": 171466990
+    },
+    "BGR": {
+      "iso3": "BGR",
+      "name_en": "Bulgaria",
+      "name_zh": "保加利亞",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 341400,
+      "pop_8_to_12_male": 175520,
+      "pop_8_to_12_female": 165880,
+      "global_weight": 0.0004963443,
+      "sex_ratio_male": 0.514118,
+      "tfr_2023": 1.7494,
+      "total_pop_2023": 6795803
+    },
+    "BHR": {
+      "iso3": "BHR",
+      "name_en": "Bahrain",
+      "name_zh": "巴林",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 102169,
+      "pop_8_to_12_male": 52381,
+      "pop_8_to_12_female": 49788,
+      "global_weight": 0.0001485384,
+      "sex_ratio_male": 0.51269,
+      "tfr_2023": 1.8235,
+      "total_pop_2023": 1569666
+    },
+    "BHS": {
+      "iso3": "BHS",
+      "name_en": "Bahamas",
+      "name_zh": "巴哈馬",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 26485,
+      "pop_8_to_12_male": 13392,
+      "pop_8_to_12_female": 13093,
+      "global_weight": 3.85052e-05,
+      "sex_ratio_male": 0.505645,
+      "tfr_2023": 1.3728,
+      "total_pop_2023": 399440
+    },
+    "BIH": {
+      "iso3": "BIH",
+      "name_en": "Bosnia and Herzegovina",
+      "name_zh": "波士尼亞與赫塞哥維納",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 145438,
+      "pop_8_to_12_male": 75343,
+      "pop_8_to_12_female": 70095,
+      "global_weight": 0.000211445,
+      "sex_ratio_male": 0.518042,
+      "tfr_2023": 1.4855,
+      "total_pop_2023": 3185073
+    },
+    "BLM": {
+      "iso3": "BLM",
+      "name_en": "Saint Barthélemy",
+      "name_zh": "聖巴瑟米",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 786,
+      "pop_8_to_12_male": 394,
+      "pop_8_to_12_female": 392,
+      "global_weight": 1.1427e-06,
+      "sex_ratio_male": 0.501272,
+      "tfr_2023": 0.8007,
+      "total_pop_2023": 11085
+    },
+    "BLR": {
+      "iso3": "BLR",
+      "name_en": "Belarus",
+      "name_zh": "白俄羅斯",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 572419,
+      "pop_8_to_12_male": 294765,
+      "pop_8_to_12_female": 277654,
+      "global_weight": 0.0008322112,
+      "sex_ratio_male": 0.514946,
+      "tfr_2023": 1.2076,
+      "total_pop_2023": 9115680
+    },
+    "BLZ": {
+      "iso3": "BLZ",
+      "name_en": "Belize",
+      "name_zh": "貝里斯",
+      "sub_region": "Central America",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 36589,
+      "pop_8_to_12_male": 18718,
+      "pop_8_to_12_female": 17871,
+      "global_weight": 5.31949e-05,
+      "sex_ratio_male": 0.511575,
+      "tfr_2023": 2.0072,
+      "total_pop_2023": 411106
+    },
+    "BMU": {
+      "iso3": "BMU",
+      "name_en": "Bermuda",
+      "name_zh": "百慕達",
+      "sub_region": "Northern America",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3152,
+      "pop_8_to_12_male": 1605,
+      "pop_8_to_12_female": 1547,
+      "global_weight": 4.5825e-06,
+      "sex_ratio_male": 0.509201,
+      "tfr_2023": 1.4011,
+      "total_pop_2023": 64698
+    },
+    "BOL": {
+      "iso3": "BOL",
+      "name_en": "Bolivia (Plurinational State of)",
+      "name_zh": "玻利維亞",
+      "sub_region": "South America",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1218492,
+      "pop_8_to_12_male": 619650,
+      "pop_8_to_12_female": 598842,
+      "global_weight": 0.0017715043,
+      "sex_ratio_male": 0.508538,
+      "tfr_2023": 2.547,
+      "total_pop_2023": 12244160
+    },
+    "BRA": {
+      "iso3": "BRA",
+      "name_en": "Brazil",
+      "name_zh": "巴西",
+      "sub_region": "South America",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 14408628,
+      "pop_8_to_12_male": 7348322,
+      "pop_8_to_12_female": 7060306,
+      "global_weight": 0.0209479801,
+      "sex_ratio_male": 0.509995,
+      "tfr_2023": 1.6191,
+      "total_pop_2023": 211140729
+    },
+    "BRB": {
+      "iso3": "BRB",
+      "name_en": "Barbados",
+      "name_zh": "巴貝多",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 16708,
+      "pop_8_to_12_male": 8494,
+      "pop_8_to_12_female": 8214,
+      "global_weight": 2.42909e-05,
+      "sex_ratio_male": 0.508379,
+      "tfr_2023": 1.7081,
+      "total_pop_2023": 282336
+    },
+    "BRN": {
+      "iso3": "BRN",
+      "name_en": "Brunei Darussalam",
+      "name_zh": "汶萊",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 32705,
+      "pop_8_to_12_male": 16991,
+      "pop_8_to_12_female": 15714,
+      "global_weight": 4.75482e-05,
+      "sex_ratio_male": 0.519523,
+      "tfr_2023": 1.747,
+      "total_pop_2023": 458949
+    },
+    "BTN": {
+      "iso3": "BTN",
+      "name_en": "Bhutan",
+      "name_zh": "不丹",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 63603,
+      "pop_8_to_12_male": 33301,
+      "pop_8_to_12_female": 30302,
+      "global_weight": 9.24692e-05,
+      "sex_ratio_male": 0.523576,
+      "tfr_2023": 1.4625,
+      "total_pop_2023": 786385
+    },
+    "BWA": {
+      "iso3": "BWA",
+      "name_en": "Botswana",
+      "name_zh": "波札那",
+      "sub_region": "Southern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 248210,
+      "pop_8_to_12_male": 124977,
+      "pop_8_to_12_female": 123233,
+      "global_weight": 0.00036086,
+      "sex_ratio_male": 0.503513,
+      "tfr_2023": 2.7316,
+      "total_pop_2023": 2480244
+    },
+    "CAF": {
+      "iso3": "CAF",
+      "name_en": "Central African Republic",
+      "name_zh": "中非共和國",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 809916,
+      "pop_8_to_12_male": 408652,
+      "pop_8_to_12_female": 401264,
+      "global_weight": 0.0011774962,
+      "sex_ratio_male": 0.504561,
+      "tfr_2023": 6.0117,
+      "total_pop_2023": 5152420
+    },
+    "CAN": {
+      "iso3": "CAN",
+      "name_en": "Canada",
+      "name_zh": "加拿大",
+      "sub_region": "Northern America",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2083077,
+      "pop_8_to_12_male": 1064674,
+      "pop_8_to_12_female": 1018403,
+      "global_weight": 0.003028481,
+      "sex_ratio_male": 0.511106,
+      "tfr_2023": 1.3494,
+      "total_pop_2023": 39299104
+    },
+    "CHE": {
+      "iso3": "CHE",
+      "name_en": "Switzerland",
+      "name_zh": "瑞士",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 446450,
+      "pop_8_to_12_male": 229333,
+      "pop_8_to_12_female": 217117,
+      "global_weight": 0.0006490712,
+      "sex_ratio_male": 0.513681,
+      "tfr_2023": 1.4331,
+      "total_pop_2023": 8870561
+    },
+    "CHL": {
+      "iso3": "CHL",
+      "name_en": "Chile",
+      "name_zh": "智利",
+      "sub_region": "South America",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1239076,
+      "pop_8_to_12_male": 631392,
+      "pop_8_to_12_female": 607684,
+      "global_weight": 0.0018014303,
+      "sex_ratio_male": 0.509567,
+      "tfr_2023": 1.1671,
+      "total_pop_2023": 19658835
+    },
+    "CHN": {
+      "iso3": "CHN",
+      "name_en": "China",
+      "name_zh": "中國",
+      "sub_region": "Eastern Asia",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 90576384,
+      "pop_8_to_12_male": 48676892,
+      "pop_8_to_12_female": 41899492,
+      "global_weight": 0.1316844526,
+      "sex_ratio_male": 0.537413,
+      "tfr_2023": 0.9995,
+      "total_pop_2023": 1422584933
+    },
+    "CIV": {
+      "iso3": "CIV",
+      "name_en": "Côte d'Ivoire",
+      "name_zh": "象牙海岸",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4020022,
+      "pop_8_to_12_male": 2049217,
+      "pop_8_to_12_female": 1970805,
+      "global_weight": 0.0058445079,
+      "sex_ratio_male": 0.509753,
+      "tfr_2023": 4.2828,
+      "total_pop_2023": 31165654
+    },
+    "CMR": {
+      "iso3": "CMR",
+      "name_en": "Cameroon",
+      "name_zh": "喀麥隆",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3607793,
+      "pop_8_to_12_male": 1813929,
+      "pop_8_to_12_female": 1793864,
+      "global_weight": 0.0052451889,
+      "sex_ratio_male": 0.502781,
+      "tfr_2023": 4.322,
+      "total_pop_2023": 28372687
+    },
+    "COD": {
+      "iso3": "COD",
+      "name_en": "Democratic Republic of the Congo",
+      "name_zh": "剛果民主共和國",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 14182193,
+      "pop_8_to_12_male": 7087535,
+      "pop_8_to_12_female": 7094658,
+      "global_weight": 0.0206187776,
+      "sex_ratio_male": 0.499749,
+      "tfr_2023": 6.0505,
+      "total_pop_2023": 105789731
+    },
+    "COG": {
+      "iso3": "COG",
+      "name_en": "Congo",
+      "name_zh": "剛果共和國",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 826989,
+      "pop_8_to_12_male": 416875,
+      "pop_8_to_12_female": 410114,
+      "global_weight": 0.0012023177,
+      "sex_ratio_male": 0.504088,
+      "tfr_2023": 4.1567,
+      "total_pop_2023": 6182885
+    },
+    "COK": {
+      "iso3": "COK",
+      "name_en": "Cook Islands",
+      "name_zh": "庫克群島",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1330,
+      "pop_8_to_12_male": 698,
+      "pop_8_to_12_female": 632,
+      "global_weight": 1.9336e-06,
+      "sex_ratio_male": 0.524812,
+      "tfr_2023": 2.045,
+      "total_pop_2023": 14222
+    },
+    "COL": {
+      "iso3": "COL",
+      "name_en": "Colombia",
+      "name_zh": "哥倫比亞",
+      "sub_region": "South America",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3628196,
+      "pop_8_to_12_male": 1852217,
+      "pop_8_to_12_female": 1775979,
+      "global_weight": 0.0052748518,
+      "sex_ratio_male": 0.510506,
+      "tfr_2023": 1.6452,
+      "total_pop_2023": 52321152
+    },
+    "COM": {
+      "iso3": "COM",
+      "name_en": "Comoros",
+      "name_zh": "葛摩",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 100804,
+      "pop_8_to_12_male": 51215,
+      "pop_8_to_12_female": 49589,
+      "global_weight": 0.0001465539,
+      "sex_ratio_male": 0.508065,
+      "tfr_2023": 3.8779,
+      "total_pop_2023": 850387
+    },
+    "CPV": {
+      "iso3": "CPV",
+      "name_en": "Cabo Verde",
+      "name_zh": "維德角",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 49545,
+      "pop_8_to_12_male": 25561,
+      "pop_8_to_12_female": 23984,
+      "global_weight": 7.2031e-05,
+      "sex_ratio_male": 0.515915,
+      "tfr_2023": 1.5219,
+      "total_pop_2023": 522330
+    },
+    "CRI": {
+      "iso3": "CRI",
+      "name_en": "Costa Rica",
+      "name_zh": "哥斯大黎加",
+      "sub_region": "Central America",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 352350,
+      "pop_8_to_12_male": 179987,
+      "pop_8_to_12_female": 172363,
+      "global_weight": 0.000512264,
+      "sex_ratio_male": 0.510819,
+      "tfr_2023": 1.33,
+      "total_pop_2023": 5105526
+    },
+    "CUB": {
+      "iso3": "CUB",
+      "name_en": "Cuba",
+      "name_zh": "古巴",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 620873,
+      "pop_8_to_12_male": 319501,
+      "pop_8_to_12_female": 301372,
+      "global_weight": 0.0009026561,
+      "sex_ratio_male": 0.5146,
+      "tfr_2023": 1.4393,
+      "total_pop_2023": 11019930
+    },
+    "CUW": {
+      "iso3": "CUW",
+      "name_en": "Curaçao",
+      "name_zh": "古拉索",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 11223,
+      "pop_8_to_12_male": 5718,
+      "pop_8_to_12_female": 5505,
+      "global_weight": 1.63166e-05,
+      "sex_ratio_male": 0.509489,
+      "tfr_2023": 1.0733,
+      "total_pop_2023": 185427
+    },
+    "CYM": {
+      "iso3": "CYM",
+      "name_en": "Cayman Islands",
+      "name_zh": "開曼群島",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3864,
+      "pop_8_to_12_male": 1958,
+      "pop_8_to_12_female": 1906,
+      "global_weight": 5.6177e-06,
+      "sex_ratio_male": 0.506729,
+      "tfr_2023": 1.5309,
+      "total_pop_2023": 73038
+    },
+    "CYP": {
+      "iso3": "CYP",
+      "name_en": "Cyprus",
+      "name_zh": "賽普勒斯",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 70372,
+      "pop_8_to_12_male": 36236,
+      "pop_8_to_12_female": 34136,
+      "global_weight": 0.0001023103,
+      "sex_ratio_male": 0.514921,
+      "tfr_2023": 1.3891,
+      "total_pop_2023": 1344976
+    },
+    "CZE": {
+      "iso3": "CZE",
+      "name_en": "Czechia",
+      "name_zh": "捷克",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 562046,
+      "pop_8_to_12_male": 287957,
+      "pop_8_to_12_female": 274089,
+      "global_weight": 0.0008171304,
+      "sex_ratio_male": 0.512337,
+      "tfr_2023": 1.448,
+      "total_pop_2023": 10809716
+    },
+    "DEU": {
+      "iso3": "DEU",
+      "name_en": "Germany",
+      "name_zh": "德國",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3827504,
+      "pop_8_to_12_male": 1966665,
+      "pop_8_to_12_female": 1860839,
+      "global_weight": 0.0055646157,
+      "sex_ratio_male": 0.513824,
+      "tfr_2023": 1.4414,
+      "total_pop_2023": 84548231
+    },
+    "DJI": {
+      "iso3": "DJI",
+      "name_en": "Djibouti",
+      "name_zh": "吉布地",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 113310,
+      "pop_8_to_12_male": 57219,
+      "pop_8_to_12_female": 56091,
+      "global_weight": 0.0001647357,
+      "sex_ratio_male": 0.504977,
+      "tfr_2023": 2.6092,
+      "total_pop_2023": 1152944
+    },
+    "DMA": {
+      "iso3": "DMA",
+      "name_en": "Dominica",
+      "name_zh": "多米尼克",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4310,
+      "pop_8_to_12_male": 2156,
+      "pop_8_to_12_female": 2154,
+      "global_weight": 6.2661e-06,
+      "sex_ratio_male": 0.500232,
+      "tfr_2023": 1.4837,
+      "total_pop_2023": 66510
+    },
+    "DNK": {
+      "iso3": "DNK",
+      "name_en": "Denmark",
+      "name_zh": "丹麥",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 312143,
+      "pop_8_to_12_male": 159903,
+      "pop_8_to_12_female": 152240,
+      "global_weight": 0.000453809,
+      "sex_ratio_male": 0.512275,
+      "tfr_2023": 1.5109,
+      "total_pop_2023": 5948136
+    },
+    "DOM": {
+      "iso3": "DOM",
+      "name_en": "Dominican Republic",
+      "name_zh": "多明尼加",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1027953,
+      "pop_8_to_12_male": 524157,
+      "pop_8_to_12_female": 503796,
+      "global_weight": 0.0014944892,
+      "sex_ratio_male": 0.509904,
+      "tfr_2023": 2.2429,
+      "total_pop_2023": 11331266
+    },
+    "DZA": {
+      "iso3": "DZA",
+      "name_en": "Algeria",
+      "name_zh": "阿爾及利亞",
+      "sub_region": "Northern Africa",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4630019,
+      "pop_8_to_12_male": 2363582,
+      "pop_8_to_12_female": 2266437,
+      "global_weight": 0.0067313519,
+      "sex_ratio_male": 0.510491,
+      "tfr_2023": 2.7662,
+      "total_pop_2023": 46164219
+    },
+    "ECU": {
+      "iso3": "ECU",
+      "name_en": "Ecuador",
+      "name_zh": "厄瓜多",
+      "sub_region": "South America",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1579907,
+      "pop_8_to_12_male": 806273,
+      "pop_8_to_12_female": 773634,
+      "global_weight": 0.0022969474,
+      "sex_ratio_male": 0.510329,
+      "tfr_2023": 1.8228,
+      "total_pop_2023": 17980083
+    },
+    "EGY": {
+      "iso3": "EGY",
+      "name_en": "Egypt",
+      "name_zh": "埃及",
+      "sub_region": "Northern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 12696016,
+      "pop_8_to_12_male": 6497128,
+      "pop_8_to_12_female": 6198888,
+      "global_weight": 0.0184580996,
+      "sex_ratio_male": 0.511745,
+      "tfr_2023": 2.75,
+      "total_pop_2023": 114535772
+    },
+    "ERI": {
+      "iso3": "ERI",
+      "name_en": "Eritrea",
+      "name_zh": "厄利垂亞",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 443827,
+      "pop_8_to_12_male": 223823,
+      "pop_8_to_12_female": 220004,
+      "global_weight": 0.0006452578,
+      "sex_ratio_male": 0.504302,
+      "tfr_2023": 3.7135,
+      "total_pop_2023": 3470390
+    },
+    "ESH": {
+      "iso3": "ESH",
+      "name_en": "Western Sahara",
+      "name_zh": "西撒哈拉",
+      "sub_region": "Northern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 44975,
+      "pop_8_to_12_male": 22901,
+      "pop_8_to_12_female": 22074,
+      "global_weight": 6.53869e-05,
+      "sex_ratio_male": 0.509194,
+      "tfr_2023": 2.1638,
+      "total_pop_2023": 579729
+    },
+    "ESP": {
+      "iso3": "ESP",
+      "name_en": "Spain",
+      "name_zh": "西班牙",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2343154,
+      "pop_8_to_12_male": 1206982,
+      "pop_8_to_12_female": 1136172,
+      "global_weight": 0.0034065938,
+      "sex_ratio_male": 0.51511,
+      "tfr_2023": 1.2131,
+      "total_pop_2023": 47911580
+    },
+    "EST": {
+      "iso3": "EST",
+      "name_en": "Estonia",
+      "name_zh": "愛沙尼亞",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 75203,
+      "pop_8_to_12_male": 38499,
+      "pop_8_to_12_female": 36704,
+      "global_weight": 0.0001093339,
+      "sex_ratio_male": 0.511934,
+      "tfr_2023": 1.35,
+      "total_pop_2023": 1367196
+    },
+    "ETH": {
+      "iso3": "ETH",
+      "name_en": "Ethiopia",
+      "name_zh": "衣索比亞",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 15325494,
+      "pop_8_to_12_male": 7793053,
+      "pop_8_to_12_female": 7532441,
+      "global_weight": 0.0222809655,
+      "sex_ratio_male": 0.508503,
+      "tfr_2023": 3.9885,
+      "total_pop_2023": 128691692
+    },
+    "FIN": {
+      "iso3": "FIN",
+      "name_en": "Finland",
+      "name_zh": "芬蘭",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 312029,
+      "pop_8_to_12_male": 159537,
+      "pop_8_to_12_female": 152492,
+      "global_weight": 0.0004536433,
+      "sex_ratio_male": 0.511289,
+      "tfr_2023": 1.2803,
+      "total_pop_2023": 5601185
+    },
+    "FJI": {
+      "iso3": "FJI",
+      "name_en": "Fiji",
+      "name_zh": "斐濟",
+      "sub_region": "Melanesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 85053,
+      "pop_8_to_12_male": 42749,
+      "pop_8_to_12_female": 42304,
+      "global_weight": 0.0001236543,
+      "sex_ratio_male": 0.502616,
+      "tfr_2023": 2.2811,
+      "total_pop_2023": 924146
+    },
+    "FLK": {
+      "iso3": "FLK",
+      "name_en": "Falkland Islands (Malvinas)",
+      "name_zh": "福克蘭群島",
+      "sub_region": "South America",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 199,
+      "pop_8_to_12_male": 97,
+      "pop_8_to_12_female": 102,
+      "global_weight": 2.893e-07,
+      "sex_ratio_male": 0.487437,
+      "tfr_2023": 1.6852,
+      "total_pop_2023": 3477
+    },
+    "FRA": {
+      "iso3": "FRA",
+      "name_en": "France",
+      "name_zh": "法國",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3960495,
+      "pop_8_to_12_male": 2027927,
+      "pop_8_to_12_female": 1932568,
+      "global_weight": 0.0057579646,
+      "sex_ratio_male": 0.512039,
+      "tfr_2023": 1.6389,
+      "total_pop_2023": 66438822
+    },
+    "FRO": {
+      "iso3": "FRO",
+      "name_en": "Faroe Islands",
+      "name_zh": "法羅群島",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3651,
+      "pop_8_to_12_male": 1901,
+      "pop_8_to_12_female": 1750,
+      "global_weight": 5.308e-06,
+      "sex_ratio_male": 0.520679,
+      "tfr_2023": 2.2402,
+      "total_pop_2023": 54714
+    },
+    "FSM": {
+      "iso3": "FSM",
+      "name_en": "Micronesia (Fed. States of)",
+      "name_zh": "密克羅尼西亞聯邦",
+      "sub_region": "Micronesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 12087,
+      "pop_8_to_12_male": 6231,
+      "pop_8_to_12_female": 5856,
+      "global_weight": 1.75727e-05,
+      "sex_ratio_male": 0.515513,
+      "tfr_2023": 2.7485,
+      "total_pop_2023": 112630
+    },
+    "GAB": {
+      "iso3": "GAB",
+      "name_en": "Gabon",
+      "name_zh": "加彭",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 284692,
+      "pop_8_to_12_male": 142987,
+      "pop_8_to_12_female": 141705,
+      "global_weight": 0.0004138994,
+      "sex_ratio_male": 0.502252,
+      "tfr_2023": 3.6473,
+      "total_pop_2023": 2484788
+    },
+    "GBR": {
+      "iso3": "GBR",
+      "name_en": "United Kingdom",
+      "name_zh": "英國",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4253918,
+      "pop_8_to_12_male": 2179517,
+      "pop_8_to_12_female": 2074401,
+      "global_weight": 0.0061845576,
+      "sex_ratio_male": 0.512355,
+      "tfr_2023": 1.56,
+      "total_pop_2023": 68682962
+    },
+    "GEO": {
+      "iso3": "GEO",
+      "name_en": "Georgia",
+      "name_zh": "喬治亞",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 277942,
+      "pop_8_to_12_male": 143269,
+      "pop_8_to_12_female": 134673,
+      "global_weight": 0.0004040859,
+      "sex_ratio_male": 0.515464,
+      "tfr_2023": 1.81,
+      "total_pop_2023": 3807492
+    },
+    "GGY": {
+      "iso3": "GGY",
+      "name_en": "Guernsey",
+      "name_zh": "根西",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3355,
+      "pop_8_to_12_male": 1732,
+      "pop_8_to_12_female": 1623,
+      "global_weight": 4.8777e-06,
+      "sex_ratio_male": 0.516244,
+      "tfr_2023": 1.3619,
+      "total_pop_2023": 64017
+    },
+    "GHA": {
+      "iso3": "GHA",
+      "name_en": "Ghana",
+      "name_zh": "迦納",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3996307,
+      "pop_8_to_12_male": 2019332,
+      "pop_8_to_12_female": 1976975,
+      "global_weight": 0.0058100299,
+      "sex_ratio_male": 0.5053,
+      "tfr_2023": 3.3967,
+      "total_pop_2023": 33787914
+    },
+    "GIB": {
+      "iso3": "GIB",
+      "name_en": "Gibraltar",
+      "name_zh": "直布羅陀",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2355,
+      "pop_8_to_12_male": 1215,
+      "pop_8_to_12_female": 1140,
+      "global_weight": 3.4238e-06,
+      "sex_ratio_male": 0.515924,
+      "tfr_2023": 1.8881,
+      "total_pop_2023": 38471
+    },
+    "GIN": {
+      "iso3": "GIN",
+      "name_en": "Guinea",
+      "name_zh": "幾內亞",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1832486,
+      "pop_8_to_12_male": 928883,
+      "pop_8_to_12_female": 903603,
+      "global_weight": 0.0026641593,
+      "sex_ratio_male": 0.506898,
+      "tfr_2023": 4.2175,
+      "total_pop_2023": 14405468
+    },
+    "GLP": {
+      "iso3": "GLP",
+      "name_en": "Guadeloupe",
+      "name_zh": "瓜地洛普",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 22296,
+      "pop_8_to_12_male": 11179,
+      "pop_8_to_12_female": 11117,
+      "global_weight": 3.2415e-05,
+      "sex_ratio_male": 0.50139,
+      "tfr_2023": 2.0887,
+      "total_pop_2023": 376516
+    },
+    "GMB": {
+      "iso3": "GMB",
+      "name_en": "Gambia",
+      "name_zh": "甘比亞",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 359352,
+      "pop_8_to_12_male": 181386,
+      "pop_8_to_12_female": 177966,
+      "global_weight": 0.0005224438,
+      "sex_ratio_male": 0.504759,
+      "tfr_2023": 4.0058,
+      "total_pop_2023": 2697846
+    },
+    "GNB": {
+      "iso3": "GNB",
+      "name_en": "Guinea-Bissau",
+      "name_zh": "幾內亞比索",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 273374,
+      "pop_8_to_12_male": 138217,
+      "pop_8_to_12_female": 135157,
+      "global_weight": 0.0003974447,
+      "sex_ratio_male": 0.505597,
+      "tfr_2023": 3.8361,
+      "total_pop_2023": 2153339
+    },
+    "GNQ": {
+      "iso3": "GNQ",
+      "name_en": "Equatorial Guinea",
+      "name_zh": "赤道幾內亞",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 216386,
+      "pop_8_to_12_male": 108962,
+      "pop_8_to_12_female": 107424,
+      "global_weight": 0.0003145927,
+      "sex_ratio_male": 0.503554,
+      "tfr_2023": 4.0813,
+      "total_pop_2023": 1847549
+    },
+    "GRC": {
+      "iso3": "GRC",
+      "name_en": "Greece",
+      "name_zh": "希臘",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 506007,
+      "pop_8_to_12_male": 260030,
+      "pop_8_to_12_female": 245977,
+      "global_weight": 0.0007356581,
+      "sex_ratio_male": 0.513886,
+      "tfr_2023": 1.3336,
+      "total_pop_2023": 10242908
+    },
+    "GRD": {
+      "iso3": "GRD",
+      "name_en": "Grenada",
+      "name_zh": "格瑞那達",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 8585,
+      "pop_8_to_12_male": 4380,
+      "pop_8_to_12_female": 4205,
+      "global_weight": 1.24813e-05,
+      "sex_ratio_male": 0.510192,
+      "tfr_2023": 1.4874,
+      "total_pop_2023": 117081
+    },
+    "GRL": {
+      "iso3": "GRL",
+      "name_en": "Greenland",
+      "name_zh": "格陵蘭",
+      "sub_region": "Northern America",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3726,
+      "pop_8_to_12_male": 1920,
+      "pop_8_to_12_female": 1806,
+      "global_weight": 5.417e-06,
+      "sex_ratio_male": 0.515298,
+      "tfr_2023": 1.9497,
+      "total_pop_2023": 55922
+    },
+    "GTM": {
+      "iso3": "GTM",
+      "name_en": "Guatemala",
+      "name_zh": "瓜地馬拉",
+      "sub_region": "Central America",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1962102,
+      "pop_8_to_12_male": 994306,
+      "pop_8_to_12_female": 967796,
+      "global_weight": 0.0028526015,
+      "sex_ratio_male": 0.506756,
+      "tfr_2023": 2.3108,
+      "total_pop_2023": 18124838
+    },
+    "GUF": {
+      "iso3": "GUF",
+      "name_en": "French Guiana",
+      "name_zh": "法屬圭亞那",
+      "sub_region": "South America",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 30848,
+      "pop_8_to_12_male": 15341,
+      "pop_8_to_12_female": 15507,
+      "global_weight": 4.48484e-05,
+      "sex_ratio_male": 0.497309,
+      "tfr_2023": 3.3877,
+      "total_pop_2023": 303402
+    },
+    "GUM": {
+      "iso3": "GUM",
+      "name_en": "Guam",
+      "name_zh": "關島",
+      "sub_region": "Micronesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 14214,
+      "pop_8_to_12_male": 7329,
+      "pop_8_to_12_female": 6885,
+      "global_weight": 2.0665e-05,
+      "sex_ratio_male": 0.515618,
+      "tfr_2023": 2.7808,
+      "total_pop_2023": 166506
+    },
+    "GUY": {
+      "iso3": "GUY",
+      "name_en": "Guyana",
+      "name_zh": "蓋亞那",
+      "sub_region": "South America",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 79200,
+      "pop_8_to_12_male": 40184,
+      "pop_8_to_12_female": 39016,
+      "global_weight": 0.0001151449,
+      "sex_ratio_male": 0.507374,
+      "tfr_2023": 2.4125,
+      "total_pop_2023": 826353
+    },
+    "HKG": {
+      "iso3": "HKG",
+      "name_en": "China, Hong Kong SAR",
+      "name_zh": "香港",
+      "sub_region": "Eastern Asia",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 302459,
+      "pop_8_to_12_male": 153110,
+      "pop_8_to_12_female": 149349,
+      "global_weight": 0.0004397299,
+      "sex_ratio_male": 0.506217,
+      "tfr_2023": 0.7169,
+      "total_pop_2023": 7442734
+    },
+    "HND": {
+      "iso3": "HND",
+      "name_en": "Honduras",
+      "name_zh": "宏都拉斯",
+      "sub_region": "Central America",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1072509,
+      "pop_8_to_12_male": 549098,
+      "pop_8_to_12_female": 523411,
+      "global_weight": 0.0015592669,
+      "sex_ratio_male": 0.511975,
+      "tfr_2023": 2.5002,
+      "total_pop_2023": 10644851
+    },
+    "HRV": {
+      "iso3": "HRV",
+      "name_en": "Croatia",
+      "name_zh": "克羅埃西亞",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 196755,
+      "pop_8_to_12_male": 101555,
+      "pop_8_to_12_female": 95200,
+      "global_weight": 0.0002860522,
+      "sex_ratio_male": 0.51615,
+      "tfr_2023": 1.4677,
+      "total_pop_2023": 3896023
+    },
+    "HTI": {
+      "iso3": "HTI",
+      "name_en": "Haiti",
+      "name_zh": "海地",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1218950,
+      "pop_8_to_12_male": 613725,
+      "pop_8_to_12_female": 605225,
+      "global_weight": 0.0017721701,
+      "sex_ratio_male": 0.503487,
+      "tfr_2023": 2.6557,
+      "total_pop_2023": 11637398
+    },
+    "HUN": {
+      "iso3": "HUN",
+      "name_en": "Hungary",
+      "name_zh": "匈牙利",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 458540,
+      "pop_8_to_12_male": 235462,
+      "pop_8_to_12_female": 223078,
+      "global_weight": 0.0006666483,
+      "sex_ratio_male": 0.513504,
+      "tfr_2023": 1.486,
+      "total_pop_2023": 9686464
+    },
+    "IDN": {
+      "iso3": "IDN",
+      "name_en": "Indonesia",
+      "name_zh": "印尼",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 24434679,
+      "pop_8_to_12_male": 12534611,
+      "pop_8_to_12_female": 11900068,
+      "global_weight": 0.0355243518,
+      "sex_ratio_male": 0.512984,
+      "tfr_2023": 2.1267,
+      "total_pop_2023": 281190067
+    },
+    "IMN": {
+      "iso3": "IMN",
+      "name_en": "Isle of Man",
+      "name_zh": "曼島",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4581,
+      "pop_8_to_12_male": 2347,
+      "pop_8_to_12_female": 2234,
+      "global_weight": 6.6601e-06,
+      "sex_ratio_male": 0.512334,
+      "tfr_2023": 1.5482,
+      "total_pop_2023": 84165
+    },
+    "IND": {
+      "iso3": "IND",
+      "name_en": "India",
+      "name_zh": "印度",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 124031254,
+      "pop_8_to_12_male": 64865495,
+      "pop_8_to_12_female": 59165759,
+      "global_weight": 0.1803228067,
+      "sex_ratio_male": 0.522977,
+      "tfr_2023": 1.9754,
+      "total_pop_2023": 1438069596
+    },
+    "IRL": {
+      "iso3": "IRL",
+      "name_en": "Ireland",
+      "name_zh": "愛爾蘭",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 354145,
+      "pop_8_to_12_male": 181209,
+      "pop_8_to_12_female": 172936,
+      "global_weight": 0.0005148736,
+      "sex_ratio_male": 0.51168,
+      "tfr_2023": 1.5977,
+      "total_pop_2023": 5196630
+    },
+    "IRN": {
+      "iso3": "IRN",
+      "name_en": "Iran (Islamic Republic of)",
+      "name_zh": "伊朗",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 7164218,
+      "pop_8_to_12_male": 3688544,
+      "pop_8_to_12_female": 3475674,
+      "global_weight": 0.0104156965,
+      "sex_ratio_male": 0.514856,
+      "tfr_2023": 1.6952,
+      "total_pop_2023": 90608707
+    },
+    "IRQ": {
+      "iso3": "IRQ",
+      "name_en": "Iraq",
+      "name_zh": "伊拉克",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 5749395,
+      "pop_8_to_12_male": 2946392,
+      "pop_8_to_12_female": 2803003,
+      "global_weight": 0.0083587564,
+      "sex_ratio_male": 0.51247,
+      "tfr_2023": 3.2485,
+      "total_pop_2023": 45074049
+    },
+    "ISL": {
+      "iso3": "ISL",
+      "name_en": "Iceland",
+      "name_zh": "冰島",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 23754,
+      "pop_8_to_12_male": 12094,
+      "pop_8_to_12_female": 11660,
+      "global_weight": 3.45347e-05,
+      "sex_ratio_male": 0.509135,
+      "tfr_2023": 1.5401,
+      "total_pop_2023": 387558
+    },
+    "ISR": {
+      "iso3": "ISR",
+      "name_en": "Israel",
+      "name_zh": "以色列",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 831481,
+      "pop_8_to_12_male": 426625,
+      "pop_8_to_12_female": 404856,
+      "global_weight": 0.0012088484,
+      "sex_ratio_male": 0.51309,
+      "tfr_2023": 2.8301,
+      "total_pop_2023": 9256314
+    },
+    "ITA": {
+      "iso3": "ITA",
+      "name_en": "Italy",
+      "name_zh": "義大利",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2644046,
+      "pop_8_to_12_male": 1360329,
+      "pop_8_to_12_female": 1283717,
+      "global_weight": 0.0038440456,
+      "sex_ratio_male": 0.514488,
+      "tfr_2023": 1.1977,
+      "total_pop_2023": 59499453
+    },
+    "JAM": {
+      "iso3": "JAM",
+      "name_en": "Jamaica",
+      "name_zh": "牙買加",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 192393,
+      "pop_8_to_12_male": 97919,
+      "pop_8_to_12_female": 94474,
+      "global_weight": 0.0002797105,
+      "sex_ratio_male": 0.508953,
+      "tfr_2023": 1.3577,
+      "total_pop_2023": 2839786
+    },
+    "JEY": {
+      "iso3": "JEY",
+      "name_en": "Jersey",
+      "name_zh": "澤西",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 5472,
+      "pop_8_to_12_male": 2745,
+      "pop_8_to_12_female": 2727,
+      "global_weight": 7.9555e-06,
+      "sex_ratio_male": 0.501645,
+      "tfr_2023": 1.3706,
+      "total_pop_2023": 103674
+    },
+    "JOR": {
+      "iso3": "JOR",
+      "name_en": "Jordan",
+      "name_zh": "約旦",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1226612,
+      "pop_8_to_12_male": 623412,
+      "pop_8_to_12_female": 603200,
+      "global_weight": 0.0017833095,
+      "sex_ratio_male": 0.508239,
+      "tfr_2023": 2.6392,
+      "total_pop_2023": 11439214
+    },
+    "JPN": {
+      "iso3": "JPN",
+      "name_en": "Japan",
+      "name_zh": "日本",
+      "sub_region": "Eastern Asia",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 5284810,
+      "pop_8_to_12_male": 2717666,
+      "pop_8_to_12_female": 2567144,
+      "global_weight": 0.0076833197,
+      "sex_ratio_male": 0.514241,
+      "tfr_2023": 1.2079,
+      "total_pop_2023": 124370947
+    },
+    "KAZ": {
+      "iso3": "KAZ",
+      "name_en": "Kazakhstan",
+      "name_zh": "哈薩克",
+      "sub_region": "Central Asia",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1925763,
+      "pop_8_to_12_male": 981951,
+      "pop_8_to_12_female": 943812,
+      "global_weight": 0.00279977,
+      "sex_ratio_male": 0.509902,
+      "tfr_2023": 3.0124,
+      "total_pop_2023": 20330104
+    },
+    "KEN": {
+      "iso3": "KEN",
+      "name_en": "Kenya",
+      "name_zh": "肯亞",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 6850250,
+      "pop_8_to_12_male": 3448069,
+      "pop_8_to_12_female": 3402181,
+      "global_weight": 0.0099592342,
+      "sex_ratio_male": 0.503349,
+      "tfr_2023": 3.2076,
+      "total_pop_2023": 55339003
+    },
+    "KGZ": {
+      "iso3": "KGZ",
+      "name_en": "Kyrgyzstan",
+      "name_zh": "吉爾吉斯",
+      "sub_region": "Central Asia",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 754035,
+      "pop_8_to_12_male": 387565,
+      "pop_8_to_12_female": 366470,
+      "global_weight": 0.0010962536,
+      "sex_ratio_male": 0.513988,
+      "tfr_2023": 2.8,
+      "total_pop_2023": 7073516
+    },
+    "KHM": {
+      "iso3": "KHM",
+      "name_en": "Cambodia",
+      "name_zh": "柬埔寨",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1681783,
+      "pop_8_to_12_male": 856796,
+      "pop_8_to_12_female": 824987,
+      "global_weight": 0.0024450598,
+      "sex_ratio_male": 0.509457,
+      "tfr_2023": 2.5794,
+      "total_pop_2023": 17423880
+    },
+    "KIR": {
+      "iso3": "KIR",
+      "name_en": "Kiribati",
+      "name_zh": "吉里巴斯",
+      "sub_region": "Micronesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 15056,
+      "pop_8_to_12_male": 7522,
+      "pop_8_to_12_female": 7534,
+      "global_weight": 2.18892e-05,
+      "sex_ratio_male": 0.499601,
+      "tfr_2023": 3.1474,
+      "total_pop_2023": 132530
+    },
+    "KNA": {
+      "iso3": "KNA",
+      "name_en": "Saint Kitts and Nevis",
+      "name_zh": "聖克里斯多福及尼維斯",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2786,
+      "pop_8_to_12_male": 1368,
+      "pop_8_to_12_female": 1418,
+      "global_weight": 4.0504e-06,
+      "sex_ratio_male": 0.491027,
+      "tfr_2023": 1.5051,
+      "total_pop_2023": 46758
+    },
+    "KOR": {
+      "iso3": "KOR",
+      "name_en": "Republic of Korea",
+      "name_zh": "南韓",
+      "sub_region": "Eastern Asia",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2282818,
+      "pop_8_to_12_male": 1171721,
+      "pop_8_to_12_female": 1111097,
+      "global_weight": 0.0033188744,
+      "sex_ratio_male": 0.513278,
+      "tfr_2023": 0.72,
+      "total_pop_2023": 51748739
+    },
+    "KWT": {
+      "iso3": "KWT",
+      "name_en": "Kuwait",
+      "name_zh": "科威特",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 324280,
+      "pop_8_to_12_male": 166905,
+      "pop_8_to_12_female": 157375,
+      "global_weight": 0.0004714544,
+      "sex_ratio_male": 0.514694,
+      "tfr_2023": 1.5246,
+      "total_pop_2023": 4838782
+    },
+    "LAO": {
+      "iso3": "LAO",
+      "name_en": "Lao People's Democratic Republic",
+      "name_zh": "寮國",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 761607,
+      "pop_8_to_12_male": 387668,
+      "pop_8_to_12_female": 373939,
+      "global_weight": 0.0011072621,
+      "sex_ratio_male": 0.509013,
+      "tfr_2023": 2.4209,
+      "total_pop_2023": 7664992
+    },
+    "LBN": {
+      "iso3": "LBN",
+      "name_en": "Lebanon",
+      "name_zh": "黎巴嫩",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 569891,
+      "pop_8_to_12_male": 291252,
+      "pop_8_to_12_female": 278639,
+      "global_weight": 0.0008285359,
+      "sex_ratio_male": 0.511066,
+      "tfr_2023": 2.2395,
+      "total_pop_2023": 5773492
+    },
+    "LBR": {
+      "iso3": "LBR",
+      "name_en": "Liberia",
+      "name_zh": "賴比瑞亞",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 710226,
+      "pop_8_to_12_male": 359403,
+      "pop_8_to_12_female": 350823,
+      "global_weight": 0.0010325619,
+      "sex_ratio_male": 0.50604,
+      "tfr_2023": 3.9498,
+      "total_pop_2023": 5493031
+    },
+    "LBY": {
+      "iso3": "LBY",
+      "name_en": "Libya",
+      "name_zh": "利比亞",
+      "sub_region": "Northern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 709467,
+      "pop_8_to_12_male": 364114,
+      "pop_8_to_12_female": 345353,
+      "global_weight": 0.0010314584,
+      "sex_ratio_male": 0.513222,
+      "tfr_2023": 2.3546,
+      "total_pop_2023": 7305659
+    },
+    "LCA": {
+      "iso3": "LCA",
+      "name_en": "Saint Lucia",
+      "name_zh": "聖露西亞",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 10722,
+      "pop_8_to_12_male": 5431,
+      "pop_8_to_12_female": 5291,
+      "global_weight": 1.55882e-05,
+      "sex_ratio_male": 0.506529,
+      "tfr_2023": 1.3794,
+      "total_pop_2023": 179285
+    },
+    "LIE": {
+      "iso3": "LIE",
+      "name_en": "Liechtenstein",
+      "name_zh": "列支敦斯登",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1894,
+      "pop_8_to_12_male": 1002,
+      "pop_8_to_12_female": 892,
+      "global_weight": 2.7536e-06,
+      "sex_ratio_male": 0.529039,
+      "tfr_2023": 1.5374,
+      "total_pop_2023": 39598
+    },
+    "LKA": {
+      "iso3": "LKA",
+      "name_en": "Sri Lanka",
+      "name_zh": "斯里蘭卡",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1777015,
+      "pop_8_to_12_male": 903903,
+      "pop_8_to_12_female": 873112,
+      "global_weight": 0.0025835128,
+      "sex_ratio_male": 0.508664,
+      "tfr_2023": 1.9737,
+      "total_pop_2023": 22971617
+    },
+    "LSO": {
+      "iso3": "LSO",
+      "name_en": "Lesotho",
+      "name_zh": "賴索托",
+      "sub_region": "Southern Africa",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 270437,
+      "pop_8_to_12_male": 135700,
+      "pop_8_to_12_female": 134737,
+      "global_weight": 0.0003931748,
+      "sex_ratio_male": 0.50178,
+      "tfr_2023": 2.694,
+      "total_pop_2023": 2311472
+    },
+    "LTU": {
+      "iso3": "LTU",
+      "name_en": "Lithuania",
+      "name_zh": "立陶宛",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 146095,
+      "pop_8_to_12_male": 74792,
+      "pop_8_to_12_female": 71303,
+      "global_weight": 0.0002124002,
+      "sex_ratio_male": 0.511941,
+      "tfr_2023": 1.201,
+      "total_pop_2023": 2854099
+    },
+    "LUX": {
+      "iso3": "LUX",
+      "name_en": "Luxembourg",
+      "name_zh": "盧森堡",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 35688,
+      "pop_8_to_12_male": 18323,
+      "pop_8_to_12_female": 17365,
+      "global_weight": 5.1885e-05,
+      "sex_ratio_male": 0.513422,
+      "tfr_2023": 1.396,
+      "total_pop_2023": 665098
+    },
+    "LVA": {
+      "iso3": "LVA",
+      "name_en": "Latvia",
+      "name_zh": "拉脫維亞",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 100667,
+      "pop_8_to_12_male": 52016,
+      "pop_8_to_12_female": 48651,
+      "global_weight": 0.0001463547,
+      "sex_ratio_male": 0.516714,
+      "tfr_2023": 1.3375,
+      "total_pop_2023": 1882396
+    },
+    "MAC": {
+      "iso3": "MAC",
+      "name_en": "China, Macao SAR",
+      "name_zh": "澳門",
+      "sub_region": "Eastern Asia",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 35901,
+      "pop_8_to_12_male": 18629,
+      "pop_8_to_12_female": 17272,
+      "global_weight": 5.21947e-05,
+      "sex_ratio_male": 0.518899,
+      "tfr_2023": 0.6616,
+      "total_pop_2023": 713912
+    },
+    "MAF": {
+      "iso3": "MAF",
+      "name_en": "Saint Martin (French part)",
+      "name_zh": "法屬聖馬丁",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2034,
+      "pop_8_to_12_male": 1017,
+      "pop_8_to_12_female": 1017,
+      "global_weight": 2.9571e-06,
+      "sex_ratio_male": 0.5,
+      "tfr_2023": 2.718,
+      "total_pop_2023": 27515
+    },
+    "MAR": {
+      "iso3": "MAR",
+      "name_en": "Morocco",
+      "name_zh": "摩洛哥",
+      "sub_region": "Northern Africa",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3355488,
+      "pop_8_to_12_male": 1724064,
+      "pop_8_to_12_female": 1631424,
+      "global_weight": 0.0048783754,
+      "sex_ratio_male": 0.513804,
+      "tfr_2023": 2.2303,
+      "total_pop_2023": 37712505
+    },
+    "MCO": {
+      "iso3": "MCO",
+      "name_en": "Monaco",
+      "name_zh": "摩納哥",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1593,
+      "pop_8_to_12_male": 800,
+      "pop_8_to_12_female": 793,
+      "global_weight": 2.316e-06,
+      "sex_ratio_male": 0.502197,
+      "tfr_2023": 2.1099,
+      "total_pop_2023": 38956
+    },
+    "MDA": {
+      "iso3": "MDA",
+      "name_en": "Republic of Moldova",
+      "name_zh": "摩爾多瓦",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 219554,
+      "pop_8_to_12_male": 111961,
+      "pop_8_to_12_female": 107593,
+      "global_weight": 0.0003191985,
+      "sex_ratio_male": 0.509947,
+      "tfr_2023": 1.7306,
+      "total_pop_2023": 3067070
+    },
+    "MDG": {
+      "iso3": "MDG",
+      "name_en": "Madagascar",
+      "name_zh": "馬達加斯加",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3796608,
+      "pop_8_to_12_male": 1921464,
+      "pop_8_to_12_female": 1875144,
+      "global_weight": 0.0055196976,
+      "sex_ratio_male": 0.5061,
+      "tfr_2023": 3.9724,
+      "total_pop_2023": 31195932
+    },
+    "MDV": {
+      "iso3": "MDV",
+      "name_en": "Maldives",
+      "name_zh": "馬爾地夫",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 39100,
+      "pop_8_to_12_male": 21154,
+      "pop_8_to_12_female": 17946,
+      "global_weight": 5.68455e-05,
+      "sex_ratio_male": 0.541023,
+      "tfr_2023": 1.5752,
+      "total_pop_2023": 525994
+    },
+    "MEX": {
+      "iso3": "MEX",
+      "name_en": "Mexico",
+      "name_zh": "墨西哥",
+      "sub_region": "Central America",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 11256673,
+      "pop_8_to_12_male": 5726207,
+      "pop_8_to_12_female": 5530466,
+      "global_weight": 0.0163655111,
+      "sex_ratio_male": 0.508694,
+      "tfr_2023": 1.91,
+      "total_pop_2023": 129739759
+    },
+    "MHL": {
+      "iso3": "MHL",
+      "name_en": "Marshall Islands",
+      "name_zh": "馬紹爾群島",
+      "sub_region": "Micronesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4669,
+      "pop_8_to_12_male": 2405,
+      "pop_8_to_12_female": 2264,
+      "global_weight": 6.788e-06,
+      "sex_ratio_male": 0.5151,
+      "tfr_2023": 2.9191,
+      "total_pop_2023": 38827
+    },
+    "MKD": {
+      "iso3": "MKD",
+      "name_en": "North Macedonia",
+      "name_zh": "北馬其頓",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 110176,
+      "pop_8_to_12_male": 55957,
+      "pop_8_to_12_female": 54219,
+      "global_weight": 0.0001601793,
+      "sex_ratio_male": 0.507887,
+      "tfr_2023": 1.4647,
+      "total_pop_2023": 1831802
+    },
+    "MLI": {
+      "iso3": "MLI",
+      "name_en": "Mali",
+      "name_zh": "馬利",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3357923,
+      "pop_8_to_12_male": 1698553,
+      "pop_8_to_12_female": 1659370,
+      "global_weight": 0.0048819155,
+      "sex_ratio_male": 0.505834,
+      "tfr_2023": 5.6141,
+      "total_pop_2023": 23769127
+    },
+    "MLT": {
+      "iso3": "MLT",
+      "name_en": "Malta",
+      "name_zh": "馬爾他",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 23536,
+      "pop_8_to_12_male": 12215,
+      "pop_8_to_12_female": 11321,
+      "global_weight": 3.42178e-05,
+      "sex_ratio_male": 0.518992,
+      "tfr_2023": 1.0976,
+      "total_pop_2023": 532956
+    },
+    "MMR": {
+      "iso3": "MMR",
+      "name_en": "Myanmar",
+      "name_zh": "緬甸",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4381765,
+      "pop_8_to_12_male": 2245969,
+      "pop_8_to_12_female": 2135796,
+      "global_weight": 0.0063704279,
+      "sex_ratio_male": 0.512572,
+      "tfr_2023": 2.1152,
+      "total_pop_2023": 54133798
+    },
+    "MNE": {
+      "iso3": "MNE",
+      "name_en": "Montenegro",
+      "name_zh": "蒙特內哥羅",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 39536,
+      "pop_8_to_12_male": 20487,
+      "pop_8_to_12_female": 19049,
+      "global_weight": 5.74794e-05,
+      "sex_ratio_male": 0.518186,
+      "tfr_2023": 1.8026,
+      "total_pop_2023": 633552
+    },
+    "MNG": {
+      "iso3": "MNG",
+      "name_en": "Mongolia",
+      "name_zh": "蒙古",
+      "sub_region": "Eastern Asia",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 387593,
+      "pop_8_to_12_male": 200268,
+      "pop_8_to_12_female": 187325,
+      "global_weight": 0.000563502,
+      "sex_ratio_male": 0.516697,
+      "tfr_2023": 2.685,
+      "total_pop_2023": 3431932
+    },
+    "MNP": {
+      "iso3": "MNP",
+      "name_en": "Northern Mariana Islands",
+      "name_zh": "北馬利安納群島",
+      "sub_region": "Micronesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3692,
+      "pop_8_to_12_male": 1920,
+      "pop_8_to_12_female": 1772,
+      "global_weight": 5.3676e-06,
+      "sex_ratio_male": 0.520043,
+      "tfr_2023": 2.3485,
+      "total_pop_2023": 45143
+    },
+    "MOZ": {
+      "iso3": "MOZ",
+      "name_en": "Mozambique",
+      "name_zh": "莫三比克",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4589946,
+      "pop_8_to_12_male": 2302182,
+      "pop_8_to_12_female": 2287764,
+      "global_weight": 0.0066730918,
+      "sex_ratio_male": 0.501571,
+      "tfr_2023": 4.7628,
+      "total_pop_2023": 33635160
+    },
+    "MRT": {
+      "iso3": "MRT",
+      "name_en": "Mauritania",
+      "name_zh": "茅利塔尼亞",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 667618,
+      "pop_8_to_12_male": 338450,
+      "pop_8_to_12_female": 329168,
+      "global_weight": 0.0009706163,
+      "sex_ratio_male": 0.506952,
+      "tfr_2023": 4.6973,
+      "total_pop_2023": 5022442
+    },
+    "MSR": {
+      "iso3": "MSR",
+      "name_en": "Montserrat",
+      "name_zh": "蒙哲臘",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 242,
+      "pop_8_to_12_male": 116,
+      "pop_8_to_12_female": 126,
+      "global_weight": 3.518e-07,
+      "sex_ratio_male": 0.479339,
+      "tfr_2023": 1.4442,
+      "total_pop_2023": 4420
+    },
+    "MTQ": {
+      "iso3": "MTQ",
+      "name_en": "Martinique",
+      "name_zh": "馬丁尼克",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 18546,
+      "pop_8_to_12_male": 9282,
+      "pop_8_to_12_female": 9264,
+      "global_weight": 2.69631e-05,
+      "sex_ratio_male": 0.500485,
+      "tfr_2023": 2.0095,
+      "total_pop_2023": 346002
+    },
+    "MUS": {
+      "iso3": "MUS",
+      "name_en": "Mauritius",
+      "name_zh": "模里西斯",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 66633,
+      "pop_8_to_12_male": 32838,
+      "pop_8_to_12_female": 33795,
+      "global_weight": 9.68744e-05,
+      "sex_ratio_male": 0.492819,
+      "tfr_2023": 1.2407,
+      "total_pop_2023": 1273588
+    },
+    "MWI": {
+      "iso3": "MWI",
+      "name_en": "Malawi",
+      "name_zh": "馬拉威",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2815560,
+      "pop_8_to_12_male": 1403656,
+      "pop_8_to_12_female": 1411904,
+      "global_weight": 0.0040934012,
+      "sex_ratio_male": 0.498535,
+      "tfr_2023": 3.6483,
+      "total_pop_2023": 21104482
+    },
+    "MYS": {
+      "iso3": "MYS",
+      "name_en": "Malaysia",
+      "name_zh": "馬來西亞",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2795476,
+      "pop_8_to_12_male": 1455078,
+      "pop_8_to_12_female": 1340398,
+      "global_weight": 0.0040642021,
+      "sex_ratio_male": 0.520512,
+      "tfr_2023": 1.55,
+      "total_pop_2023": 35126298
+    },
+    "MYT": {
+      "iso3": "MYT",
+      "name_en": "Mayotte",
+      "name_zh": "馬約特",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 43613,
+      "pop_8_to_12_male": 21532,
+      "pop_8_to_12_female": 22081,
+      "global_weight": 6.34067e-05,
+      "sex_ratio_male": 0.493706,
+      "tfr_2023": 4.6163,
+      "total_pop_2023": 316015
+    },
+    "NAM": {
+      "iso3": "NAM",
+      "name_en": "Namibia",
+      "name_zh": "納米比亞",
+      "sub_region": "Southern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 337501,
+      "pop_8_to_12_male": 167437,
+      "pop_8_to_12_female": 170064,
+      "global_weight": 0.0004906757,
+      "sex_ratio_male": 0.496108,
+      "tfr_2023": 3.2118,
+      "total_pop_2023": 2963095
+    },
+    "NCL": {
+      "iso3": "NCL",
+      "name_en": "New Caledonia",
+      "name_zh": "新喀里多尼亞",
+      "sub_region": "Melanesia",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 21013,
+      "pop_8_to_12_male": 10621,
+      "pop_8_to_12_female": 10392,
+      "global_weight": 3.05497e-05,
+      "sex_ratio_male": 0.505449,
+      "tfr_2023": 1.9803,
+      "total_pop_2023": 289870
+    },
+    "NER": {
+      "iso3": "NER",
+      "name_en": "Niger",
+      "name_zh": "尼日",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3711559,
+      "pop_8_to_12_male": 1888108,
+      "pop_8_to_12_female": 1823451,
+      "global_weight": 0.0053960491,
+      "sex_ratio_male": 0.50871,
+      "tfr_2023": 6.0615,
+      "total_pop_2023": 26159867
+    },
+    "NGA": {
+      "iso3": "NGA",
+      "name_en": "Nigeria",
+      "name_zh": "奈及利亞",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 30311995,
+      "pop_8_to_12_male": 15396342,
+      "pop_8_to_12_female": 14915653,
+      "global_weight": 0.0440690861,
+      "sex_ratio_male": 0.507929,
+      "tfr_2023": 4.4817,
+      "total_pop_2023": 227882945
+    },
+    "NIC": {
+      "iso3": "NIC",
+      "name_en": "Nicaragua",
+      "name_zh": "尼加拉瓜",
+      "sub_region": "Central America",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 669851,
+      "pop_8_to_12_male": 339771,
+      "pop_8_to_12_female": 330080,
+      "global_weight": 0.0009738627,
+      "sex_ratio_male": 0.507234,
+      "tfr_2023": 2.218,
+      "total_pop_2023": 6823613
+    },
+    "NIU": {
+      "iso3": "NIU",
+      "name_en": "Niue",
+      "name_zh": "紐埃",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 161,
+      "pop_8_to_12_male": 75,
+      "pop_8_to_12_female": 86,
+      "global_weight": 2.341e-07,
+      "sex_ratio_male": 0.465839,
+      "tfr_2023": 2.5137,
+      "total_pop_2023": 1817
+    },
+    "NLD": {
+      "iso3": "NLD",
+      "name_en": "Netherlands",
+      "name_zh": "荷蘭",
+      "sub_region": "Western Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 931681,
+      "pop_8_to_12_male": 477163,
+      "pop_8_to_12_female": 454518,
+      "global_weight": 0.0013545242,
+      "sex_ratio_male": 0.512153,
+      "tfr_2023": 1.43,
+      "total_pop_2023": 18092524
+    },
+    "NOR": {
+      "iso3": "NOR",
+      "name_en": "Norway",
+      "name_zh": "挪威",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 320828,
+      "pop_8_to_12_male": 164472,
+      "pop_8_to_12_female": 156356,
+      "global_weight": 0.0004664357,
+      "sex_ratio_male": 0.512649,
+      "tfr_2023": 1.4048,
+      "total_pop_2023": 5519167
+    },
+    "NPL": {
+      "iso3": "NPL",
+      "name_en": "Nepal",
+      "name_zh": "尼泊爾",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2881996,
+      "pop_8_to_12_male": 1489883,
+      "pop_8_to_12_female": 1392113,
+      "global_weight": 0.0041899891,
+      "sex_ratio_male": 0.516962,
+      "tfr_2023": 1.9841,
+      "total_pop_2023": 29694614
+    },
+    "NRU": {
+      "iso3": "NRU",
+      "name_en": "Nauru",
+      "name_zh": "諾魯",
+      "sub_region": "Micronesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1557,
+      "pop_8_to_12_male": 806,
+      "pop_8_to_12_female": 751,
+      "global_weight": 2.2636e-06,
+      "sex_ratio_male": 0.517662,
+      "tfr_2023": 3.3312,
+      "total_pop_2023": 11875
+    },
+    "NZL": {
+      "iso3": "NZL",
+      "name_en": "New Zealand",
+      "name_zh": "紐西蘭",
+      "sub_region": "Australia/New Zealand",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 331387,
+      "pop_8_to_12_male": 169973,
+      "pop_8_to_12_female": 161414,
+      "global_weight": 0.0004817869,
+      "sex_ratio_male": 0.512914,
+      "tfr_2023": 1.6671,
+      "total_pop_2023": 5172836
+    },
+    "OMN": {
+      "iso3": "OMN",
+      "name_en": "Oman",
+      "name_zh": "阿曼",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 404913,
+      "pop_8_to_12_male": 206333,
+      "pop_8_to_12_female": 198580,
+      "global_weight": 0.0005886827,
+      "sex_ratio_male": 0.509574,
+      "tfr_2023": 2.5251,
+      "total_pop_2023": 5049269
+    },
+    "PAK": {
+      "iso3": "PAK",
+      "name_en": "Pakistan",
+      "name_zh": "巴基斯坦",
+      "sub_region": "Southern Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 30061300,
+      "pop_8_to_12_male": 15374651,
+      "pop_8_to_12_female": 14686649,
+      "global_weight": 0.0437046133,
+      "sex_ratio_male": 0.511443,
+      "tfr_2023": 3.6052,
+      "total_pop_2023": 247504495
+    },
+    "PAN": {
+      "iso3": "PAN",
+      "name_en": "Panama",
+      "name_zh": "巴拿馬",
+      "sub_region": "Central America",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 384113,
+      "pop_8_to_12_male": 196594,
+      "pop_8_to_12_female": 187519,
+      "global_weight": 0.0005584426,
+      "sex_ratio_male": 0.511813,
+      "tfr_2023": 2.1192,
+      "total_pop_2023": 4458759
+    },
+    "PER": {
+      "iso3": "PER",
+      "name_en": "Peru",
+      "name_zh": "秘魯",
+      "sub_region": "South America",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2795484,
+      "pop_8_to_12_male": 1422389,
+      "pop_8_to_12_female": 1373095,
+      "global_weight": 0.0040642137,
+      "sex_ratio_male": 0.508817,
+      "tfr_2023": 1.9802,
+      "total_pop_2023": 33845617
+    },
+    "PHL": {
+      "iso3": "PHL",
+      "name_en": "Philippines",
+      "name_zh": "菲律賓",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 11744075,
+      "pop_8_to_12_male": 5968039,
+      "pop_8_to_12_female": 5776036,
+      "global_weight": 0.0170741204,
+      "sex_ratio_male": 0.508174,
+      "tfr_2023": 1.9157,
+      "total_pop_2023": 114891199
+    },
+    "PLW": {
+      "iso3": "PLW",
+      "name_en": "Palau",
+      "name_zh": "帛琉",
+      "sub_region": "Micronesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1193,
+      "pop_8_to_12_male": 633,
+      "pop_8_to_12_female": 560,
+      "global_weight": 1.7344e-06,
+      "sex_ratio_male": 0.530595,
+      "tfr_2023": 1.9067,
+      "total_pop_2023": 17727
+    },
+    "PNG": {
+      "iso3": "PNG",
+      "name_en": "Papua New Guinea",
+      "name_zh": "巴布亞紐幾內亞",
+      "sub_region": "Melanesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1132671,
+      "pop_8_to_12_male": 590270,
+      "pop_8_to_12_female": 542401,
+      "global_weight": 0.0016467334,
+      "sex_ratio_male": 0.521131,
+      "tfr_2023": 3.0995,
+      "total_pop_2023": 10389635
+    },
+    "POL": {
+      "iso3": "POL",
+      "name_en": "Poland",
+      "name_zh": "波蘭",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2061370,
+      "pop_8_to_12_male": 1057445,
+      "pop_8_to_12_female": 1003925,
+      "global_weight": 0.0029969222,
+      "sex_ratio_male": 0.512982,
+      "tfr_2023": 1.2994,
+      "total_pop_2023": 38762844
+    },
+    "PRI": {
+      "iso3": "PRI",
+      "name_en": "Puerto Rico",
+      "name_zh": "波多黎各",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 152096,
+      "pop_8_to_12_male": 77943,
+      "pop_8_to_12_female": 74153,
+      "global_weight": 0.0002211247,
+      "sex_ratio_male": 0.512459,
+      "tfr_2023": 0.9413,
+      "total_pop_2023": 3242022
+    },
+    "PRK": {
+      "iso3": "PRK",
+      "name_en": "Dem. People's Republic of Korea",
+      "name_zh": "北韓",
+      "sub_region": "Eastern Asia",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1631142,
+      "pop_8_to_12_male": 836278,
+      "pop_8_to_12_female": 794864,
+      "global_weight": 0.0023714354,
+      "sex_ratio_male": 0.512695,
+      "tfr_2023": 1.7803,
+      "total_pop_2023": 26418204
+    },
+    "PRT": {
+      "iso3": "PRT",
+      "name_en": "Portugal",
+      "name_zh": "葡萄牙",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 459865,
+      "pop_8_to_12_male": 235303,
+      "pop_8_to_12_female": 224562,
+      "global_weight": 0.0006685746,
+      "sex_ratio_male": 0.511678,
+      "tfr_2023": 1.5078,
+      "total_pop_2023": 10430738
+    },
+    "PRY": {
+      "iso3": "PRY",
+      "name_en": "Paraguay",
+      "name_zh": "巴拉圭",
+      "sub_region": "South America",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 634007,
+      "pop_8_to_12_male": 324079,
+      "pop_8_to_12_female": 309928,
+      "global_weight": 0.0009217509,
+      "sex_ratio_male": 0.51116,
+      "tfr_2023": 2.4224,
+      "total_pop_2023": 6844146
+    },
+    "PSE": {
+      "iso3": "PSE",
+      "name_en": "State of Palestine",
+      "name_zh": "巴勒斯坦",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 669263,
+      "pop_8_to_12_male": 339029,
+      "pop_8_to_12_female": 330234,
+      "global_weight": 0.0009730078,
+      "sex_ratio_male": 0.506571,
+      "tfr_2023": 3.3114,
+      "total_pop_2023": 5409202
+    },
+    "PYF": {
+      "iso3": "PYF",
+      "name_en": "French Polynesia",
+      "name_zh": "法屬玻里尼西亞",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 20750,
+      "pop_8_to_12_male": 10729,
+      "pop_8_to_12_female": 10021,
+      "global_weight": 3.01674e-05,
+      "sex_ratio_male": 0.51706,
+      "tfr_2023": 1.5012,
+      "total_pop_2023": 281118
+    },
+    "QAT": {
+      "iso3": "QAT",
+      "name_en": "Qatar",
+      "name_zh": "卡達",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 145019,
+      "pop_8_to_12_male": 74301,
+      "pop_8_to_12_female": 70718,
+      "global_weight": 0.0002108358,
+      "sex_ratio_male": 0.512354,
+      "tfr_2023": 1.7292,
+      "total_pop_2023": 2979082
+    },
+    "REU": {
+      "iso3": "REU",
+      "name_en": "Réunion",
+      "name_zh": "留尼旺",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 64704,
+      "pop_8_to_12_male": 32494,
+      "pop_8_to_12_female": 32210,
+      "global_weight": 9.40699e-05,
+      "sex_ratio_male": 0.502195,
+      "tfr_2023": 2.1742,
+      "total_pop_2023": 874883
+    },
+    "ROU": {
+      "iso3": "ROU",
+      "name_en": "Romania",
+      "name_zh": "羅馬尼亞",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1023626,
+      "pop_8_to_12_male": 522920,
+      "pop_8_to_12_female": 500706,
+      "global_weight": 0.0014881984,
+      "sex_ratio_male": 0.510851,
+      "tfr_2023": 1.7133,
+      "total_pop_2023": 19118479
+    },
+    "RUS": {
+      "iso3": "RUS",
+      "name_en": "Russian Federation",
+      "name_zh": "俄羅斯",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 9309555,
+      "pop_8_to_12_male": 4779969,
+      "pop_8_to_12_female": 4529586,
+      "global_weight": 0.0135346941,
+      "sex_ratio_male": 0.513448,
+      "tfr_2023": 1.449,
+      "total_pop_2023": 145440500
+    },
+    "RWA": {
+      "iso3": "RWA",
+      "name_en": "Rwanda",
+      "name_zh": "盧安達",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1656903,
+      "pop_8_to_12_male": 829817,
+      "pop_8_to_12_female": 827086,
+      "global_weight": 0.002408888,
+      "sex_ratio_male": 0.500824,
+      "tfr_2023": 3.6982,
+      "total_pop_2023": 13954472
+    },
+    "SAU": {
+      "iso3": "SAU",
+      "name_en": "Saudi Arabia",
+      "name_zh": "沙烏地阿拉伯",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2704049,
+      "pop_8_to_12_male": 1381015,
+      "pop_8_to_12_female": 1323034,
+      "global_weight": 0.0039312809,
+      "sex_ratio_male": 0.510721,
+      "tfr_2023": 2.2803,
+      "total_pop_2023": 33264292
+    },
+    "SDN": {
+      "iso3": "SDN",
+      "name_en": "Sudan",
+      "name_zh": "蘇丹",
+      "sub_region": "Northern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 6247236,
+      "pop_8_to_12_male": 3158688,
+      "pop_8_to_12_female": 3088548,
+      "global_weight": 0.0090825424,
+      "sex_ratio_male": 0.505614,
+      "tfr_2023": 4.3227,
+      "total_pop_2023": 50042791
+    },
+    "SEN": {
+      "iso3": "SEN",
+      "name_en": "Senegal",
+      "name_zh": "塞內加爾",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2257625,
+      "pop_8_to_12_male": 1176951,
+      "pop_8_to_12_female": 1080674,
+      "global_weight": 0.0032822475,
+      "sex_ratio_male": 0.521323,
+      "tfr_2023": 3.8185,
+      "total_pop_2023": 18077573
+    },
+    "SGP": {
+      "iso3": "SGP",
+      "name_en": "Singapore",
+      "name_zh": "新加坡",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 219903,
+      "pop_8_to_12_male": 112937,
+      "pop_8_to_12_female": 106966,
+      "global_weight": 0.0003197059,
+      "sex_ratio_male": 0.513576,
+      "tfr_2023": 0.9429,
+      "total_pop_2023": 5789090
+    },
+    "SHN": {
+      "iso3": "SHN",
+      "name_en": "Saint Helena",
+      "name_zh": "聖赫勒拿",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 269,
+      "pop_8_to_12_male": 140,
+      "pop_8_to_12_female": 129,
+      "global_weight": 3.911e-07,
+      "sex_ratio_male": 0.520446,
+      "tfr_2023": 1.6356,
+      "total_pop_2023": 5288
+    },
+    "SLB": {
+      "iso3": "SLB",
+      "name_en": "Solomon Islands",
+      "name_zh": "索羅門群島",
+      "sub_region": "Melanesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 97137,
+      "pop_8_to_12_male": 50099,
+      "pop_8_to_12_female": 47038,
+      "global_weight": 0.0001412226,
+      "sex_ratio_male": 0.515756,
+      "tfr_2023": 3.5573,
+      "total_pop_2023": 800006
+    },
+    "SLE": {
+      "iso3": "SLE",
+      "name_en": "Sierra Leone",
+      "name_zh": "獅子山",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1041147,
+      "pop_8_to_12_male": 523567,
+      "pop_8_to_12_female": 517580,
+      "global_weight": 0.0015136713,
+      "sex_ratio_male": 0.502875,
+      "tfr_2023": 3.7914,
+      "total_pop_2023": 8460512
+    },
+    "SLV": {
+      "iso3": "SLV",
+      "name_en": "El Salvador",
+      "name_zh": "薩爾瓦多",
+      "sub_region": "Central America",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 560187,
+      "pop_8_to_12_male": 289130,
+      "pop_8_to_12_female": 271057,
+      "global_weight": 0.0008144277,
+      "sex_ratio_male": 0.516131,
+      "tfr_2023": 1.7751,
+      "total_pop_2023": 6309624
+    },
+    "SMR": {
+      "iso3": "SMR",
+      "name_en": "San Marino",
+      "name_zh": "聖馬利諾",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1662,
+      "pop_8_to_12_male": 849,
+      "pop_8_to_12_female": 813,
+      "global_weight": 2.4163e-06,
+      "sex_ratio_male": 0.51083,
+      "tfr_2023": 1.1494,
+      "total_pop_2023": 33733
+    },
+    "SOM": {
+      "iso3": "SOM",
+      "name_en": "Somalia",
+      "name_zh": "索馬利亞",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2457895,
+      "pop_8_to_12_male": 1244875,
+      "pop_8_to_12_female": 1213020,
+      "global_weight": 0.00357341,
+      "sex_ratio_male": 0.50648,
+      "tfr_2023": 6.1319,
+      "total_pop_2023": 18358615
+    },
+    "SPM": {
+      "iso3": "SPM",
+      "name_en": "Saint Pierre and Miquelon",
+      "name_zh": "聖皮埃與密克隆群島",
+      "sub_region": "Northern America",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 347,
+      "pop_8_to_12_male": 172,
+      "pop_8_to_12_female": 175,
+      "global_weight": 5.045e-07,
+      "sex_ratio_male": 0.495677,
+      "tfr_2023": 1.267,
+      "total_pop_2023": 5681
+    },
+    "SRB": {
+      "iso3": "SRB",
+      "name_en": "Serbia",
+      "name_zh": "塞爾維亞",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 327926,
+      "pop_8_to_12_male": 164568,
+      "pop_8_to_12_female": 163358,
+      "global_weight": 0.0004767551,
+      "sex_ratio_male": 0.501845,
+      "tfr_2023": 1.5,
+      "total_pop_2023": 6773201
+    },
+    "SSD": {
+      "iso3": "SSD",
+      "name_en": "South Sudan",
+      "name_zh": "南蘇丹",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1603623,
+      "pop_8_to_12_male": 811219,
+      "pop_8_to_12_female": 792404,
+      "global_weight": 0.0023314269,
+      "sex_ratio_male": 0.505866,
+      "tfr_2023": 3.8638,
+      "total_pop_2023": 11483374
+    },
+    "STP": {
+      "iso3": "STP",
+      "name_en": "Sao Tome and Principe",
+      "name_zh": "聖多美普林西比",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 28925,
+      "pop_8_to_12_male": 14488,
+      "pop_8_to_12_female": 14437,
+      "global_weight": 4.20526e-05,
+      "sex_ratio_male": 0.500882,
+      "tfr_2023": 3.6444,
+      "total_pop_2023": 230871
+    },
+    "SUR": {
+      "iso3": "SUR",
+      "name_en": "Suriname",
+      "name_zh": "蘇利南",
+      "sub_region": "South America",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 55353,
+      "pop_8_to_12_male": 28130,
+      "pop_8_to_12_female": 27223,
+      "global_weight": 8.04749e-05,
+      "sex_ratio_male": 0.508193,
+      "tfr_2023": 2.2493,
+      "total_pop_2023": 628886
+    },
+    "SVK": {
+      "iso3": "SVK",
+      "name_en": "Slovakia",
+      "name_zh": "斯洛伐克",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 294864,
+      "pop_8_to_12_male": 150667,
+      "pop_8_to_12_female": 144197,
+      "global_weight": 0.000428688,
+      "sex_ratio_male": 0.510971,
+      "tfr_2023": 1.56,
+      "total_pop_2023": 5518054
+    },
+    "SVN": {
+      "iso3": "SVN",
+      "name_en": "Slovenia",
+      "name_zh": "斯洛維尼亞",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 112417,
+      "pop_8_to_12_male": 57551,
+      "pop_8_to_12_female": 54866,
+      "global_weight": 0.0001634374,
+      "sex_ratio_male": 0.511942,
+      "tfr_2023": 1.5761,
+      "total_pop_2023": 2118396
+    },
+    "SWE": {
+      "iso3": "SWE",
+      "name_en": "Sweden",
+      "name_zh": "瑞典",
+      "sub_region": "Northern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 630191,
+      "pop_8_to_12_male": 324183,
+      "pop_8_to_12_female": 306008,
+      "global_weight": 0.000916203,
+      "sex_ratio_male": 0.51442,
+      "tfr_2023": 1.4301,
+      "total_pop_2023": 10551494
+    },
+    "SWZ": {
+      "iso3": "SWZ",
+      "name_en": "Eswatini",
+      "name_zh": "史瓦帝尼",
+      "sub_region": "Southern Africa",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 135886,
+      "pop_8_to_12_male": 67975,
+      "pop_8_to_12_female": 67911,
+      "global_weight": 0.0001975578,
+      "sex_ratio_male": 0.500235,
+      "tfr_2023": 2.7525,
+      "total_pop_2023": 1230506
+    },
+    "SXM": {
+      "iso3": "SXM",
+      "name_en": "Sint Maarten (Dutch part)",
+      "name_zh": "荷屬聖馬丁",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2592,
+      "pop_8_to_12_male": 1397,
+      "pop_8_to_12_female": 1195,
+      "global_weight": 3.7684e-06,
+      "sex_ratio_male": 0.538966,
+      "tfr_2023": 1.4468,
+      "total_pop_2023": 42749
+    },
+    "SYC": {
+      "iso3": "SYC",
+      "name_en": "Seychelles",
+      "name_zh": "塞席爾",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 8415,
+      "pop_8_to_12_male": 4288,
+      "pop_8_to_12_female": 4127,
+      "global_weight": 1.22341e-05,
+      "sex_ratio_male": 0.509566,
+      "tfr_2023": 2.1334,
+      "total_pop_2023": 127951
+    },
+    "SYR": {
+      "iso3": "SYR",
+      "name_en": "Syrian Arab Republic",
+      "name_zh": "敘利亞",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2628503,
+      "pop_8_to_12_male": 1347400,
+      "pop_8_to_12_female": 1281103,
+      "global_weight": 0.0038214484,
+      "sex_ratio_male": 0.512611,
+      "tfr_2023": 2.7122,
+      "total_pop_2023": 23594623
+    },
+    "TCA": {
+      "iso3": "TCA",
+      "name_en": "Turks and Caicos Islands",
+      "name_zh": "土克斯及開科斯群島",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2328,
+      "pop_8_to_12_male": 1086,
+      "pop_8_to_12_female": 1242,
+      "global_weight": 3.3846e-06,
+      "sex_ratio_male": 0.466495,
+      "tfr_2023": 1.4632,
+      "total_pop_2023": 46198
+    },
+    "TCD": {
+      "iso3": "TCD",
+      "name_en": "Chad",
+      "name_zh": "查德",
+      "sub_region": "Middle Africa",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2652047,
+      "pop_8_to_12_male": 1344299,
+      "pop_8_to_12_female": 1307748,
+      "global_weight": 0.0038556778,
+      "sex_ratio_male": 0.506891,
+      "tfr_2023": 6.1203,
+      "total_pop_2023": 19319064
+    },
+    "TGO": {
+      "iso3": "TGO",
+      "name_en": "Togo",
+      "name_zh": "多哥",
+      "sub_region": "Western Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1165026,
+      "pop_8_to_12_male": 588586,
+      "pop_8_to_12_female": 576440,
+      "global_weight": 0.0016937728,
+      "sex_ratio_male": 0.505213,
+      "tfr_2023": 4.1924,
+      "total_pop_2023": 9304338
+    },
+    "THA": {
+      "iso3": "THA",
+      "name_en": "Thailand",
+      "name_zh": "泰國",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3996788,
+      "pop_8_to_12_male": 2056722,
+      "pop_8_to_12_female": 1940066,
+      "global_weight": 0.0058107292,
+      "sex_ratio_male": 0.514594,
+      "tfr_2023": 1.2125,
+      "total_pop_2023": 71702435
+    },
+    "TJK": {
+      "iso3": "TJK",
+      "name_en": "Tajikistan",
+      "name_zh": "塔吉克",
+      "sub_region": "Central Asia",
+      "climate_geo_tag": "highland",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1212645,
+      "pop_8_to_12_male": 601642,
+      "pop_8_to_12_female": 611003,
+      "global_weight": 0.0017630036,
+      "sex_ratio_male": 0.49614,
+      "tfr_2023": 3.0723,
+      "total_pop_2023": 10389798
+    },
+    "TKL": {
+      "iso3": "TKL",
+      "name_en": "Tokelau",
+      "name_zh": "托克勞",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 212,
+      "pop_8_to_12_male": 106,
+      "pop_8_to_12_female": 106,
+      "global_weight": 3.082e-07,
+      "sex_ratio_male": 0.5,
+      "tfr_2023": 2.6124,
+      "total_pop_2023": 2398
+    },
+    "TKM": {
+      "iso3": "TKM",
+      "name_en": "Turkmenistan",
+      "name_zh": "土庫曼",
+      "sub_region": "Central Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 756792,
+      "pop_8_to_12_male": 384259,
+      "pop_8_to_12_female": 372533,
+      "global_weight": 0.0011002619,
+      "sex_ratio_male": 0.507747,
+      "tfr_2023": 2.6901,
+      "total_pop_2023": 7364438
+    },
+    "TLS": {
+      "iso3": "TLS",
+      "name_en": "Timor-Leste",
+      "name_zh": "東帝汶",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 153737,
+      "pop_8_to_12_male": 78185,
+      "pop_8_to_12_female": 75552,
+      "global_weight": 0.0002235105,
+      "sex_ratio_male": 0.508563,
+      "tfr_2023": 2.7074,
+      "total_pop_2023": 1384286
+    },
+    "TON": {
+      "iso3": "TON",
+      "name_en": "Tonga",
+      "name_zh": "東加",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 13160,
+      "pop_8_to_12_male": 6780,
+      "pop_8_to_12_female": 6380,
+      "global_weight": 1.91327e-05,
+      "sex_ratio_male": 0.515198,
+      "tfr_2023": 3.1295,
+      "total_pop_2023": 104598
+    },
+    "TTO": {
+      "iso3": "TTO",
+      "name_en": "Trinidad and Tobago",
+      "name_zh": "千里達及托巴哥",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 94480,
+      "pop_8_to_12_male": 48082,
+      "pop_8_to_12_female": 46398,
+      "global_weight": 0.0001373597,
+      "sex_ratio_male": 0.508912,
+      "tfr_2023": 1.5315,
+      "total_pop_2023": 1502932
+    },
+    "TUN": {
+      "iso3": "TUN",
+      "name_en": "Tunisia",
+      "name_zh": "突尼西亞",
+      "sub_region": "Northern Africa",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1052687,
+      "pop_8_to_12_male": 543882,
+      "pop_8_to_12_female": 508805,
+      "global_weight": 0.0015304487,
+      "sex_ratio_male": 0.516661,
+      "tfr_2023": 1.8323,
+      "total_pop_2023": 12200431
+    },
+    "TUR": {
+      "iso3": "TUR",
+      "name_en": "Türkiye",
+      "name_zh": "土耳其",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 6751187,
+      "pop_8_to_12_male": 3434670,
+      "pop_8_to_12_female": 3316517,
+      "global_weight": 0.0098152115,
+      "sex_ratio_male": 0.508751,
+      "tfr_2023": 1.625,
+      "total_pop_2023": 87270502
+    },
+    "TUV": {
+      "iso3": "TUV",
+      "name_en": "Tuvalu",
+      "name_zh": "吐瓦魯",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1036,
+      "pop_8_to_12_male": 546,
+      "pop_8_to_12_female": 490,
+      "global_weight": 1.5062e-06,
+      "sex_ratio_male": 0.527027,
+      "tfr_2023": 3.2078,
+      "total_pop_2023": 9816
+    },
+    "TWN": {
+      "iso3": "TWN",
+      "name_en": "China, Taiwan Province of China",
+      "name_zh": "台灣",
+      "sub_region": "Eastern Asia",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 1005610,
+      "pop_8_to_12_male": 521457,
+      "pop_8_to_12_female": 484153,
+      "global_weight": 0.0014620058,
+      "sex_ratio_male": 0.518548,
+      "tfr_2023": 0.87,
+      "total_pop_2023": 23317145
+    },
+    "TZA": {
+      "iso3": "TZA",
+      "name_en": "United Republic of Tanzania",
+      "name_zh": "坦尚尼亞",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 8521473,
+      "pop_8_to_12_male": 4294276,
+      "pop_8_to_12_female": 4227197,
+      "global_weight": 0.0123889413,
+      "sex_ratio_male": 0.503936,
+      "tfr_2023": 4.6063,
+      "total_pop_2023": 66617606
+    },
+    "UGA": {
+      "iso3": "UGA",
+      "name_en": "Uganda",
+      "name_zh": "烏干達",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 6599495,
+      "pop_8_to_12_male": 3315712,
+      "pop_8_to_12_female": 3283783,
+      "global_weight": 0.0095946741,
+      "sex_ratio_male": 0.502419,
+      "tfr_2023": 4.2829,
+      "total_pop_2023": 48656601
+    },
+    "UKR": {
+      "iso3": "UKR",
+      "name_en": "Ukraine",
+      "name_zh": "烏克蘭",
+      "sub_region": "Eastern Europe",
+      "climate_geo_tag": "continental_cold",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2184510,
+      "pop_8_to_12_male": 1125799,
+      "pop_8_to_12_female": 1058711,
+      "global_weight": 0.0031759493,
+      "sex_ratio_male": 0.515355,
+      "tfr_2023": 0.977,
+      "total_pop_2023": 37732836
+    },
+    "URY": {
+      "iso3": "URY",
+      "name_en": "Uruguay",
+      "name_zh": "烏拉圭",
+      "sub_region": "South America",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 232707,
+      "pop_8_to_12_male": 119051,
+      "pop_8_to_12_female": 113656,
+      "global_weight": 0.000338321,
+      "sex_ratio_male": 0.511592,
+      "tfr_2023": 1.4089,
+      "total_pop_2023": 3388080
+    },
+    "USA": {
+      "iso3": "USA",
+      "name_en": "United States of America",
+      "name_zh": "美國",
+      "sub_region": "Northern America",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 20977033,
+      "pop_8_to_12_male": 10786221,
+      "pop_8_to_12_female": 10190812,
+      "global_weight": 0.030497454,
+      "sex_ratio_male": 0.514192,
+      "tfr_2023": 1.6236,
+      "total_pop_2023": 343477335
+    },
+    "UZB": {
+      "iso3": "UZB",
+      "name_en": "Uzbekistan",
+      "name_zh": "烏茲別克",
+      "sub_region": "Central Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 3220045,
+      "pop_8_to_12_male": 1664982,
+      "pop_8_to_12_female": 1555063,
+      "global_weight": 0.0046814616,
+      "sex_ratio_male": 0.517068,
+      "tfr_2023": 3.5,
+      "total_pop_2023": 35652307
+    },
+    "VAT": {
+      "iso3": "VAT",
+      "name_en": "Holy See",
+      "name_zh": "梵蒂岡",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "mediterranean",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 10,
+      "pop_8_to_12_male": 5,
+      "pop_8_to_12_female": 5,
+      "global_weight": 1.45e-08,
+      "sex_ratio_male": 0.5,
+      "tfr_2023": 1.0,
+      "total_pop_2023": 496
+    },
+    "VCT": {
+      "iso3": "VCT",
+      "name_en": "Saint Vincent and the Grenadines",
+      "name_zh": "聖文森及格瑞那丁",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 7962,
+      "pop_8_to_12_male": 4039,
+      "pop_8_to_12_female": 3923,
+      "global_weight": 1.15756e-05,
+      "sex_ratio_male": 0.507285,
+      "tfr_2023": 1.7753,
+      "total_pop_2023": 101323
+    },
+    "VEN": {
+      "iso3": "VEN",
+      "name_en": "Venezuela (Bolivarian Republic of)",
+      "name_zh": "委內瑞拉",
+      "sub_region": "South America",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2717707,
+      "pop_8_to_12_male": 1395041,
+      "pop_8_to_12_female": 1322666,
+      "global_weight": 0.0039511376,
+      "sex_ratio_male": 0.513315,
+      "tfr_2023": 2.0793,
+      "total_pop_2023": 28300854
+    },
+    "VGB": {
+      "iso3": "VGB",
+      "name_en": "British Virgin Islands",
+      "name_zh": "英屬維京群島",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2098,
+      "pop_8_to_12_male": 1056,
+      "pop_8_to_12_female": 1042,
+      "global_weight": 3.0502e-06,
+      "sex_ratio_male": 0.503337,
+      "tfr_2023": 1.0449,
+      "total_pop_2023": 38985
+    },
+    "VIR": {
+      "iso3": "VIR",
+      "name_en": "United States Virgin Islands",
+      "name_zh": "美屬維京群島",
+      "sub_region": "Caribbean",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4720,
+      "pop_8_to_12_male": 2478,
+      "pop_8_to_12_female": 2242,
+      "global_weight": 6.8622e-06,
+      "sex_ratio_male": 0.525,
+      "tfr_2023": 2.0904,
+      "total_pop_2023": 85701
+    },
+    "VNM": {
+      "iso3": "VNM",
+      "name_en": "Viet Nam",
+      "name_zh": "越南",
+      "sub_region": "South-Eastern Asia",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 8580062,
+      "pop_8_to_12_male": 4379183,
+      "pop_8_to_12_female": 4200879,
+      "global_weight": 0.0124741209,
+      "sex_ratio_male": 0.510391,
+      "tfr_2023": 1.9125,
+      "total_pop_2023": 100352192
+    },
+    "VUT": {
+      "iso3": "VUT",
+      "name_en": "Vanuatu",
+      "name_zh": "萬那杜",
+      "sub_region": "Melanesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 39209,
+      "pop_8_to_12_male": 20176,
+      "pop_8_to_12_female": 19033,
+      "global_weight": 5.7004e-05,
+      "sex_ratio_male": 0.514576,
+      "tfr_2023": 3.5958,
+      "total_pop_2023": 320408
+    },
+    "WLF": {
+      "iso3": "WLF",
+      "name_en": "Wallis and Futuna Islands",
+      "name_zh": "瓦利斯和富圖納",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 973,
+      "pop_8_to_12_male": 494,
+      "pop_8_to_12_female": 479,
+      "global_weight": 1.4146e-06,
+      "sex_ratio_male": 0.507708,
+      "tfr_2023": 1.4097,
+      "total_pop_2023": 11370
+    },
+    "WSM": {
+      "iso3": "WSM",
+      "name_en": "Samoa",
+      "name_zh": "薩摩亞",
+      "sub_region": "Polynesia",
+      "climate_geo_tag": "tropical_wet",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 27871,
+      "pop_8_to_12_male": 14317,
+      "pop_8_to_12_female": 13554,
+      "global_weight": 4.05202e-05,
+      "sex_ratio_male": 0.513688,
+      "tfr_2023": 3.8292,
+      "total_pop_2023": 216663
+    },
+    "XKX": {
+      "iso3": "XKX",
+      "name_en": "Kosovo (under UNSC res. 1244)",
+      "name_zh": "科索沃",
+      "sub_region": "Southern Europe",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 139031,
+      "pop_8_to_12_male": 72578,
+      "pop_8_to_12_female": 66453,
+      "global_weight": 0.0002021302,
+      "sex_ratio_male": 0.522027,
+      "tfr_2023": 1.5454,
+      "total_pop_2023": 1700031
+    },
+    "YEM": {
+      "iso3": "YEM",
+      "name_en": "Yemen",
+      "name_zh": "葉門",
+      "sub_region": "Western Asia",
+      "climate_geo_tag": "arid",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 4745800,
+      "pop_8_to_12_male": 2428681,
+      "pop_8_to_12_female": 2317119,
+      "global_weight": 0.0068996801,
+      "sex_ratio_male": 0.511754,
+      "tfr_2023": 4.59,
+      "total_pop_2023": 39390799
+    },
+    "ZAF": {
+      "iso3": "ZAF",
+      "name_en": "South Africa",
+      "name_zh": "南非",
+      "sub_region": "Southern Africa",
+      "climate_geo_tag": "temperate",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 5280840,
+      "pop_8_to_12_male": 2649332,
+      "pop_8_to_12_female": 2631508,
+      "global_weight": 0.0076775479,
+      "sex_ratio_male": 0.501688,
+      "tfr_2023": 2.2157,
+      "total_pop_2023": 63212384
+    },
+    "ZMB": {
+      "iso3": "ZMB",
+      "name_en": "Zambia",
+      "name_zh": "尚比亞",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2737936,
+      "pop_8_to_12_male": 1367675,
+      "pop_8_to_12_female": 1370261,
+      "global_weight": 0.0039805475,
+      "sex_ratio_male": 0.499528,
+      "tfr_2023": 4.1014,
+      "total_pop_2023": 20723965
+    },
+    "ZWE": {
+      "iso3": "ZWE",
+      "name_en": "Zimbabwe",
+      "name_zh": "辛巴威",
+      "sub_region": "Eastern Africa",
+      "climate_geo_tag": "tropical_dry",
+      "source_years": {
+        "pop_8_to_12": 2023,
+        "tfr_2023": 2023,
+        "total_pop_2023": 2023
+      },
+      "pop_8_to_12": 2281875,
+      "pop_8_to_12_male": 1146601,
+      "pop_8_to_12_female": 1135274,
+      "global_weight": 0.0033175034,
+      "sex_ratio_male": 0.502482,
+      "tfr_2023": 3.7239,
+      "total_pop_2023": 16340822
+    }
+  }
+}

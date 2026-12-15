@@ -1,0 +1,5365 @@
+{
+  "provenance": {
+    "domain": "culture_household",
+    "generated_at": "2026-12-14T17:08:58Z",
+    "country_count": 237,
+    "sources": [
+      {
+        "name": "Pew Research Center Religious Composition (via OWID Grapher CSV)",
+        "url": "https://ourworldindata.org/grapher/share-of-population-by-religious-affiliation.csv?v=1&csvType=full&useColumnShortNames=true",
+        "column_mapping": {
+          "christian": "share__religion_christians",
+          "muslim": "share__religion_muslims",
+          "hindu": "share__religion_hindus",
+          "buddhist": "share__religion_buddhists",
+          "jewish": "share__religion_jews",
+          "unaffiliated": "share__religion_religiously_unaffiliated",
+          "other": "share__religion_other_religions"
+        },
+        "notes": "Latest year (2020) per ISO3; percentages divided by 100 and normalized to 1.0."
+      },
+      {
+        "name": "UN DESA Database on Household Size and Composition 2022",
+        "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2022_hh-size-composition.xlsx",
+        "sheet": "HH size and composition 2022",
+        "column_mapping": {
+          "avg_household_size": "Average household size (number of members)",
+          "household_structure.nuclear": "Couple only + Couple with children",
+          "household_structure.extended": "Extended family (0.0 if unreported in DYB/partial tabulations)",
+          "household_structure.single_parent": "Single parent with children",
+          "household_structure.other": "One-person + Non-relatives + Unknown (or unallocated remainder in partial tabulations)"
+        },
+        "notes": "Matched via UN M49 numeric code (ISO Code) against WPP 2024 LocID. Latest available survey/census year selected independently for avg_household_size and household_structure."
+      }
+    ],
+    "notes": "Raw extraction keyed by uppercase ISO3 from demographics.json; missing values retained as null without sub-region imputation."
+  },
+  "countries": {
+    "ABW": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.814199,
+        "muslim": 0.003378,
+        "hindu": 0.002815,
+        "buddhist": 0.005442,
+        "jewish": 0.003543,
+        "unaffiliated": 0.05874,
+        "other": 0.111883
+      },
+      "avg_household_size": 2.89,
+      "household_structure": {
+        "nuclear": 0.3364,
+        "extended": 0.0,
+        "single_parent": 0.1148,
+        "other": 0.5488
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "AFG": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.000194,
+        "muslim": 0.99862,
+        "hindu": 1e-06,
+        "buddhist": 0.0002,
+        "jewish": 0.0,
+        "unaffiliated": 8.5e-05,
+        "other": 0.0009
+      },
+      "avg_household_size": 8.04,
+      "household_structure": {
+        "nuclear": 0.5177,
+        "extended": 0.4686,
+        "single_parent": 0.0099,
+        "other": 0.0038
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "AGO": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.930446,
+        "muslim": 0.002557,
+        "hindu": 9.3e-05,
+        "buddhist": 2.4e-05,
+        "jewish": 1.2e-05,
+        "unaffiliated": 0.061148,
+        "other": 0.00572
+      },
+      "avg_household_size": 4.82,
+      "household_structure": {
+        "nuclear": 0.4142,
+        "extended": 0.328,
+        "single_parent": 0.1339,
+        "other": 0.1239
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "AIA": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "ALB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.178157,
+        "muslim": 0.745072,
+        "hindu": 7e-06,
+        "buddhist": 2e-06,
+        "jewish": 0.0001,
+        "unaffiliated": 0.076529,
+        "other": 0.000133
+      },
+      "avg_household_size": 3.3,
+      "household_structure": {
+        "nuclear": 0.584358,
+        "extended": 0.244024,
+        "single_parent": 0.065307,
+        "other": 0.106311
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "AND": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "ARE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.143136,
+        "muslim": 0.729404,
+        "hindu": 0.117535,
+        "buddhist": 0.001671,
+        "jewish": 0.00015,
+        "unaffiliated": 0.003358,
+        "other": 0.004746
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "ARG": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.884539,
+        "muslim": 0.009292,
+        "hindu": 2.6e-05,
+        "buddhist": 0.000311,
+        "jewish": 0.00385,
+        "unaffiliated": 0.092329,
+        "other": 0.009653
+      },
+      "avg_household_size": 2.95,
+      "household_structure": {
+        "nuclear": 0.4631,
+        "extended": 0.1651,
+        "single_parent": 0.1344,
+        "other": 0.2374
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "ARM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.973126,
+        "muslim": 0.002668,
+        "hindu": 7.5e-05,
+        "buddhist": 0.000107,
+        "jewish": 3.6e-05,
+        "unaffiliated": 0.011779,
+        "other": 0.012209
+      },
+      "avg_household_size": 3.54,
+      "household_structure": {
+        "nuclear": 0.4059,
+        "extended": 0.3575,
+        "single_parent": 0.0737,
+        "other": 0.1629
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "ASM": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "ATG": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "AUS": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.467505,
+        "muslim": 0.035031,
+        "hindu": 0.029634,
+        "buddhist": 0.026116,
+        "jewish": 0.004204,
+        "unaffiliated": 0.42344,
+        "other": 0.01407
+      },
+      "avg_household_size": 2.55,
+      "household_structure": {
+        "nuclear": 0.538454,
+        "extended": 0.0,
+        "single_parent": 0.09931,
+        "other": 0.362236
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "AUT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.681907,
+        "muslim": 0.083028,
+        "hindu": 0.001132,
+        "buddhist": 0.00297,
+        "jewish": 0.000603,
+        "unaffiliated": 0.223974,
+        "other": 0.006386
+      },
+      "avg_household_size": 2.27,
+      "household_structure": {
+        "nuclear": 0.4665,
+        "extended": 0.0,
+        "single_parent": 0.0884,
+        "other": 0.4451
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "AZE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2009,
+        "household_structure": 2009
+      },
+      "religions": {
+        "christian": 0.004197,
+        "muslim": 0.947272,
+        "hindu": 6.8e-05,
+        "buddhist": 2e-05,
+        "jewish": 0.000843,
+        "unaffiliated": 0.0476,
+        "other": 0.0
+      },
+      "avg_household_size": 4.55,
+      "household_structure": {
+        "nuclear": 0.475205,
+        "extended": 0.0,
+        "single_parent": 0.083983,
+        "other": 0.440812
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "BDI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.949801,
+        "muslim": 0.029936,
+        "hindu": 7.5e-05,
+        "buddhist": 2e-06,
+        "jewish": 2e-06,
+        "unaffiliated": 0.01253,
+        "other": 0.007654
+      },
+      "avg_household_size": 4.83,
+      "household_structure": {
+        "nuclear": 0.5074,
+        "extended": 0.2061,
+        "single_parent": 0.1476,
+        "other": 0.1389
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BEL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.509716,
+        "muslim": 0.068113,
+        "hindu": 0.002322,
+        "buddhist": 0.001784,
+        "jewish": 0.002508,
+        "unaffiliated": 0.389834,
+        "other": 0.025723
+      },
+      "avg_household_size": 2.32,
+      "household_structure": {
+        "nuclear": 0.5141,
+        "extended": 0.0,
+        "single_parent": 0.0918,
+        "other": 0.3941
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "BEN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.532312,
+        "muslim": 0.314012,
+        "hindu": 8.3e-05,
+        "buddhist": 8.2e-05,
+        "jewish": 1e-06,
+        "unaffiliated": 0.048859,
+        "other": 0.104651
+      },
+      "avg_household_size": 5.19,
+      "household_structure": {
+        "nuclear": 0.3894,
+        "extended": 0.3634,
+        "single_parent": 0.1066,
+        "other": 0.1406
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BES": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "BFA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.280044,
+        "muslim": 0.674096,
+        "hindu": 6e-06,
+        "buddhist": 1.3e-05,
+        "jewish": 0.0,
+        "unaffiliated": 0.005758,
+        "other": 0.040083
+      },
+      "avg_household_size": 5.92,
+      "household_structure": {
+        "nuclear": 0.4092,
+        "extended": 0.4337,
+        "single_parent": 0.0427,
+        "other": 0.1144
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BGD": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.003001,
+        "muslim": 0.910673,
+        "hindu": 0.079024,
+        "buddhist": 0.006102,
+        "jewish": 0.0,
+        "unaffiliated": 0.0,
+        "other": 0.0012
+      },
+      "avg_household_size": 4.26,
+      "household_structure": {
+        "nuclear": 0.5794,
+        "extended": 0.3288,
+        "single_parent": 0.0595,
+        "other": 0.0323
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BGR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.79497,
+        "muslim": 0.102587,
+        "hindu": 2.9e-05,
+        "buddhist": 0.000265,
+        "jewish": 0.00046,
+        "unaffiliated": 0.100322,
+        "other": 0.001367
+      },
+      "avg_household_size": 2.34,
+      "household_structure": {
+        "nuclear": 0.4498,
+        "extended": 0.0,
+        "single_parent": 0.0698,
+        "other": 0.4804
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "BHR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.136735,
+        "muslim": 0.740215,
+        "hindu": 0.112058,
+        "buddhist": 0.001596,
+        "jewish": 0.000143,
+        "unaffiliated": 0.003201,
+        "other": 0.006052
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "BHS": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.975894,
+        "muslim": 0.000858,
+        "hindu": 0.001264,
+        "buddhist": 0.0,
+        "jewish": 0.000495,
+        "unaffiliated": 0.018569,
+        "other": 0.00292
+      },
+      "avg_household_size": 3.4,
+      "household_structure": {
+        "nuclear": 0.3199,
+        "extended": 0.0,
+        "single_parent": 0.1287,
+        "other": 0.5514
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "BIH": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.446779,
+        "muslim": 0.53649,
+        "hindu": 0.0,
+        "buddhist": 2.7e-05,
+        "jewish": 0.000151,
+        "unaffiliated": 0.010457,
+        "other": 0.006096
+      },
+      "avg_household_size": 3.5,
+      "household_structure": {
+        "nuclear": 0.587741,
+        "extended": 0.229877,
+        "single_parent": 0.062694,
+        "other": 0.119688
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BLM": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": null,
+      "avg_household_size": 2.42,
+      "household_structure": {
+        "nuclear": 0.5188,
+        "extended": 0.0,
+        "single_parent": 0.0539,
+        "other": 0.4273
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "BLR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.851307,
+        "muslim": 0.002623,
+        "hindu": 5.6e-05,
+        "buddhist": 0.000378,
+        "jewish": 0.000747,
+        "unaffiliated": 0.137717,
+        "other": 0.007172
+      },
+      "avg_household_size": 2.34,
+      "household_structure": {
+        "nuclear": 0.508849,
+        "extended": 0.09919,
+        "single_parent": 0.083592,
+        "other": 0.308369
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BLZ": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.743661,
+        "muslim": 0.001802,
+        "hindu": 0.001955,
+        "buddhist": 0.002531,
+        "jewish": 0.001975,
+        "unaffiliated": 0.156296,
+        "other": 0.09178
+      },
+      "avg_household_size": 3.75,
+      "household_structure": {
+        "nuclear": 0.4569,
+        "extended": 0.2196,
+        "single_parent": 0.1264,
+        "other": 0.1971
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BMU": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": null,
+      "avg_household_size": 2.26,
+      "household_structure": {
+        "nuclear": 0.3541,
+        "extended": 0.0,
+        "single_parent": 0.104,
+        "other": 0.5419
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "BOL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.889255,
+        "muslim": 9.8e-05,
+        "hindu": 3.7e-05,
+        "buddhist": 0.000189,
+        "jewish": 4.2e-05,
+        "unaffiliated": 0.095477,
+        "other": 0.014902
+      },
+      "avg_household_size": 3.53,
+      "household_structure": {
+        "nuclear": 0.308731,
+        "extended": 0.0,
+        "single_parent": 0.166617,
+        "other": 0.524652
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "BRA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.80655,
+        "muslim": 0.000177,
+        "hindu": 8e-06,
+        "buddhist": 0.001031,
+        "jewish": 0.000442,
+        "unaffiliated": 0.134733,
+        "other": 0.057059
+      },
+      "avg_household_size": 3.31,
+      "household_structure": {
+        "nuclear": 0.543155,
+        "extended": 0.208621,
+        "single_parent": 0.10471,
+        "other": 0.143514
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BRB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.773491,
+        "muslim": 0.00707,
+        "hindu": 0.004622,
+        "buddhist": 0.001069,
+        "jewish": 0.000459,
+        "unaffiliated": 0.20139,
+        "other": 0.011899
+      },
+      "avg_household_size": 2.85,
+      "household_structure": {
+        "nuclear": 0.2866,
+        "extended": 0.2336,
+        "single_parent": 0.1634,
+        "other": 0.3164
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BRN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.066934,
+        "muslim": 0.821508,
+        "hindu": 0.013357,
+        "buddhist": 0.062968,
+        "jewish": 0.0,
+        "unaffiliated": 0.001562,
+        "other": 0.033671
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "BTN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.005502,
+        "muslim": 0.002222,
+        "hindu": 0.225059,
+        "buddhist": 0.747351,
+        "jewish": 1e-06,
+        "unaffiliated": 0.000437,
+        "other": 0.019428
+      },
+      "avg_household_size": 4.59,
+      "household_structure": {
+        "nuclear": 0.4645,
+        "extended": 0.4047,
+        "single_parent": 0.0491,
+        "other": 0.0817
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "BWA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.822907,
+        "muslim": 0.003304,
+        "hindu": 0.001374,
+        "buddhist": 0.002282,
+        "jewish": 3.9e-05,
+        "unaffiliated": 0.147222,
+        "other": 0.022872
+      },
+      "avg_household_size": 3.52,
+      "household_structure": {
+        "nuclear": 0.163584,
+        "extended": 0.385261,
+        "single_parent": 0.093391,
+        "other": 0.357764
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "CAF": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.906751,
+        "muslim": 0.06241,
+        "hindu": 2.4e-05,
+        "buddhist": 1.9e-05,
+        "jewish": 3.2e-05,
+        "unaffiliated": 0.004525,
+        "other": 0.026239
+      },
+      "avg_household_size": 5.59,
+      "household_structure": {
+        "nuclear": 0.402,
+        "extended": 0.4416,
+        "single_parent": 0.0901,
+        "other": 0.0663
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "CAN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.533212,
+        "muslim": 0.048879,
+        "hindu": 0.015248,
+        "buddhist": 0.017373,
+        "jewish": 0.00923,
+        "unaffiliated": 0.346294,
+        "other": 0.029764
+      },
+      "avg_household_size": 2.45,
+      "household_structure": {
+        "nuclear": 0.523048,
+        "extended": 0.0,
+        "single_parent": 0.088491,
+        "other": 0.388461
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "CHE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2000,
+        "household_structure": 2000
+      },
+      "religions": {
+        "christian": 0.615805,
+        "muslim": 0.060831,
+        "hindu": 0.005394,
+        "buddhist": 0.006191,
+        "jewish": 0.00226,
+        "unaffiliated": 0.307651,
+        "other": 0.001868
+      },
+      "avg_household_size": 2.21,
+      "household_structure": {
+        "nuclear": 0.5399,
+        "extended": 0.0,
+        "single_parent": 0.0544,
+        "other": 0.4057
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "CHL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.68326,
+        "muslim": 0.00067,
+        "hindu": 5.3e-05,
+        "buddhist": 0.000383,
+        "jewish": 0.000816,
+        "unaffiliated": 0.302661,
+        "other": 0.012157
+      },
+      "avg_household_size": 3.04,
+      "household_structure": {
+        "nuclear": 0.34547,
+        "extended": 0.290196,
+        "single_parent": 0.112064,
+        "other": 0.25227
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "CHN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2000,
+        "household_structure": 2000
+      },
+      "religions": {
+        "christian": 0.017848,
+        "muslim": 0.018218,
+        "hindu": 2e-05,
+        "buddhist": 0.03743,
+        "jewish": 2e-06,
+        "unaffiliated": 0.896231,
+        "other": 0.030251
+      },
+      "avg_household_size": 3.38,
+      "household_structure": {
+        "nuclear": 0.5978,
+        "extended": 0.0,
+        "single_parent": 0.054,
+        "other": 0.3482
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "CIV": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.44915,
+        "muslim": 0.463206,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.055644,
+        "other": 0.032
+      },
+      "avg_household_size": 4.58,
+      "household_structure": {
+        "nuclear": 0.324068,
+        "extended": 0.374362,
+        "single_parent": 0.060994,
+        "other": 0.240576
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "CMR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.698339,
+        "muslim": 0.251573,
+        "hindu": 7.4e-05,
+        "buddhist": 1.8e-05,
+        "jewish": 6.4e-05,
+        "unaffiliated": 0.020799,
+        "other": 0.029133
+      },
+      "avg_household_size": 4.99,
+      "household_structure": {
+        "nuclear": 0.3199,
+        "extended": 0.3936,
+        "single_parent": 0.087,
+        "other": 0.1995
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "COD": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.962614,
+        "muslim": 0.012706,
+        "hindu": 1.2e-05,
+        "buddhist": 2e-06,
+        "jewish": 1e-06,
+        "unaffiliated": 0.011756,
+        "other": 0.012909
+      },
+      "avg_household_size": 5.17,
+      "household_structure": {
+        "nuclear": 0.4247,
+        "extended": 0.3532,
+        "single_parent": 0.1385,
+        "other": 0.0836
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "COG": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.922266,
+        "muslim": 0.014647,
+        "hindu": 3.5e-05,
+        "buddhist": 3.9e-05,
+        "jewish": 1.9e-05,
+        "unaffiliated": 0.051992,
+        "other": 0.011002
+      },
+      "avg_household_size": 4.22,
+      "household_structure": {
+        "nuclear": 0.413958,
+        "extended": 0.344366,
+        "single_parent": 0.091691,
+        "other": 0.149985
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "COK": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "COL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.862471,
+        "muslim": 3.9e-05,
+        "hindu": 1e-05,
+        "buddhist": 9.2e-05,
+        "jewish": 4.1e-05,
+        "unaffiliated": 0.099436,
+        "other": 0.037911
+      },
+      "avg_household_size": 3.53,
+      "household_structure": {
+        "nuclear": 0.439656,
+        "extended": 0.289271,
+        "single_parent": 0.126987,
+        "other": 0.144086
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "COM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.0051,
+        "muslim": 0.983,
+        "hindu": 6e-06,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.0013,
+        "other": 0.010594
+      },
+      "avg_household_size": 5.37,
+      "household_structure": {
+        "nuclear": 0.4075,
+        "extended": 0.3807,
+        "single_parent": 0.0893,
+        "other": 0.1225
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "CPV": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.78298,
+        "muslim": 0.003127,
+        "hindu": 1.4e-05,
+        "buddhist": 5.1e-05,
+        "jewish": 0.000124,
+        "unaffiliated": 0.206162,
+        "other": 0.007542
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "CRI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.878591,
+        "muslim": 0.000252,
+        "hindu": 9.4e-05,
+        "buddhist": 0.00049,
+        "jewish": 0.000508,
+        "unaffiliated": 0.100986,
+        "other": 0.019079
+      },
+      "avg_household_size": 3.21,
+      "household_structure": {
+        "nuclear": 0.493551,
+        "extended": 0.206479,
+        "single_parent": 0.156784,
+        "other": 0.143186
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "CUB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.606539,
+        "muslim": 0.0008,
+        "hindu": 0.0021,
+        "buddhist": 0.0005,
+        "jewish": 0.0001,
+        "unaffiliated": 0.216078,
+        "other": 0.173883
+      },
+      "avg_household_size": 2.71,
+      "household_structure": {
+        "nuclear": 0.40604,
+        "extended": 0.251425,
+        "single_parent": 0.117212,
+        "other": 0.225323
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "CUW": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.906196,
+        "muslim": 0.004968,
+        "hindu": 0.019868,
+        "buddhist": 0.003487,
+        "jewish": 0.001941,
+        "unaffiliated": 0.059262,
+        "other": 0.004278
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "CYM": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "CYP": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.677487,
+        "muslim": 0.243588,
+        "hindu": 0.002667,
+        "buddhist": 0.005576,
+        "jewish": 0.000438,
+        "unaffiliated": 0.065701,
+        "other": 0.004543
+      },
+      "avg_household_size": 2.76,
+      "household_structure": {
+        "nuclear": 0.60246,
+        "extended": 0.0,
+        "single_parent": 0.061606,
+        "other": 0.335934
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "CZE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.264128,
+        "muslim": 0.003271,
+        "hindu": 0.000168,
+        "buddhist": 0.000684,
+        "jewish": 0.000258,
+        "unaffiliated": 0.728135,
+        "other": 0.003356
+      },
+      "avg_household_size": 2.34,
+      "household_structure": {
+        "nuclear": 0.4334,
+        "extended": 0.0,
+        "single_parent": 0.1029,
+        "other": 0.4637
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "DEU": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.562349,
+        "muslim": 0.065487,
+        "hindu": 0.001565,
+        "buddhist": 0.003438,
+        "jewish": 0.001416,
+        "unaffiliated": 0.361477,
+        "other": 0.004268
+      },
+      "avg_household_size": 2.14,
+      "household_structure": {
+        "nuclear": 0.5171,
+        "extended": 0.0,
+        "single_parent": 0.0733,
+        "other": 0.4096
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "DJI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2006,
+        "household_structure": 2006
+      },
+      "religions": {
+        "christian": 0.011001,
+        "muslim": 0.976721,
+        "hindu": 0.0004,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.011013,
+        "other": 0.000865
+      },
+      "avg_household_size": 5.89,
+      "household_structure": {
+        "nuclear": 0.5436,
+        "extended": 0.3,
+        "single_parent": 0.0812,
+        "other": 0.0752
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "DMA": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "DNK": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.769063,
+        "muslim": 0.042191,
+        "hindu": 0.004351,
+        "buddhist": 0.006565,
+        "jewish": 0.001061,
+        "unaffiliated": 0.166309,
+        "other": 0.01046
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "DOM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.776366,
+        "muslim": 0.000248,
+        "hindu": 6.4e-05,
+        "buddhist": 0.000425,
+        "jewish": 9e-06,
+        "unaffiliated": 0.196011,
+        "other": 0.026877
+      },
+      "avg_household_size": 3.09,
+      "household_structure": {
+        "nuclear": 0.39434,
+        "extended": 0.233823,
+        "single_parent": 0.150315,
+        "other": 0.221522
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "DZA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.00295,
+        "muslim": 0.983824,
+        "hindu": 0.0,
+        "buddhist": 0.00015,
+        "jewish": 1e-06,
+        "unaffiliated": 0.012662,
+        "other": 0.000413
+      },
+      "avg_household_size": 4.94,
+      "household_structure": {
+        "nuclear": 0.7096,
+        "extended": 0.2065,
+        "single_parent": 0.0665,
+        "other": 0.0174
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "ECU": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.885236,
+        "muslim": 0.000181,
+        "hindu": 8e-05,
+        "buddhist": 0.00022,
+        "jewish": 3.4e-05,
+        "unaffiliated": 0.083914,
+        "other": 0.030335
+      },
+      "avg_household_size": 3.78,
+      "household_structure": {
+        "nuclear": 0.432744,
+        "extended": 0.280228,
+        "single_parent": 0.124212,
+        "other": 0.162816
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "EGY": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.048214,
+        "muslim": 0.951725,
+        "hindu": 2e-06,
+        "buddhist": 1e-06,
+        "jewish": 2e-06,
+        "unaffiliated": 4.7e-05,
+        "other": 9e-06
+      },
+      "avg_household_size": 4.13,
+      "household_structure": {
+        "nuclear": 0.7557,
+        "extended": 0.1073,
+        "single_parent": 0.0709,
+        "other": 0.0661
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "ERI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.466712,
+        "muslim": 0.516695,
+        "hindu": 0.0003,
+        "buddhist": 8e-06,
+        "jewish": 3e-06,
+        "unaffiliated": 0.010612,
+        "other": 0.00567
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "ESH": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.001542,
+        "muslim": 0.995518,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.00253,
+        "other": 0.00041
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "ESP": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.694568,
+        "muslim": 0.035753,
+        "hindu": 0.001252,
+        "buddhist": 0.000177,
+        "jewish": 0.000272,
+        "unaffiliated": 0.263597,
+        "other": 0.004381
+      },
+      "avg_household_size": 2.58,
+      "household_structure": {
+        "nuclear": 0.56,
+        "extended": 0.0,
+        "single_parent": 0.0936,
+        "other": 0.3464
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "EST": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2000
+      },
+      "religions": {
+        "christian": 0.526139,
+        "muslim": 0.005981,
+        "hindu": 0.000628,
+        "buddhist": 0.001961,
+        "jewish": 0.001354,
+        "unaffiliated": 0.436029,
+        "other": 0.027908
+      },
+      "avg_household_size": 2.3,
+      "household_structure": {
+        "nuclear": 0.4297,
+        "extended": 0.0,
+        "single_parent": 0.1214,
+        "other": 0.4489
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "ETH": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.615782,
+        "muslim": 0.362402,
+        "hindu": 2.4e-05,
+        "buddhist": 1.2e-05,
+        "jewish": 4.8e-05,
+        "unaffiliated": 0.000623,
+        "other": 0.021109
+      },
+      "avg_household_size": 4.73,
+      "household_structure": {
+        "nuclear": 0.538446,
+        "extended": 0.264674,
+        "single_parent": 0.090491,
+        "other": 0.106389
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "FIN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.72285,
+        "muslim": 0.016102,
+        "hindu": 0.001474,
+        "buddhist": 0.003145,
+        "jewish": 0.000621,
+        "unaffiliated": 0.250472,
+        "other": 0.005336
+      },
+      "avg_household_size": 2.07,
+      "household_structure": {
+        "nuclear": 0.483052,
+        "extended": 0.0,
+        "single_parent": 0.066793,
+        "other": 0.450155
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "FJI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.6952,
+        "muslim": 0.057804,
+        "hindu": 0.24103,
+        "buddhist": 0.000641,
+        "jewish": 0.000206,
+        "unaffiliated": 0.002513,
+        "other": 0.002606
+      },
+      "avg_household_size": 4.57,
+      "household_structure": {
+        "nuclear": 0.469493,
+        "extended": 0.39978,
+        "single_parent": 0.058012,
+        "other": 0.072715
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "FLK": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "FRA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.464675,
+        "muslim": 0.090978,
+        "hindu": 0.001278,
+        "buddhist": 0.00713,
+        "jewish": 0.006917,
+        "unaffiliated": 0.426458,
+        "other": 0.002564
+      },
+      "avg_household_size": 2.22,
+      "household_structure": {
+        "nuclear": 0.513451,
+        "extended": 0.0,
+        "single_parent": 0.085709,
+        "other": 0.40084
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "FRO": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "FSM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.988032,
+        "muslim": 2e-05,
+        "hindu": 8.6e-05,
+        "buddhist": 0.000837,
+        "jewish": 0.0,
+        "unaffiliated": 0.006847,
+        "other": 0.004178
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "GAB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.837429,
+        "muslim": 0.086377,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.05762,
+        "other": 0.018574
+      },
+      "avg_household_size": 4.1,
+      "household_structure": {
+        "nuclear": 0.2683,
+        "extended": 0.3883,
+        "single_parent": 0.0863,
+        "other": 0.2571
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "GBR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.493704,
+        "muslim": 0.063691,
+        "hindu": 0.016954,
+        "buddhist": 0.004571,
+        "jewish": 0.004408,
+        "unaffiliated": 0.402182,
+        "other": 0.01449
+      },
+      "avg_household_size": 2.35,
+      "household_structure": {
+        "nuclear": 0.50765,
+        "extended": 0.0,
+        "single_parent": 0.106889,
+        "other": 0.385461
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "GEO": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.881726,
+        "muslim": 0.104608,
+        "hindu": 0.000122,
+        "buddhist": 0.000116,
+        "jewish": 0.000445,
+        "unaffiliated": 0.009883,
+        "other": 0.0031
+      },
+      "avg_household_size": 3.42,
+      "household_structure": {
+        "nuclear": 0.3496,
+        "extended": 0.405,
+        "single_parent": 0.0885,
+        "other": 0.1569
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "GGY": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "GHA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.71288,
+        "muslim": 0.198706,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.010683,
+        "other": 0.077731
+      },
+      "avg_household_size": 3.83,
+      "household_structure": {
+        "nuclear": 0.280928,
+        "extended": 0.343935,
+        "single_parent": 0.134513,
+        "other": 0.240624
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "GIB": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "GIN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2021,
+        "household_structure": 2021
+      },
+      "religions": {
+        "christian": 0.117081,
+        "muslim": 0.868078,
+        "hindu": 0.0,
+        "buddhist": 0.00086,
+        "jewish": 0.0,
+        "unaffiliated": 0.013196,
+        "other": 0.000785
+      },
+      "avg_household_size": 6.39,
+      "household_structure": {
+        "nuclear": 0.30143,
+        "extended": 0.564657,
+        "single_parent": 0.044104,
+        "other": 0.089809
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "GLP": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.958673,
+        "muslim": 0.0037,
+        "hindu": 0.004999,
+        "buddhist": 0.002073,
+        "jewish": 0.003539,
+        "unaffiliated": 0.024764,
+        "other": 0.002252
+      },
+      "avg_household_size": 2.3,
+      "household_structure": {
+        "nuclear": 0.353965,
+        "extended": 0.0,
+        "single_parent": 0.211679,
+        "other": 0.434356
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "GMB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2020,
+        "household_structure": 2020
+      },
+      "religions": {
+        "christian": 0.028934,
+        "muslim": 0.970028,
+        "hindu": 0.00066,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.000179,
+        "other": 0.000199
+      },
+      "avg_household_size": 8.07,
+      "household_structure": {
+        "nuclear": 0.2118,
+        "extended": 0.5031,
+        "single_parent": 0.0497,
+        "other": 0.2354
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "GNB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.217178,
+        "muslim": 0.55979,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.116223,
+        "other": 0.106809
+      },
+      "avg_household_size": 6.81,
+      "household_structure": {
+        "nuclear": 0.215578,
+        "extended": 0.677933,
+        "single_parent": 0.047595,
+        "other": 0.058894
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "GNQ": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2000,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.886803,
+        "muslim": 0.040481,
+        "hindu": 0.000499,
+        "buddhist": 0.000432,
+        "jewish": 0.000627,
+        "unaffiliated": 0.049873,
+        "other": 0.021285
+      },
+      "avg_household_size": 5.3,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "GRC": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.894763,
+        "muslim": 0.051202,
+        "hindu": 0.000856,
+        "buddhist": 0.000247,
+        "jewish": 0.00039,
+        "unaffiliated": 0.047424,
+        "other": 0.005118
+      },
+      "avg_household_size": 2.56,
+      "household_structure": {
+        "nuclear": 0.5447,
+        "extended": 0.0,
+        "single_parent": 0.0815,
+        "other": 0.3738
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "GRD": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.874743,
+        "muslim": 0.003947,
+        "hindu": 0.002017,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.057731,
+        "other": 0.061562
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "GRL": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "GTM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.919503,
+        "muslim": 2.7e-05,
+        "hindu": 1.3e-05,
+        "buddhist": 5.5e-05,
+        "jewish": 5.2e-05,
+        "unaffiliated": 0.060209,
+        "other": 0.020141
+      },
+      "avg_household_size": 4.81,
+      "household_structure": {
+        "nuclear": 0.4812,
+        "extended": 0.3078,
+        "single_parent": 0.1258,
+        "other": 0.0852
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "GUF": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.84198,
+        "muslim": 0.009174,
+        "hindu": 0.016,
+        "buddhist": 0.006014,
+        "jewish": 0.000405,
+        "unaffiliated": 0.034076,
+        "other": 0.092351
+      },
+      "avg_household_size": 3.45,
+      "household_structure": {
+        "nuclear": 0.371537,
+        "extended": 0.0,
+        "single_parent": 0.20022,
+        "other": 0.428243
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "GUM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.940166,
+        "muslim": 0.000302,
+        "hindu": 0.0,
+        "buddhist": 0.010505,
+        "jewish": 0.0,
+        "unaffiliated": 0.018331,
+        "other": 0.030696
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "GUY": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.658756,
+        "muslim": 0.065049,
+        "hindu": 0.23399,
+        "buddhist": 0.000314,
+        "jewish": 0.000376,
+        "unaffiliated": 0.029083,
+        "other": 0.012432
+      },
+      "avg_household_size": 3.5,
+      "household_structure": {
+        "nuclear": 0.4273,
+        "extended": 0.2875,
+        "single_parent": 0.1192,
+        "other": 0.166
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "HKG": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.187461,
+        "muslim": 0.00268,
+        "hindu": 0.003034,
+        "buddhist": 0.08412,
+        "jewish": 0.000323,
+        "unaffiliated": 0.713548,
+        "other": 0.008834
+      },
+      "avg_household_size": 2.83,
+      "household_structure": {
+        "nuclear": 0.5212,
+        "extended": 0.0,
+        "single_parent": 0.1186,
+        "other": 0.3602
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "HND": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.884724,
+        "muslim": 2.8e-05,
+        "hindu": 1.3e-05,
+        "buddhist": 5.4e-05,
+        "jewish": 5.9e-05,
+        "unaffiliated": 0.097439,
+        "other": 0.017683
+      },
+      "avg_household_size": 3.87,
+      "household_structure": {
+        "nuclear": 0.4211,
+        "extended": 0.3026,
+        "single_parent": 0.1308,
+        "other": 0.1455
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "HRV": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.908579,
+        "muslim": 0.013726,
+        "hindu": 0.000117,
+        "buddhist": 0.000223,
+        "jewish": 0.000153,
+        "unaffiliated": 0.066578,
+        "other": 0.010624
+      },
+      "avg_household_size": 2.8,
+      "household_structure": {
+        "nuclear": 0.49655,
+        "extended": 0.0,
+        "single_parent": 0.10041,
+        "other": 0.40304
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "HTI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.887186,
+        "muslim": 1.9e-05,
+        "hindu": 0.0,
+        "buddhist": 3.2e-05,
+        "jewish": 2.1e-05,
+        "unaffiliated": 0.094347,
+        "other": 0.018395
+      },
+      "avg_household_size": 4.29,
+      "household_structure": {
+        "nuclear": 0.2807,
+        "extended": 0.4351,
+        "single_parent": 0.1268,
+        "other": 0.1574
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "HUN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.723689,
+        "muslim": 0.001392,
+        "hindu": 0.000576,
+        "buddhist": 0.001922,
+        "jewish": 0.00133,
+        "unaffiliated": 0.269759,
+        "other": 0.001332
+      },
+      "avg_household_size": 2.36,
+      "household_structure": {
+        "nuclear": 0.515216,
+        "extended": 0.0,
+        "single_parent": 0.121506,
+        "other": 0.363278
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "IDN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.102623,
+        "muslim": 0.869642,
+        "hindu": 0.015843,
+        "buddhist": 0.006775,
+        "jewish": 1.1e-05,
+        "unaffiliated": 0.00092,
+        "other": 0.004186
+      },
+      "avg_household_size": 3.86,
+      "household_structure": {
+        "nuclear": 0.5511,
+        "extended": 0.3053,
+        "single_parent": 0.0564,
+        "other": 0.0872
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "IMN": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2016,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": 2.28,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "IND": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2020,
+        "household_structure": 2020
+      },
+      "religions": {
+        "christian": 0.022146,
+        "muslim": 0.1519,
+        "hindu": 0.793661,
+        "buddhist": 0.006807,
+        "jewish": 3e-06,
+        "unaffiliated": 3.3e-05,
+        "other": 0.02545
+      },
+      "avg_household_size": 4.38,
+      "household_structure": {
+        "nuclear": 0.461247,
+        "extended": 0.391739,
+        "single_parent": 0.072207,
+        "other": 0.074807
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "IRL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.812161,
+        "muslim": 0.016912,
+        "hindu": 0.006949,
+        "buddhist": 0.001938,
+        "jewish": 0.000546,
+        "unaffiliated": 0.156012,
+        "other": 0.005482
+      },
+      "avg_household_size": 2.83,
+      "household_structure": {
+        "nuclear": 0.520151,
+        "extended": 0.045805,
+        "single_parent": 0.09741,
+        "other": 0.336634
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "IRN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.001426,
+        "muslim": 0.997732,
+        "hindu": 2e-06,
+        "buddhist": 0.0,
+        "jewish": 9.2e-05,
+        "unaffiliated": 1e-06,
+        "other": 0.000747
+      },
+      "avg_household_size": 3.49,
+      "household_structure": {
+        "nuclear": 0.7935,
+        "extended": 0.0617,
+        "single_parent": 0.07,
+        "other": 0.0748
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "IRQ": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.00375,
+        "muslim": 0.994983,
+        "hindu": 5e-06,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 8e-06,
+        "other": 0.001254
+      },
+      "avg_household_size": 6.35,
+      "household_structure": {
+        "nuclear": 0.6255,
+        "extended": 0.3191,
+        "single_parent": 0.0434,
+        "other": 0.012
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "ISL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.749188,
+        "muslim": 0.012126,
+        "hindu": 0.001605,
+        "buddhist": 0.013399,
+        "jewish": 0.001555,
+        "unaffiliated": 0.198454,
+        "other": 0.023673
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "ISR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2008,
+        "household_structure": 2008
+      },
+      "religions": {
+        "christian": 0.018793,
+        "muslim": 0.147315,
+        "hindu": 0.001661,
+        "buddhist": 0.000428,
+        "jewish": 0.770494,
+        "unaffiliated": 0.043747,
+        "other": 0.017562
+      },
+      "avg_household_size": 3.14,
+      "household_structure": {
+        "nuclear": 0.6455,
+        "extended": 0.0,
+        "single_parent": 0.0849,
+        "other": 0.2696
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "ITA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.804718,
+        "muslim": 0.044194,
+        "hindu": 0.004259,
+        "buddhist": 0.006136,
+        "jewish": 0.00071,
+        "unaffiliated": 0.132724,
+        "other": 0.007259
+      },
+      "avg_household_size": 2.4,
+      "household_structure": {
+        "nuclear": 0.526153,
+        "extended": 0.062806,
+        "single_parent": 0.094109,
+        "other": 0.316932
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "JAM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.686124,
+        "muslim": 0.00016,
+        "hindu": 0.000369,
+        "buddhist": 1.2e-05,
+        "jewish": 0.000177,
+        "unaffiliated": 0.237436,
+        "other": 0.075722
+      },
+      "avg_household_size": 3.18,
+      "household_structure": {
+        "nuclear": 0.2773,
+        "extended": 0.277,
+        "single_parent": 0.1534,
+        "other": 0.2923
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "JEY": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "JOR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.028092,
+        "muslim": 0.970869,
+        "hindu": 0.000279,
+        "buddhist": 0.000188,
+        "jewish": 0.0,
+        "unaffiliated": 0.000474,
+        "other": 9.8e-05
+      },
+      "avg_household_size": 4.72,
+      "household_structure": {
+        "nuclear": 0.759624,
+        "extended": 0.09939,
+        "single_parent": 0.076392,
+        "other": 0.064594
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "JPN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.022496,
+        "muslim": 0.0017,
+        "hindu": 0.000317,
+        "buddhist": 0.372056,
+        "jewish": 1.4e-05,
+        "unaffiliated": 0.574562,
+        "other": 0.028855
+      },
+      "avg_household_size": 2.33,
+      "household_structure": {
+        "nuclear": 0.468947,
+        "extended": 0.0,
+        "single_parent": 0.089009,
+        "other": 0.442044
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "KAZ": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.192919,
+        "muslim": 0.779045,
+        "hindu": 0.0,
+        "buddhist": 0.000911,
+        "jewish": 0.000421,
+        "unaffiliated": 0.025344,
+        "other": 0.00136
+      },
+      "avg_household_size": 3.44,
+      "household_structure": {
+        "nuclear": 0.4692,
+        "extended": 0.2718,
+        "single_parent": 0.0963,
+        "other": 0.1627
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "KEN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2020,
+        "household_structure": 2020
+      },
+      "religions": {
+        "christian": 0.856702,
+        "muslim": 0.109312,
+        "hindu": 0.001279,
+        "buddhist": 1e-05,
+        "jewish": 6e-06,
+        "unaffiliated": 0.016034,
+        "other": 0.016657
+      },
+      "avg_household_size": 3.75,
+      "household_structure": {
+        "nuclear": 0.3877,
+        "extended": 0.2529,
+        "single_parent": 0.1243,
+        "other": 0.2351
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "KGZ": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.057534,
+        "muslim": 0.917174,
+        "hindu": 9.3e-05,
+        "buddhist": 0.000327,
+        "jewish": 4.7e-05,
+        "unaffiliated": 0.011698,
+        "other": 0.013127
+      },
+      "avg_household_size": 4.05,
+      "household_structure": {
+        "nuclear": 0.4115,
+        "extended": 0.3785,
+        "single_parent": 0.0833,
+        "other": 0.1267
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "KHM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.003164,
+        "muslim": 0.020429,
+        "hindu": 8e-06,
+        "buddhist": 0.970909,
+        "jewish": 0.0,
+        "unaffiliated": 0.00079,
+        "other": 0.0047
+      },
+      "avg_household_size": 4.61,
+      "household_structure": {
+        "nuclear": 0.49975,
+        "extended": 0.39554,
+        "single_parent": 0.060006,
+        "other": 0.044704
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "KIR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.975701,
+        "muslim": 0.000854,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.001005,
+        "other": 0.02244
+      },
+      "avg_household_size": 5.9,
+      "household_structure": {
+        "nuclear": 0.3102,
+        "extended": 0.5105,
+        "single_parent": 0.0458,
+        "other": 0.1335
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "KNA": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "KOR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2020,
+        "household_structure": 2020
+      },
+      "religions": {
+        "christian": 0.319855,
+        "muslim": 0.0031,
+        "hindu": 0.000918,
+        "buddhist": 0.190006,
+        "jewish": 2e-06,
+        "unaffiliated": 0.482636,
+        "other": 0.003483
+      },
+      "avg_household_size": 2.34,
+      "household_structure": {
+        "nuclear": 0.458946,
+        "extended": 0.0,
+        "single_parent": 0.09731,
+        "other": 0.443744
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "KWT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.105304,
+        "muslim": 0.802398,
+        "hindu": 0.085042,
+        "buddhist": 0.001215,
+        "jewish": 0.000108,
+        "unaffiliated": 0.002483,
+        "other": 0.00345
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "LAO": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.015394,
+        "muslim": 0.000222,
+        "hindu": 0.0,
+        "buddhist": 0.64163,
+        "jewish": 0.0,
+        "unaffiliated": 0.000528,
+        "other": 0.342226
+      },
+      "avg_household_size": 4.7,
+      "household_structure": {
+        "nuclear": 0.5088,
+        "extended": 0.4051,
+        "single_parent": 0.0506,
+        "other": 0.0355
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "LBN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.279061,
+        "muslim": 0.677836,
+        "hindu": 0.000173,
+        "buddhist": 6.6e-05,
+        "jewish": 5.7e-05,
+        "unaffiliated": 0.000188,
+        "other": 0.042619
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "LBR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.85169,
+        "muslim": 0.127235,
+        "hindu": 5.9e-05,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.010665,
+        "other": 0.010351
+      },
+      "avg_household_size": 4.58,
+      "household_structure": {
+        "nuclear": 0.29757,
+        "extended": 0.40126,
+        "single_parent": 0.09929,
+        "other": 0.20188
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "LBY": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.005246,
+        "muslim": 0.989945,
+        "hindu": 0.0009,
+        "buddhist": 0.00258,
+        "jewish": 1.9e-05,
+        "unaffiliated": 0.000494,
+        "other": 0.000816
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "LCA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.917338,
+        "muslim": 0.000949,
+        "hindu": 0.003113,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.059013,
+        "other": 0.019587
+      },
+      "avg_household_size": 2.89,
+      "household_structure": {
+        "nuclear": 0.3441,
+        "extended": 0.215,
+        "single_parent": 0.1504,
+        "other": 0.2905
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "LIE": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": null,
+      "avg_household_size": 2.26,
+      "household_structure": {
+        "nuclear": 0.527852,
+        "extended": 0.0,
+        "single_parent": 0.075708,
+        "other": 0.39644
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "LKA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.055904,
+        "muslim": 0.102024,
+        "hindu": 0.145349,
+        "buddhist": 0.695999,
+        "jewish": 3e-06,
+        "unaffiliated": 0.000699,
+        "other": 2.2e-05
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "LSO": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.973235,
+        "muslim": 0.002185,
+        "hindu": 0.000444,
+        "buddhist": 0.0,
+        "jewish": 4.4e-05,
+        "unaffiliated": 0.016649,
+        "other": 0.007443
+      },
+      "avg_household_size": 3.73,
+      "household_structure": {
+        "nuclear": 0.2554,
+        "extended": 0.3691,
+        "single_parent": 0.1098,
+        "other": 0.2657
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "LTU": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.921506,
+        "muslim": 0.000892,
+        "hindu": 0.000184,
+        "buddhist": 0.000255,
+        "jewish": 0.00037,
+        "unaffiliated": 0.070801,
+        "other": 0.005992
+      },
+      "avg_household_size": 2.38,
+      "household_structure": {
+        "nuclear": 0.323332,
+        "extended": 0.0,
+        "single_parent": 0.045305,
+        "other": 0.631363
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "LUX": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.65888,
+        "muslim": 0.018289,
+        "hindu": 0.003601,
+        "buddhist": 0.004795,
+        "jewish": 0.004861,
+        "unaffiliated": 0.252863,
+        "other": 0.056711
+      },
+      "avg_household_size": 2.41,
+      "household_structure": {
+        "nuclear": 0.4997,
+        "extended": 0.0,
+        "single_parent": 0.0797,
+        "other": 0.4206
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "LVA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2021,
+        "household_structure": 2021
+      },
+      "religions": {
+        "christian": 0.772676,
+        "muslim": 0.006704,
+        "hindu": 0.000432,
+        "buddhist": 0.000691,
+        "jewish": 0.002267,
+        "unaffiliated": 0.169738,
+        "other": 0.047492
+      },
+      "avg_household_size": 2.26,
+      "household_structure": {
+        "nuclear": 0.278028,
+        "extended": 0.0,
+        "single_parent": 0.220722,
+        "other": 0.50125
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "MAC": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.101178,
+        "muslim": 0.004761,
+        "hindu": 0.0,
+        "buddhist": 0.195545,
+        "jewish": 0.0,
+        "unaffiliated": 0.67614,
+        "other": 0.022376
+      },
+      "avg_household_size": 3.07,
+      "household_structure": {
+        "nuclear": 0.511,
+        "extended": 0.0,
+        "single_parent": 0.09,
+        "other": 0.399
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "MAF": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": null,
+      "avg_household_size": 2.56,
+      "household_structure": {
+        "nuclear": 0.374,
+        "extended": 0.0,
+        "single_parent": 0.2112,
+        "other": 0.4148
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "MAR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.000855,
+        "muslim": 0.996755,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 6.2e-05,
+        "unaffiliated": 0.001308,
+        "other": 0.00102
+      },
+      "avg_household_size": 4.58,
+      "household_structure": {
+        "nuclear": 0.5722,
+        "extended": 0.2523,
+        "single_parent": 0.0728,
+        "other": 0.1027
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MCO": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2016,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": 2.13,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "MDA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.995343,
+        "muslim": 0.001812,
+        "hindu": 0.0,
+        "buddhist": 3.6e-05,
+        "jewish": 0.000196,
+        "unaffiliated": 0.002339,
+        "other": 0.000274
+      },
+      "avg_household_size": 2.89,
+      "household_structure": {
+        "nuclear": 0.4829,
+        "extended": 0.0,
+        "single_parent": 0.1042,
+        "other": 0.4129
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "MDG": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.742053,
+        "muslim": 0.011595,
+        "hindu": 0.000637,
+        "buddhist": 0.000275,
+        "jewish": 4e-06,
+        "unaffiliated": 0.222958,
+        "other": 0.022478
+      },
+      "avg_household_size": 4.5,
+      "household_structure": {
+        "nuclear": 0.5393,
+        "extended": 0.2591,
+        "single_parent": 0.0953,
+        "other": 0.1063
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MDV": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.01646,
+        "muslim": 0.940724,
+        "hindu": 0.025411,
+        "buddhist": 0.01323,
+        "jewish": 0.0,
+        "unaffiliated": 0.00068,
+        "other": 0.003495
+      },
+      "avg_household_size": 5.4,
+      "household_structure": {
+        "nuclear": 0.2947,
+        "extended": 0.5121,
+        "single_parent": 0.0903,
+        "other": 0.1029
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MEX": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.89173,
+        "muslim": 6.3e-05,
+        "hindu": 3.9e-05,
+        "buddhist": 0.000183,
+        "jewish": 0.000468,
+        "unaffiliated": 0.106344,
+        "other": 0.001173
+      },
+      "avg_household_size": 3.74,
+      "household_structure": {
+        "nuclear": 0.518,
+        "extended": 0.2472,
+        "single_parent": 0.1016,
+        "other": 0.1332
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MHL": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "MKD": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.646852,
+        "muslim": 0.347273,
+        "hindu": 0.0,
+        "buddhist": 0.000114,
+        "jewish": 4.7e-05,
+        "unaffiliated": 0.005157,
+        "other": 0.000557
+      },
+      "avg_household_size": 3.45,
+      "household_structure": {
+        "nuclear": 0.505549,
+        "extended": 0.30007,
+        "single_parent": 0.070093,
+        "other": 0.124288
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MLI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.025718,
+        "muslim": 0.941337,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.025253,
+        "other": 0.007692
+      },
+      "avg_household_size": 5.81,
+      "household_structure": {
+        "nuclear": 0.5155,
+        "extended": 0.3437,
+        "single_parent": 0.0823,
+        "other": 0.0585
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MLT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.885997,
+        "muslim": 0.03643,
+        "hindu": 0.014153,
+        "buddhist": 0.006069,
+        "jewish": 0.002869,
+        "unaffiliated": 0.05245,
+        "other": 0.002032
+      },
+      "avg_household_size": 2.67,
+      "household_structure": {
+        "nuclear": 0.6002,
+        "extended": 0.0,
+        "single_parent": 0.0928,
+        "other": 0.307
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "MMR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.061357,
+        "muslim": 0.033454,
+        "hindu": 0.004394,
+        "buddhist": 0.890511,
+        "jewish": 2e-06,
+        "unaffiliated": 0.000586,
+        "other": 0.009696
+      },
+      "avg_household_size": 4.22,
+      "household_structure": {
+        "nuclear": 0.478847,
+        "extended": 0.368237,
+        "single_parent": 0.085209,
+        "other": 0.067707
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MNE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.760462,
+        "muslim": 0.213071,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.011434,
+        "other": 0.015033
+      },
+      "avg_household_size": 3.29,
+      "household_structure": {
+        "nuclear": 0.5467,
+        "extended": 0.2102,
+        "single_parent": 0.0836,
+        "other": 0.1595
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MNG": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.013425,
+        "muslim": 0.035261,
+        "hindu": 3e-05,
+        "buddhist": 0.511351,
+        "jewish": 0.0,
+        "unaffiliated": 0.408279,
+        "other": 0.031654
+      },
+      "avg_household_size": 3.63,
+      "household_structure": {
+        "nuclear": 0.562943,
+        "extended": 0.262674,
+        "single_parent": 0.079792,
+        "other": 0.094591
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MNP": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "MOZ": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.6134,
+        "muslim": 0.194272,
+        "hindu": 0.000321,
+        "buddhist": 1.6e-05,
+        "jewish": 0.0,
+        "unaffiliated": 0.142875,
+        "other": 0.049116
+      },
+      "avg_household_size": 4.52,
+      "household_structure": {
+        "nuclear": 0.41,
+        "extended": 0.3586,
+        "single_parent": 0.1156,
+        "other": 0.1158
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MRT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.002338,
+        "muslim": 0.991854,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 2.2e-05,
+        "unaffiliated": 0.001065,
+        "other": 0.004721
+      },
+      "avg_household_size": 5.77,
+      "household_structure": {
+        "nuclear": 0.405919,
+        "extended": 0.384223,
+        "single_parent": 0.153269,
+        "other": 0.056589
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MSR": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "MTQ": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.960404,
+        "muslim": 0.002169,
+        "hindu": 0.002374,
+        "buddhist": 0.0004,
+        "jewish": 0.0,
+        "unaffiliated": 0.027346,
+        "other": 0.007307
+      },
+      "avg_household_size": 2.25,
+      "household_structure": {
+        "nuclear": 0.341034,
+        "extended": 0.0,
+        "single_parent": 0.208221,
+        "other": 0.450745
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "MUS": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.328567,
+        "muslim": 0.175119,
+        "hindu": 0.482893,
+        "buddhist": 0.003951,
+        "jewish": 3.3e-05,
+        "unaffiliated": 0.007533,
+        "other": 0.001904
+      },
+      "avg_household_size": 3.48,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "MWI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.873625,
+        "muslim": 0.115519,
+        "hindu": 0.000692,
+        "buddhist": 1.5e-05,
+        "jewish": 1.5e-05,
+        "unaffiliated": 0.009413,
+        "other": 0.000721
+      },
+      "avg_household_size": 4.28,
+      "household_structure": {
+        "nuclear": 0.451,
+        "extended": 0.3185,
+        "single_parent": 0.1466,
+        "other": 0.0839
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MYS": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2000,
+        "household_structure": 2000
+      },
+      "religions": {
+        "christian": 0.091532,
+        "muslim": 0.641171,
+        "hindu": 0.061222,
+        "buddhist": 0.188756,
+        "jewish": 0.0,
+        "unaffiliated": 0.008447,
+        "other": 0.008872
+      },
+      "avg_household_size": 4.56,
+      "household_structure": {
+        "nuclear": 0.59776,
+        "extended": 0.218422,
+        "single_parent": 0.052505,
+        "other": 0.131313
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "MYT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.005216,
+        "muslim": 0.988388,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.001796,
+        "other": 0.0046
+      },
+      "avg_household_size": 4.05,
+      "household_structure": {
+        "nuclear": 0.50415,
+        "extended": 0.0,
+        "single_parent": 0.190081,
+        "other": 0.305769
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "NAM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2013,
+        "household_structure": 2013
+      },
+      "religions": {
+        "christian": 0.90536,
+        "muslim": 0.00119,
+        "hindu": 0.000522,
+        "buddhist": 0.000281,
+        "jewish": 4e-05,
+        "unaffiliated": 0.056313,
+        "other": 0.036294
+      },
+      "avg_household_size": 4.24,
+      "household_structure": {
+        "nuclear": 0.176,
+        "extended": 0.4664,
+        "single_parent": 0.0841,
+        "other": 0.2735
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "NCL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.851028,
+        "muslim": 0.027602,
+        "hindu": 0.0,
+        "buddhist": 0.006249,
+        "jewish": 0.00035,
+        "unaffiliated": 0.10524,
+        "other": 0.009531
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "NER": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.005562,
+        "muslim": 0.981333,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.012242,
+        "other": 0.000863
+      },
+      "avg_household_size": 5.92,
+      "household_structure": {
+        "nuclear": 0.501949,
+        "extended": 0.373563,
+        "single_parent": 0.084992,
+        "other": 0.039496
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "NGA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.433514,
+        "muslim": 0.560666,
+        "hindu": 1e-06,
+        "buddhist": 5e-06,
+        "jewish": 0.0,
+        "unaffiliated": 0.003793,
+        "other": 0.002021
+      },
+      "avg_household_size": 4.66,
+      "household_structure": {
+        "nuclear": 0.4614,
+        "extended": 0.2819,
+        "single_parent": 0.093,
+        "other": 0.1637
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "NIC": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2005,
+        "household_structure": 2005
+      },
+      "religions": {
+        "christian": 0.84806,
+        "muslim": 4.6e-05,
+        "hindu": 0.0,
+        "buddhist": 4.3e-05,
+        "jewish": 1.5e-05,
+        "unaffiliated": 0.133042,
+        "other": 0.018794
+      },
+      "avg_household_size": 4.92,
+      "household_structure": {
+        "nuclear": 0.450555,
+        "extended": 0.339966,
+        "single_parent": 0.09929,
+        "other": 0.110189
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "NIU": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "NLD": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.351031,
+        "muslim": 0.055007,
+        "hindu": 0.005628,
+        "buddhist": 0.002988,
+        "jewish": 0.00175,
+        "unaffiliated": 0.541162,
+        "other": 0.042434
+      },
+      "avg_household_size": 2.23,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "NOR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.714224,
+        "muslim": 0.041137,
+        "hindu": 0.002305,
+        "buddhist": 0.006878,
+        "jewish": 0.000963,
+        "unaffiliated": 0.224515,
+        "other": 0.009978
+      },
+      "avg_household_size": 2.22,
+      "household_structure": {
+        "nuclear": 0.4849,
+        "extended": 0.0,
+        "single_parent": 0.0838,
+        "other": 0.4313
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "NPL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.017584,
+        "muslim": 0.050839,
+        "hindu": 0.81184,
+        "buddhist": 0.082087,
+        "jewish": 0.0,
+        "unaffiliated": 1.3e-05,
+        "other": 0.037637
+      },
+      "avg_household_size": 4.25,
+      "household_structure": {
+        "nuclear": 0.4176,
+        "extended": 0.4172,
+        "single_parent": 0.1126,
+        "other": 0.0526
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "NRU": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "NZL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.403233,
+        "muslim": 0.013594,
+        "hindu": 0.027887,
+        "buddhist": 0.011925,
+        "jewish": 0.001108,
+        "unaffiliated": 0.513548,
+        "other": 0.028705
+      },
+      "avg_household_size": 2.6,
+      "household_structure": {
+        "nuclear": 0.5083,
+        "extended": 0.0,
+        "single_parent": 0.0822,
+        "other": 0.4095
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "OMN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2003,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.08071,
+        "muslim": 0.817873,
+        "hindu": 0.095314,
+        "buddhist": 0.001121,
+        "jewish": 7.1e-05,
+        "unaffiliated": 0.001403,
+        "other": 0.003508
+      },
+      "avg_household_size": 8.02,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "PAK": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2013,
+        "household_structure": 2013
+      },
+      "religions": {
+        "christian": 0.012718,
+        "muslim": 0.965444,
+        "hindu": 0.021397,
+        "buddhist": 0.000105,
+        "jewish": 1e-06,
+        "unaffiliated": 0.000127,
+        "other": 0.000208
+      },
+      "avg_household_size": 6.8,
+      "household_structure": {
+        "nuclear": 0.4144,
+        "extended": 0.4884,
+        "single_parent": 0.0643,
+        "other": 0.0329
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "PAN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2013,
+        "household_structure": 2013
+      },
+      "religions": {
+        "christian": 0.91158,
+        "muslim": 0.000531,
+        "hindu": 0.000931,
+        "buddhist": 0.001714,
+        "jewish": 0.002329,
+        "unaffiliated": 0.062104,
+        "other": 0.020811
+      },
+      "avg_household_size": 3.64,
+      "household_structure": {
+        "nuclear": 0.4456,
+        "extended": 0.2712,
+        "single_parent": 0.1146,
+        "other": 0.1686
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "PER": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.94492,
+        "muslim": 0.000216,
+        "hindu": 9.5e-05,
+        "buddhist": 0.000319,
+        "jewish": 5.7e-05,
+        "unaffiliated": 0.051067,
+        "other": 0.003326
+      },
+      "avg_household_size": 3.46,
+      "household_structure": {
+        "nuclear": 0.4021,
+        "extended": 0.0,
+        "single_parent": 0.1374,
+        "other": 0.4605
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "PHL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.914612,
+        "muslim": 0.064623,
+        "hindu": 1.3e-05,
+        "buddhist": 0.000364,
+        "jewish": 5e-06,
+        "unaffiliated": 0.000411,
+        "other": 0.019972
+      },
+      "avg_household_size": 4.23,
+      "household_structure": {
+        "nuclear": 0.4878,
+        "extended": 0.3077,
+        "single_parent": 0.0793,
+        "other": 0.1252
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "PLW": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "PNG": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2000,
+        "household_structure": 2000
+      },
+      "religions": {
+        "christian": 0.990898,
+        "muslim": 0.000748,
+        "hindu": 2.3e-05,
+        "buddhist": 2.8e-05,
+        "jewish": 1e-05,
+        "unaffiliated": 0.003105,
+        "other": 0.005188
+      },
+      "avg_household_size": 5.43,
+      "household_structure": {
+        "nuclear": 0.4858,
+        "extended": 0.348,
+        "single_parent": 0.082,
+        "other": 0.0842
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "POL": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.911884,
+        "muslim": 7.3e-05,
+        "hindu": 5.2e-05,
+        "buddhist": 0.000107,
+        "jewish": 0.000117,
+        "unaffiliated": 0.086456,
+        "other": 0.001311
+      },
+      "avg_household_size": 2.82,
+      "household_structure": {
+        "nuclear": 0.4675,
+        "extended": 0.0,
+        "single_parent": 0.1144,
+        "other": 0.4181
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "PRI": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.888382,
+        "muslim": 0.001084,
+        "hindu": 0.00118,
+        "buddhist": 0.002201,
+        "jewish": 0.000458,
+        "unaffiliated": 0.103799,
+        "other": 0.002896
+      },
+      "avg_household_size": 2.67,
+      "household_structure": {
+        "nuclear": 0.446755,
+        "extended": 0.138886,
+        "single_parent": 0.162484,
+        "other": 0.251875
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "PRK": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2008,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.00384,
+        "muslim": 0.0001,
+        "hindu": 1.6e-05,
+        "buddhist": 0.015169,
+        "jewish": 0.0,
+        "unaffiliated": 0.728675,
+        "other": 0.2522
+      },
+      "avg_household_size": 3.93,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "PRT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.850745,
+        "muslim": 0.004088,
+        "hindu": 0.00219,
+        "buddhist": 0.001992,
+        "jewish": 0.000327,
+        "unaffiliated": 0.137809,
+        "other": 0.002849
+      },
+      "avg_household_size": 2.61,
+      "household_structure": {
+        "nuclear": 0.585441,
+        "extended": 0.111689,
+        "single_parent": 0.082492,
+        "other": 0.220378
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "PRY": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.935278,
+        "muslim": 0.000113,
+        "hindu": 0.0,
+        "buddhist": 0.000227,
+        "jewish": 0.000166,
+        "unaffiliated": 0.042477,
+        "other": 0.021739
+      },
+      "avg_household_size": 3.87,
+      "household_structure": {
+        "nuclear": 0.4766,
+        "extended": 0.2915,
+        "single_parent": 0.0931,
+        "other": 0.1388
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "PSE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.010045,
+        "muslim": 0.989658,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.0,
+        "other": 0.000297
+      },
+      "avg_household_size": 5.06,
+      "household_structure": {
+        "nuclear": 0.7945,
+        "extended": 0.1057,
+        "single_parent": 0.0564,
+        "other": 0.0434
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "PYF": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": 2007
+      },
+      "religions": {
+        "christian": 0.934462,
+        "muslim": 0.003246,
+        "hindu": 0.000629,
+        "buddhist": 0.000936,
+        "jewish": 0.000539,
+        "unaffiliated": 0.050355,
+        "other": 0.009833
+      },
+      "avg_household_size": null,
+      "household_structure": {
+        "nuclear": 0.5406,
+        "extended": 0.0,
+        "single_parent": 0.0745,
+        "other": 0.3849
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "QAT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.125484,
+        "muslim": 0.758918,
+        "hindu": 0.106295,
+        "buddhist": 0.002184,
+        "jewish": 0.000109,
+        "unaffiliated": 0.002736,
+        "other": 0.004274
+      },
+      "avg_household_size": 4.67,
+      "household_structure": {
+        "nuclear": 0.638,
+        "extended": 0.0701,
+        "single_parent": 0.0145,
+        "other": 0.2774
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "REU": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.875329,
+        "muslim": 0.041668,
+        "hindu": 0.0451,
+        "buddhist": 0.001856,
+        "jewish": 0.000835,
+        "unaffiliated": 0.020871,
+        "other": 0.014341
+      },
+      "avg_household_size": 2.64,
+      "household_structure": {
+        "nuclear": 0.454745,
+        "extended": 0.0,
+        "single_parent": 0.188519,
+        "other": 0.356736
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "ROU": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.985419,
+        "muslim": 0.003558,
+        "hindu": 0.0002,
+        "buddhist": 0.000297,
+        "jewish": 0.000453,
+        "unaffiliated": 0.009396,
+        "other": 0.000677
+      },
+      "avg_household_size": 2.67,
+      "household_structure": {
+        "nuclear": 0.458046,
+        "extended": 0.173417,
+        "single_parent": 0.077108,
+        "other": 0.291429
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "RUS": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.699259,
+        "muslim": 0.08193,
+        "hindu": 0.000712,
+        "buddhist": 0.003524,
+        "jewish": 0.000841,
+        "unaffiliated": 0.201982,
+        "other": 0.011752
+      },
+      "avg_household_size": 2.58,
+      "household_structure": {
+        "nuclear": 0.386862,
+        "extended": 0.226077,
+        "single_parent": 0.116588,
+        "other": 0.270473
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "RWA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2020,
+        "household_structure": 2020
+      },
+      "religions": {
+        "christian": 0.970336,
+        "muslim": 0.018076,
+        "hindu": 3.8e-05,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.010079,
+        "other": 0.001471
+      },
+      "avg_household_size": 4.28,
+      "household_structure": {
+        "nuclear": 0.474253,
+        "extended": 0.221078,
+        "single_parent": 0.145085,
+        "other": 0.159584
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SAU": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.043777,
+        "muslim": 0.926939,
+        "hindu": 0.026221,
+        "buddhist": 0.000735,
+        "jewish": 2.7e-05,
+        "unaffiliated": 0.001121,
+        "other": 0.00118
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "SDN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.00488,
+        "muslim": 0.988555,
+        "hindu": 1.2e-05,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.005632,
+        "other": 0.000921
+      },
+      "avg_household_size": 5.89,
+      "household_structure": {
+        "nuclear": 0.638163,
+        "extended": 0.265527,
+        "single_parent": 0.077208,
+        "other": 0.019102
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SEN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.024034,
+        "muslim": 0.975565,
+        "hindu": 0.0,
+        "buddhist": 3e-06,
+        "jewish": 3e-06,
+        "unaffiliated": 0.000207,
+        "other": 0.000188
+      },
+      "avg_household_size": 8.66,
+      "household_structure": {
+        "nuclear": 0.167817,
+        "extended": 0.627063,
+        "single_parent": 0.061206,
+        "other": 0.143914
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SGP": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2020,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.187589,
+        "muslim": 0.161386,
+        "hindu": 0.052946,
+        "buddhist": 0.308016,
+        "jewish": 0.000152,
+        "unaffiliated": 0.198961,
+        "other": 0.09095
+      },
+      "avg_household_size": 2.95,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "SHN": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "SLB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.950224,
+        "muslim": 0.003399,
+        "hindu": 7.2e-05,
+        "buddhist": 0.003399,
+        "jewish": 0.0,
+        "unaffiliated": 0.003275,
+        "other": 0.039631
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "SLE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.198293,
+        "muslim": 0.801467,
+        "hindu": 9.7e-05,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.00012,
+        "other": 2.3e-05
+      },
+      "avg_household_size": 5.29,
+      "household_structure": {
+        "nuclear": 0.2847,
+        "extended": 0.5252,
+        "single_parent": 0.072,
+        "other": 0.1181
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SLV": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.871083,
+        "muslim": 3.5e-05,
+        "hindu": 1.9e-05,
+        "buddhist": 6.7e-05,
+        "jewish": 1.6e-05,
+        "unaffiliated": 0.11882,
+        "other": 0.00996
+      },
+      "avg_household_size": 3.92,
+      "household_structure": {
+        "nuclear": 0.4534,
+        "extended": 0.3122,
+        "single_parent": 0.1167,
+        "other": 0.1177
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SMR": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "SOM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.000262,
+        "muslim": 0.998334,
+        "hindu": 0.0004,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.000161,
+        "other": 0.000843
+      },
+      "avg_household_size": 6.16,
+      "household_structure": {
+        "nuclear": 0.472,
+        "extended": 0.3357,
+        "single_parent": 0.1389,
+        "other": 0.0534
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SPM": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": null,
+      "avg_household_size": 2.26,
+      "household_structure": {
+        "nuclear": 0.5699,
+        "extended": 0.0,
+        "single_parent": 0.0809,
+        "other": 0.3492
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "SRB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.915355,
+        "muslim": 0.044201,
+        "hindu": 3.5e-05,
+        "buddhist": 0.000145,
+        "jewish": 9.6e-05,
+        "unaffiliated": 0.040089,
+        "other": 7.9e-05
+      },
+      "avg_household_size": 2.85,
+      "household_structure": {
+        "nuclear": 0.451245,
+        "extended": 0.238124,
+        "single_parent": 0.081508,
+        "other": 0.229123
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SSD": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2010,
+        "household_structure": 2010
+      },
+      "religions": {
+        "christian": 0.605016,
+        "muslim": 0.06223,
+        "hindu": 2e-05,
+        "buddhist": 2.3e-05,
+        "jewish": 0.0,
+        "unaffiliated": 0.004403,
+        "other": 0.328308
+      },
+      "avg_household_size": 5.98,
+      "household_structure": {
+        "nuclear": 0.352435,
+        "extended": 0.459446,
+        "single_parent": 0.147015,
+        "other": 0.041104
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "STP": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.844359,
+        "muslim": 0.000915,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.096932,
+        "other": 0.057794
+      },
+      "avg_household_size": 4.06,
+      "household_structure": {
+        "nuclear": 0.447456,
+        "extended": 0.245575,
+        "single_parent": 0.157384,
+        "other": 0.149585
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SUR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.527869,
+        "muslim": 0.130902,
+        "hindu": 0.224537,
+        "buddhist": 0.003838,
+        "jewish": 0.000329,
+        "unaffiliated": 0.081093,
+        "other": 0.031432
+      },
+      "avg_household_size": 3.86,
+      "household_structure": {
+        "nuclear": 0.4007,
+        "extended": 0.3356,
+        "single_parent": 0.1135,
+        "other": 0.1502
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SVK": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.737453,
+        "muslim": 0.000548,
+        "hindu": 0.000178,
+        "buddhist": 0.001227,
+        "jewish": 0.000379,
+        "unaffiliated": 0.253297,
+        "other": 0.006918
+      },
+      "avg_household_size": 2.9,
+      "household_structure": {
+        "nuclear": 0.4172,
+        "extended": 0.0,
+        "single_parent": 0.1051,
+        "other": 0.4777
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "SVN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.654155,
+        "muslim": 0.016086,
+        "hindu": 0.000106,
+        "buddhist": 0.000384,
+        "jewish": 0.000231,
+        "unaffiliated": 0.322674,
+        "other": 0.006364
+      },
+      "avg_household_size": 2.47,
+      "household_structure": {
+        "nuclear": 0.4303,
+        "extended": 0.0,
+        "single_parent": 0.1317,
+        "other": 0.438
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "SWE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.607712,
+        "muslim": 0.080992,
+        "hindu": 0.00452,
+        "buddhist": 0.008397,
+        "jewish": 0.001584,
+        "unaffiliated": 0.289064,
+        "other": 0.007731
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "SWZ": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2014,
+        "household_structure": 2014
+      },
+      "religions": {
+        "christian": 0.932283,
+        "muslim": 0.001357,
+        "hindu": 0.001272,
+        "buddhist": 0.000229,
+        "jewish": 0.00017,
+        "unaffiliated": 0.06156,
+        "other": 0.003129
+      },
+      "avg_household_size": 4.04,
+      "household_structure": {
+        "nuclear": 0.186619,
+        "extended": 0.39974,
+        "single_parent": 0.129213,
+        "other": 0.284428
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "SXM": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": null,
+      "avg_household_size": 2.58,
+      "household_structure": {
+        "nuclear": 0.4269,
+        "extended": 0.0,
+        "single_parent": 0.1614,
+        "other": 0.4117
+      },
+      "household_structure_source": "DYB",
+      "household_structure_detail": "partial_no_extended_disaggregation"
+    },
+    "SYC": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2002,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.939518,
+        "muslim": 0.008931,
+        "hindu": 0.014492,
+        "buddhist": 0.007581,
+        "jewish": 0.0,
+        "unaffiliated": 0.023605,
+        "other": 0.005873
+      },
+      "avg_household_size": 3.78,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "SYR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2006,
+        "household_structure": 2006
+      },
+      "religions": {
+        "christian": 0.038407,
+        "muslim": 0.94166,
+        "hindu": 0.0001,
+        "buddhist": 0.0,
+        "jewish": 6e-06,
+        "unaffiliated": 0.0198,
+        "other": 2.7e-05
+      },
+      "avg_household_size": 5.65,
+      "household_structure": {
+        "nuclear": 0.80032,
+        "extended": 0.119688,
+        "single_parent": 0.055594,
+        "other": 0.024398
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TCA": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": null,
+      "avg_household_size": 2.37,
+      "household_structure": {
+        "nuclear": 0.3478,
+        "extended": 0.1295,
+        "single_parent": 0.1378,
+        "other": 0.3849
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TCD": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.388941,
+        "muslim": 0.563577,
+        "hindu": 0.0001,
+        "buddhist": 0.000109,
+        "jewish": 0.0,
+        "unaffiliated": 0.031347,
+        "other": 0.015926
+      },
+      "avg_household_size": 5.97,
+      "household_structure": {
+        "nuclear": 0.4927,
+        "extended": 0.3444,
+        "single_parent": 0.1055,
+        "other": 0.0574
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TGO": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.568843,
+        "muslim": 0.161381,
+        "hindu": 1.2e-05,
+        "buddhist": 1.5e-05,
+        "jewish": 3e-06,
+        "unaffiliated": 0.080128,
+        "other": 0.189618
+      },
+      "avg_household_size": 4.35,
+      "household_structure": {
+        "nuclear": 0.372537,
+        "extended": 0.326033,
+        "single_parent": 0.118012,
+        "other": 0.183418
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "THA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.010336,
+        "muslim": 0.045146,
+        "hindu": 0.000404,
+        "buddhist": 0.943924,
+        "jewish": 3e-06,
+        "unaffiliated": 0.000126,
+        "other": 6.1e-05
+      },
+      "avg_household_size": 2.84,
+      "household_structure": {
+        "nuclear": 0.387439,
+        "extended": 0.318432,
+        "single_parent": 0.071007,
+        "other": 0.223122
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TJK": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2017,
+        "household_structure": 2017
+      },
+      "religions": {
+        "christian": 0.010002,
+        "muslim": 0.989141,
+        "hindu": 3.7e-05,
+        "buddhist": 4.2e-05,
+        "jewish": 0.0,
+        "unaffiliated": 0.000746,
+        "other": 3.2e-05
+      },
+      "avg_household_size": 5.99,
+      "household_structure": {
+        "nuclear": 0.3745,
+        "extended": 0.5301,
+        "single_parent": 0.064,
+        "other": 0.0314
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TKL": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2011,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": 5.24,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "TKM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.056152,
+        "muslim": 0.94288,
+        "hindu": 1.6e-05,
+        "buddhist": 6.7e-05,
+        "jewish": 3.2e-05,
+        "unaffiliated": 0.000719,
+        "other": 0.000134
+      },
+      "avg_household_size": 5.22,
+      "household_structure": {
+        "nuclear": 0.40124,
+        "extended": 0.483348,
+        "single_parent": 0.075608,
+        "other": 0.039804
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TLS": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.995353,
+        "muslim": 0.002567,
+        "hindu": 0.000129,
+        "buddhist": 0.000303,
+        "jewish": 0.0,
+        "unaffiliated": 0.000639,
+        "other": 0.001009
+      },
+      "avg_household_size": 5.27,
+      "household_structure": {
+        "nuclear": 0.49015,
+        "extended": 0.354565,
+        "single_parent": 0.082192,
+        "other": 0.073093
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TON": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.97764,
+        "muslim": 0.000605,
+        "hindu": 0.000788,
+        "buddhist": 0.000586,
+        "jewish": 0.0,
+        "unaffiliated": 0.005813,
+        "other": 0.014568
+      },
+      "avg_household_size": 5.3,
+      "household_structure": {
+        "nuclear": 0.3829,
+        "extended": 0.4531,
+        "single_parent": 0.0699,
+        "other": 0.0941
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TTO": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2011,
+        "household_structure": 2011
+      },
+      "religions": {
+        "christian": 0.700175,
+        "muslim": 0.054643,
+        "hindu": 0.206172,
+        "buddhist": 0.000294,
+        "jewish": 0.000198,
+        "unaffiliated": 0.024485,
+        "other": 0.014033
+      },
+      "avg_household_size": 3.29,
+      "household_structure": {
+        "nuclear": 0.40404,
+        "extended": 0.248825,
+        "single_parent": 0.131413,
+        "other": 0.215722
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TUN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.002467,
+        "muslim": 0.993038,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 8.2e-05,
+        "unaffiliated": 0.004413,
+        "other": 0.0
+      },
+      "avg_household_size": 3.89,
+      "household_structure": {
+        "nuclear": 0.719271,
+        "extended": 0.126113,
+        "single_parent": 0.085209,
+        "other": 0.069407
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TUR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2004,
+        "household_structure": 2004
+      },
+      "religions": {
+        "christian": 0.00136,
+        "muslim": 0.971069,
+        "hindu": 0.000431,
+        "buddhist": 0.000529,
+        "jewish": 0.000293,
+        "unaffiliated": 0.02529,
+        "other": 0.001028
+      },
+      "avg_household_size": 4.07,
+      "household_structure": {
+        "nuclear": 0.6841,
+        "extended": 0.1946,
+        "single_parent": 0.0459,
+        "other": 0.0754
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TUV": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": null,
+      "avg_household_size": 6.05,
+      "household_structure": {
+        "nuclear": 0.19638,
+        "extended": 0.606839,
+        "single_parent": 0.043296,
+        "other": 0.153485
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "TWN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.055393,
+        "muslim": 0.004978,
+        "hindu": 0.0,
+        "buddhist": 0.191888,
+        "jewish": 0.0,
+        "unaffiliated": 0.230918,
+        "other": 0.516823
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "TZA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.646916,
+        "muslim": 0.298678,
+        "hindu": 6.5e-05,
+        "buddhist": 2e-06,
+        "jewish": 2e-06,
+        "unaffiliated": 0.034782,
+        "other": 0.019555
+      },
+      "avg_household_size": 4.85,
+      "household_structure": {
+        "nuclear": 0.410241,
+        "extended": 0.310431,
+        "single_parent": 0.073007,
+        "other": 0.206321
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "UGA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.877444,
+        "muslim": 0.114129,
+        "hindu": 5.3e-05,
+        "buddhist": 8e-06,
+        "jewish": 1e-05,
+        "unaffiliated": 0.000949,
+        "other": 0.007407
+      },
+      "avg_household_size": 4.87,
+      "household_structure": {
+        "nuclear": 0.388,
+        "extended": 0.3383,
+        "single_parent": 0.1135,
+        "other": 0.1602
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "UKR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.834298,
+        "muslim": 0.005678,
+        "hindu": 0.000127,
+        "buddhist": 0.003344,
+        "jewish": 0.000957,
+        "unaffiliated": 0.151446,
+        "other": 0.00415
+      },
+      "avg_household_size": 2.53,
+      "household_structure": {
+        "nuclear": 0.4483,
+        "extended": 0.1945,
+        "single_parent": 0.1,
+        "other": 0.2572
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "URY": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2012,
+        "household_structure": 2012
+      },
+      "religions": {
+        "christian": 0.444913,
+        "muslim": 0.000893,
+        "hindu": 0.0,
+        "buddhist": 0.0,
+        "jewish": 0.004783,
+        "unaffiliated": 0.524098,
+        "other": 0.025313
+      },
+      "avg_household_size": 3.02,
+      "household_structure": {
+        "nuclear": 0.5251,
+        "extended": 0.1816,
+        "single_parent": 0.0948,
+        "other": 0.1985
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "USA": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2015,
+        "household_structure": 2015
+      },
+      "religions": {
+        "christian": 0.6401,
+        "muslim": 0.011924,
+        "hindu": 0.008943,
+        "buddhist": 0.012917,
+        "jewish": 0.016892,
+        "unaffiliated": 0.2973,
+        "other": 0.011924
+      },
+      "avg_household_size": 2.49,
+      "household_structure": {
+        "nuclear": 0.486051,
+        "extended": 0.090191,
+        "single_parent": 0.091291,
+        "other": 0.332467
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "UZB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2006,
+        "household_structure": 2006
+      },
+      "religions": {
+        "christian": 0.027753,
+        "muslim": 0.956221,
+        "hindu": 0.000275,
+        "buddhist": 0.000148,
+        "jewish": 8.4e-05,
+        "unaffiliated": 0.00552,
+        "other": 0.009999
+      },
+      "avg_household_size": 5.22,
+      "household_structure": {
+        "nuclear": 0.5333,
+        "extended": 0.3594,
+        "single_parent": 0.0574,
+        "other": 0.0499
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "VAT": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "VCT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.863141,
+        "muslim": 0.001071,
+        "hindu": 0.000855,
+        "buddhist": 0.0,
+        "jewish": 0.0,
+        "unaffiliated": 0.078639,
+        "other": 0.056294
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "VEN": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2001,
+        "household_structure": 2001
+      },
+      "religions": {
+        "christian": 0.881154,
+        "muslim": 0.000491,
+        "hindu": 0.0,
+        "buddhist": 0.000213,
+        "jewish": 0.000175,
+        "unaffiliated": 0.097278,
+        "other": 0.020689
+      },
+      "avg_household_size": 4.33,
+      "household_structure": {
+        "nuclear": 0.4511,
+        "extended": 0.3223,
+        "single_parent": 0.1049,
+        "other": 0.1217
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "VGB": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "VIR": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": {
+        "christian": 0.944811,
+        "muslim": 0.001053,
+        "hindu": 0.004204,
+        "buddhist": 0.0,
+        "jewish": 0.003333,
+        "unaffiliated": 0.040317,
+        "other": 0.006282
+      },
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "VNM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2020,
+        "household_structure": 2020
+      },
+      "religions": {
+        "christian": 0.0833,
+        "muslim": 0.000721,
+        "hindu": 0.000413,
+        "buddhist": 0.230208,
+        "jewish": 1e-06,
+        "unaffiliated": 0.676737,
+        "other": 0.00862
+      },
+      "avg_household_size": 3.44,
+      "household_structure": {
+        "nuclear": 0.518653,
+        "extended": 0.293929,
+        "single_parent": 0.072507,
+        "other": 0.114911
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "VUT": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2007,
+        "household_structure": 2007
+      },
+      "religions": {
+        "christian": 0.835037,
+        "muslim": 0.000193,
+        "hindu": 0.000193,
+        "buddhist": 0.00016,
+        "jewish": 0.000128,
+        "unaffiliated": 0.013665,
+        "other": 0.150624
+      },
+      "avg_household_size": 5.08,
+      "household_structure": {
+        "nuclear": 0.6271,
+        "extended": 0.2982,
+        "single_parent": 0.0355,
+        "other": 0.0392
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "WLF": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": null,
+        "household_structure": null
+      },
+      "religions": null,
+      "avg_household_size": null,
+      "household_structure": null,
+      "household_structure_source": null,
+      "household_structure_detail": null
+    },
+    "WSM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.976343,
+        "muslim": 0.000253,
+        "hindu": 0.000372,
+        "buddhist": 0.000372,
+        "jewish": 9.3e-05,
+        "unaffiliated": 0.000642,
+        "other": 0.021925
+      },
+      "avg_household_size": 6.6,
+      "household_structure": {
+        "nuclear": 0.311769,
+        "extended": 0.582442,
+        "single_parent": 0.045495,
+        "other": 0.060294
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "XKX": {
+      "source_years": {
+        "religions": null,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": null,
+      "avg_household_size": 4.9,
+      "household_structure": {
+        "nuclear": 0.488152,
+        "extended": 0.417058,
+        "single_parent": 0.055994,
+        "other": 0.038796
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    },
+    "YEM": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2013,
+        "household_structure": 2013
+      },
+      "religions": {
+        "christian": 0.000557,
+        "muslim": 0.998631,
+        "hindu": 7.7e-05,
+        "buddhist": 5e-06,
+        "jewish": 2e-06,
+        "unaffiliated": 0.000616,
+        "other": 0.000112
+      },
+      "avg_household_size": 6.67,
+      "household_structure": {
+        "nuclear": 0.6142,
+        "extended": 0.3225,
+        "single_parent": 0.0429,
+        "other": 0.0204
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "ZAF": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2016,
+        "household_structure": 2016
+      },
+      "religions": {
+        "christian": 0.852571,
+        "muslim": 0.016049,
+        "hindu": 0.01065,
+        "buddhist": 0.000355,
+        "jewish": 0.000652,
+        "unaffiliated": 0.031221,
+        "other": 0.088502
+      },
+      "avg_household_size": 3.2,
+      "household_structure": {
+        "nuclear": 0.277328,
+        "extended": 0.321432,
+        "single_parent": 0.120012,
+        "other": 0.281228
+      },
+      "household_structure_source": "IPUMS",
+      "household_structure_detail": "full_microdata"
+    },
+    "ZMB": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2018,
+        "household_structure": 2018
+      },
+      "religions": {
+        "christian": 0.982803,
+        "muslim": 0.005113,
+        "hindu": 0.000161,
+        "buddhist": 1.9e-05,
+        "jewish": 1e-05,
+        "unaffiliated": 0.000598,
+        "other": 0.011296
+      },
+      "avg_household_size": 5.0,
+      "household_structure": {
+        "nuclear": 0.3901,
+        "extended": 0.4106,
+        "single_parent": 0.0964,
+        "other": 0.1029
+      },
+      "household_structure_source": "DHS",
+      "household_structure_detail": "full_microdata"
+    },
+    "ZWE": {
+      "source_years": {
+        "religions": 2020,
+        "avg_household_size": 2019,
+        "household_structure": 2019
+      },
+      "religions": {
+        "christian": 0.872002,
+        "muslim": 0.005291,
+        "hindu": 0.000381,
+        "buddhist": 0.000372,
+        "jewish": 1.3e-05,
+        "unaffiliated": 0.105399,
+        "other": 0.016542
+      },
+      "avg_household_size": 4.02,
+      "household_structure": {
+        "nuclear": 0.317732,
+        "extended": 0.370337,
+        "single_parent": 0.130313,
+        "other": 0.181618
+      },
+      "household_structure_source": "MICS",
+      "household_structure_detail": "full_microdata"
+    }
+  }
+}

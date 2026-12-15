@@ -1,0 +1,1347 @@
+{
+  "provenance": {
+    "domain": "visual_dollar_street",
+    "schema_version": "2.0.0",
+    "generated_at": "2026-12-14T17:14:10Z",
+    "sources": [
+      {
+        "name": "Gapminder Dollar Street",
+        "url": "https://www.gapminder.org/dollar-street/",
+        "notes": "Material culture reference across 4 global PPP income levels for beds, toothbrushes/washing, kitchens/stoves, drinking water vessels, lighting, schoolbags, and toys."
+      },
+      {
+        "name": "World Bank 2017 PPP Poverty & Inequality Platform Tiers",
+        "url": "https://pip.worldbank.org/",
+        "notes": "Tier 1 (<$2.15/day, ~$65/mo), Tier 2 ($2.15-$6.85/day, ~$65-$205/mo), Tier 3 ($6.85-$32/day, ~$205-$960/mo), Tier 4 (>$32/day, >$960/mo)."
+      },
+      {
+        "name": "Köppen-Geiger & UN M49 Sub-region Classification",
+        "notes": "Aligned with the 7 climate_geo_tag enums in data/raw/demographics.json."
+      }
+    ],
+    "art_style_bible": {
+      "perspective": "First-person 2.5D diorama perspective looking slightly downward (15-20 degrees) from an 8-12 year old child's eye level, with clear foreground, midground, and background depth.",
+      "rendering_style": "Warm illustrated children's picture-book style (gouache and soft watercolor textures, subtle paper grain, gentle hand-drawn ink outlines, no harsh photorealism or bleak greyscale).",
+      "color_palette": "Warm, inviting, natural daylight-harmonized storybook palette: terracotta, ochre, sage green, sky blue, warm timber, soft cream, adjusted dynamically by time-of-day lighting presets.",
+      "representation_principles": [
+        "Dignity-first framing inspired by Gapminder Dollar Street: every home—regardless of income tier—is shown with warmth, human agency, cleanliness efforts, and lived-in care.",
+        "No poverty tourism or stereotypes: focus on authentic material objects (fuel, water vessels, sleeping mats, lighting) rather than exaggerated clutter.",
+        "Child-safe 8-12yo UX: clear silhouettes for clickable hotspots, no distressing imagery, gentle breathing-glow compatibility."
+      ]
+    }
+  },
+  "layer_1_environments": {
+    "base_backdrops": [
+      {
+        "id": "env_tropical_wet_urban",
+        "climate_geo_tag": "tropical_wet",
+        "urban_rural": "urban",
+        "name_zh": "熱帶濕潤都市街區",
+        "visual_elements": [
+          "lush palm and banyan street trees",
+          "painted concrete shophouses with corrugated awnings",
+          "overhead utility wires",
+          "puddles reflecting sky from tropical rain"
+        ],
+        "art_prompt_en": "2.5D storybook background of a lively tropical wet urban neighborhood, colorful low-rise concrete buildings with corrugated rain awnings, lush palm trees, damp paved street, warm humid atmosphere, gouache illustration."
+      },
+      {
+        "id": "env_tropical_wet_rural",
+        "climate_geo_tag": "tropical_wet",
+        "urban_rural": "rural",
+        "name_zh": "熱帶濕潤鄉村聚落",
+        "visual_elements": [
+          "dense emerald banana groves and coconut palms",
+          "stilted timber or bamboo-woven houses",
+          "reddish-brown dirt footpath",
+          "misty green hills in the distance"
+        ],
+        "art_prompt_en": "2.5D storybook background of a tropical wet rural village, wooden stilt houses with thatched or tin roofs, dense banana and coconut trees, warm red-earth path, soft tropical mist, gouache illustration."
+      },
+      {
+        "id": "env_tropical_dry_urban",
+        "climate_geo_tag": "tropical_dry",
+        "urban_rural": "urban",
+        "name_zh": "熱帶乾濕季都市社區",
+        "visual_elements": [
+          "sun-baked terracotta and pastel plaster walls",
+          "acacia trees providing dappled shade",
+          "bustling street-side stalls with cloth canopies",
+          "warm dusty golden air"
+        ],
+        "art_prompt_en": "2.5D storybook background of a tropical dry-season city street, warm ochre and pastel plaster buildings, shady acacia trees, colorful fabric market awnings, sunlit dusty road, gouache illustration."
+      },
+      {
+        "id": "env_tropical_dry_rural",
+        "climate_geo_tag": "tropical_dry",
+        "urban_rural": "rural",
+        "name_zh": "熱帶草原鄉村聚落",
+        "visual_elements": [
+          "wide golden savanna grass and baobab or acacia trees",
+          "round or rectangular mud-brick homes with thatch roofs",
+          "hard-packed sandy courtyard",
+          "bright expansive sky"
+        ],
+        "art_prompt_en": "2.5D storybook background of a tropical dry rural village, mud-brick cottages with thatched roofs, golden savanna grasses and wide-canopy acacia trees under a bright warm sky, gouache illustration."
+      },
+      {
+        "id": "env_arid_urban",
+        "climate_geo_tag": "arid",
+        "urban_rural": "urban",
+        "name_zh": "乾燥沙漠綠洲都市",
+        "visual_elements": [
+          "sandstone and sun-bleached stucco apartment blocks",
+          "arched doorways and shaded narrow alleys",
+          "date palms near a courtyard",
+          "crisp dry sunlight"
+        ],
+        "art_prompt_en": "2.5D storybook background of an arid desert city, warm sandstone and cream stucco buildings with small shaded windows and arched doorways, date palms, bright clear sky, gouache illustration."
+      },
+      {
+        "id": "env_arid_rural",
+        "climate_geo_tag": "arid",
+        "urban_rural": "rural",
+        "name_zh": "乾燥荒漠鄉村聚落",
+        "visual_elements": [
+          "rolling sand dunes or rocky desert plateau",
+          "low adobe or stone-walled compound",
+          "hardy desert scrub and occasional date palm",
+          "vast horizon"
+        ],
+        "art_prompt_en": "2.5D storybook background of an arid rural settlement, low sun-dried adobe brick homes, rocky desert plain and distant dunes, hardy scrub bushes, warm clear horizon, gouache illustration."
+      },
+      {
+        "id": "env_temperate_urban",
+        "climate_geo_tag": "temperate",
+        "urban_rural": "urban",
+        "name_zh": "溫帶都市街區",
+        "visual_elements": [
+          "mid-rise brick or concrete apartment buildings",
+          "paved sidewalks with deciduous street trees",
+          "crosswalks and bicycle racks",
+          "soft cloud-dappled sky"
+        ],
+        "art_prompt_en": "2.5D storybook background of a temperate city neighborhood, neat mid-rise apartments and tiled-roof houses, leafy deciduous street trees, paved sidewalk, gentle daylight, gouache illustration."
+      },
+      {
+        "id": "env_temperate_rural",
+        "climate_geo_tag": "temperate",
+        "urban_rural": "rural",
+        "name_zh": "溫帶田園鄉村",
+        "visual_elements": [
+          "patchwork green fields and terraced gardens",
+          "timber or brick farmhouses with pitched tiled roofs",
+          "winding country lane",
+          "gentle rolling hills"
+        ],
+        "art_prompt_en": "2.5D storybook background of a temperate countryside village, tiled-roof farmhouses surrounded by green vegetable plots and rolling hills, winding gravel lane, soft warm clouds, gouache illustration."
+      },
+      {
+        "id": "env_mediterranean_urban",
+        "climate_geo_tag": "mediterranean",
+        "urban_rural": "urban",
+        "name_zh": "地中海型海岸都市",
+        "visual_elements": [
+          "whitewashed or warm limestone buildings with terracotta roofs",
+          "shuttered windows with flower boxes",
+          "cypress trees and glimpse of deep blue sea",
+          "bright coastal sun"
+        ],
+        "art_prompt_en": "2.5D storybook background of a Mediterranean coastal town, cream limestone and terracotta-roofed buildings, wooden shutters, cypress trees, distant sparkling blue sea, gouache illustration."
+      },
+      {
+        "id": "env_mediterranean_rural",
+        "climate_geo_tag": "mediterranean",
+        "urban_rural": "rural",
+        "name_zh": "地中海型丘陵鄉村",
+        "visual_elements": [
+          "silvery-green olive groves and dry-stone walls",
+          "stone farmhouse with red clay roof tiles",
+          "cypress-lined dirt track",
+          "warm golden hills"
+        ],
+        "art_prompt_en": "2.5D storybook background of a Mediterranean rural hillside, rustic stone farmhouse with terracotta roof, silvery olive groves, low stone walls, warm sunlit hills, gouache illustration."
+      },
+      {
+        "id": "env_continental_cold_urban",
+        "climate_geo_tag": "continental_cold",
+        "urban_rural": "urban",
+        "name_zh": "大陸性寒冷都市",
+        "visual_elements": [
+          "sturdy insulated brick or panel apartment blocks with double-glazed windows",
+          "birch and pine trees along wide avenues",
+          "slanted metal roofs for snow shedding",
+          "crisp cool sky"
+        ],
+        "art_prompt_en": "2.5D storybook background of a continental cold-climate city, sturdy colorful insulated apartment blocks, birch and pine trees, wide clean sidewalk, crisp cool daylight, gouache illustration."
+      },
+      {
+        "id": "env_continental_cold_rural",
+        "climate_geo_tag": "continental_cold",
+        "urban_rural": "rural",
+        "name_zh": "大陸性寒冷林間鄉村",
+        "visual_elements": [
+          "steep-roofed wooden cabins with brick chimneys",
+          "birch and evergreen pine forest edge",
+          "wooden fence along a quiet road",
+          "cool clear northern sky"
+        ],
+        "art_prompt_en": "2.5D storybook background of a continental cold rural village, cozy timber houses with pitched roofs and chimneys, birch and pine forest, wooden fences, crisp sky, gouache illustration."
+      },
+      {
+        "id": "env_highland_urban",
+        "climate_geo_tag": "highland",
+        "urban_rural": "urban",
+        "name_zh": "高地山城都市",
+        "visual_elements": [
+          "stepped hillside streets with brick and stucco houses",
+          "corrugated or clay roofs clinging to slopes",
+          "towering mountain peaks in background",
+          "crisp high-altitude light"
+        ],
+        "art_prompt_en": "2.5D storybook background of a highland mountain city, colorful houses terraced along a steep hillside, cobblestone street, dramatic mountain peaks under crisp high-altitude light, gouache illustration."
+      },
+      {
+        "id": "env_highland_rural",
+        "climate_geo_tag": "highland",
+        "urban_rural": "rural",
+        "name_zh": "高地山區鄉村聚落",
+        "visual_elements": [
+          "stone or adobe cottages on terraced mountain slopes",
+          "highland pasture with stone enclosures",
+          "winding mountain trail",
+          "snow-dusted distant ridges"
+        ],
+        "art_prompt_en": "2.5D storybook background of a highland rural village, stone and adobe cottages nestled on terraced mountain slopes, high-altitude pasture, distant snow-capped peaks, gouache illustration."
+      }
+    ],
+    "time_of_day_presets": [
+      {
+        "id": "early_morning",
+        "name_zh": "清晨",
+        "css_filter": "brightness(0.88) saturate(0.92) sepia(0.15) hue-rotate(-8deg)",
+        "canvas_overlay_rgba": "rgba(255, 196, 160, 0.14)",
+        "visual_elements": [
+          "cool lavender-blue shadows",
+          "soft peach-pink horizon glow",
+          "morning dew haze"
+        ],
+        "art_prompt_en": "Early morning dawn lighting, soft cool lavender shadows mixed with gentle peach-rose sunrise glow, serene waking atmosphere."
+      },
+      {
+        "id": "morning",
+        "name_zh": "上午",
+        "css_filter": "brightness(1.02) saturate(1.05) contrast(1.02)",
+        "canvas_overlay_rgba": "rgba(255, 248, 225, 0.06)",
+        "visual_elements": [
+          "crisp diagonal sunlight",
+          "fresh sky blue",
+          "clear gentle shadows"
+        ],
+        "art_prompt_en": "Bright fresh morning daylight, crisp diagonal sunbeams, clean sky tones, energetic and clear."
+      },
+      {
+        "id": "noon",
+        "name_zh": "中午",
+        "css_filter": "brightness(1.08) saturate(1.08) contrast(1.05)",
+        "canvas_overlay_rgba": "rgba(255, 255, 240, 0.04)",
+        "visual_elements": [
+          "high overhead sun",
+          "short compact shadows",
+          "vibrant midday colors"
+        ],
+        "art_prompt_en": "Bright midday overhead sunlight, short crisp shadows directly beneath objects, vivid warm storybook colors."
+      },
+      {
+        "id": "afternoon",
+        "name_zh": "下午",
+        "css_filter": "brightness(0.98) saturate(1.06) sepia(0.12)",
+        "canvas_overlay_rgba": "rgba(255, 185, 95, 0.14)",
+        "visual_elements": [
+          "warm golden-hour slant",
+          "long soft amber shadows",
+          "gentle dusty sunbeams"
+        ],
+        "art_prompt_en": "Warm golden late-afternoon sunlight, long amber shadows stretching across the floor, cozy nostalgic glow."
+      },
+      {
+        "id": "evening",
+        "name_zh": "夜晚",
+        "css_filter": "brightness(0.62) saturate(0.85) hue-rotate(15deg) contrast(1.08)",
+        "canvas_overlay_rgba": "rgba(20, 32, 72, 0.42)",
+        "visual_elements": [
+          "deep indigo twilight outside windows",
+          "warm localized indoor lamp or hearth glow",
+          "soft starry sky"
+        ],
+        "art_prompt_en": "Evening nightfall lighting, deep indigo twilight outside, contrasting with warm localized indoor light from lamp, bulb, or hearth."
+      }
+    ]
+  },
+  "layer_2_tier_rooms_and_objects": {
+    "tier_1": {
+      "tier_id": "tier_1",
+      "name_zh": "級距一：極端貧困（日均 < $2.15 PPP）",
+      "ppp_range_usd_day": "< 2.15",
+      "monthly_equiv_usd": "< ~$65/month",
+      "room_skeleton": {
+        "walls": "Unplastered sun-dried mud brick, woven bamboo, or salvaged timber planks",
+        "floor": "Hard-packed swept earth or cracked unpolished cement",
+        "roof": "Thatched grass or single-layer corrugated metal sheeting",
+        "windows": "Small unglazed wooden shutter opening",
+        "art_prompt_en": "2.5D first-person cutaway interior of a modest Tier 1 rural or peri-urban single-room home, swept earth floor, textured mud-brick or woven bamboo walls, corrugated or thatch roof beams, open wooden shutter letting in warm light, clean and dignified storybook gouache."
+      },
+      "objects": {
+        "bed": {
+          "id": "t1_bed",
+          "category": "bed",
+          "name_zh": "草蓆與共用薄墊",
+          "dollar_street_grounding": "Thin woven grass or plastic mat unrolled on the floor, shared by siblings, with a folded cotton cloth or mosquito net in tropical areas.",
+          "encyclopedia_zh": "晚上全家把編織草蓆鋪在地上睡覺，早上起床再捲起來收好，這樣白天就有空地可以吃飯和活動。",
+          "hotspot_coords_hint": {
+            "x": 0.08,
+            "y": 0.56,
+            "w": 0.28,
+            "h": 0.24
+          },
+          "art_prompt_en": "Neatly rolled woven reed sleeping mat and thin folded cotton blanket resting against a mud-brick wall, soft mosquito net tied up above, 2.5D storybook style."
+        },
+        "wash_area": {
+          "id": "t1_wash_area",
+          "category": "wash_area",
+          "name_zh": "樹枝潔牙與水盆洗臉",
+          "dollar_street_grounding": "Traditional chewing stick (neem/miswak) or shared basic brush, plus a small plastic basin of fetched water for morning face-washing.",
+          "encyclopedia_zh": "家裡沒有自來水龍頭時，大家會用塑膠盆裝水洗臉，有時也會用天然小樹枝或炭粉來清潔牙齒。",
+          "hotspot_coords_hint": {
+            "x": 0.72,
+            "y": 0.58,
+            "w": 0.18,
+            "h": 0.2
+          },
+          "art_prompt_en": "Small plastic washbasin with a metal cup, natural neem chewing stick, and a small bar of soap on a low wooden stool, 2.5D storybook illustration."
+        },
+        "stove_table": {
+          "id": "t1_stove_table",
+          "category": "stove_table",
+          "name_zh": "三石柴火灶",
+          "dollar_street_grounding": "Three-stone open hearth or simple clay biomass stove burning collected firewood or charcoal, with a single blackened aluminum pot.",
+          "encyclopedia_zh": "用三塊石頭架起鍋子，撿拾乾樹枝生火煮飯。生火需要花不少時間，煙也常常飄滿整個屋子。",
+          "hotspot_coords_hint": {
+            "x": 0.38,
+            "y": 0.58,
+            "w": 0.24,
+            "h": 0.24
+          },
+          "art_prompt_en": "Traditional three-stone clay cooking hearth with glowing embers, neatly stacked firewood bundle beside it, and a well-used aluminum cooking pot, 2.5D storybook style."
+        },
+        "water_source": {
+          "id": "t1_water_source",
+          "category": "water_source",
+          "name_zh": "黃色儲水桶",
+          "dollar_street_grounding": "20-liter yellow or blue plastic jerrycan carried from a community well, river, or shared pump.",
+          "encyclopedia_zh": "每天要走一段路去公用井邊提水，裝滿大水桶再扛回家，所以每一滴飲用水都要珍惜使用。",
+          "hotspot_coords_hint": {
+            "x": 0.62,
+            "y": 0.52,
+            "w": 0.12,
+            "h": 0.22
+          },
+          "art_prompt_en": "Sturdy 20-liter yellow plastic water jerrycan with a ladle resting beside a clay water storage jar in the corner, 2.5D storybook illustration."
+        },
+        "lighting": {
+          "id": "t1_lighting",
+          "category": "lighting",
+          "name_zh": "煤油燈與小蠟燭",
+          "dollar_street_grounding": "No grid electricity; a small tin kerosene lamp, candle, or basic solar-charged hand lantern provides evening light.",
+          "encyclopedia_zh": "家裡還沒有牽電力電線，太陽下山後只能點起小小的煤油燈或蠟燭，在溫暖微弱的燈光下寫功課。",
+          "hotspot_coords_hint": {
+            "x": 0.48,
+            "y": 0.42,
+            "w": 0.1,
+            "h": 0.14
+          },
+          "art_prompt_en": "Small glass-chimney kerosene oil lamp casting a warm golden pool of light on a low wooden crate, 2.5D storybook style."
+        },
+        "school_or_work_gear": {
+          "id": "t1_school_or_work_gear",
+          "category": "school_or_work_gear",
+          "name_zh": "手提布袋與單本筆記",
+          "dollar_street_grounding": "Reused woven flour sack or thin cloth bag holding one shared exercise book and a stubby pencil.",
+          "encyclopedia_zh": "用洗淨的舊布袋或塑膠袋當作書包，裡面小心放著唯一一本筆記本和短鉛筆，上學時都非常珍惜。",
+          "hotspot_coords_hint": {
+            "x": 0.2,
+            "y": 0.45,
+            "w": 0.14,
+            "h": 0.16
+          },
+          "art_prompt_en": "Simple sewn cloth satchel hanging on a wall peg with one worn exercise notebook and a short wooden pencil peeking out, 2.5D storybook illustration."
+        },
+        "toys": {
+          "id": "t1_toys",
+          "category": "toys",
+          "name_zh": "塑膠袋綁成的足球",
+          "dollar_street_grounding": "Handmade ball crafted from tightly wrapped plastic bags and twine, or a wire-and-bottle-cap push toy.",
+          "encyclopedia_zh": "雖然沒有買來的玩具，小朋友會把舊塑膠袋和麻繩緊緊綁成足球，一樣能在空地上踢得超開心！",
+          "hotspot_coords_hint": {
+            "x": 0.8,
+            "y": 0.72,
+            "w": 0.12,
+            "h": 0.14
+          },
+          "art_prompt_en": "Resourceful handmade soccer ball tightly wrapped from colorful recycled plastic bags and twine resting on the floor, 2.5D storybook style."
+        }
+      }
+    },
+    "tier_2": {
+      "tier_id": "tier_2",
+      "name_zh": "級距二：低收入（日均 $2.15–$6.85 PPP）",
+      "ppp_range_usd_day": "2.15 - 6.85",
+      "monthly_equiv_usd": "~$65 - $205/month",
+      "room_skeleton": {
+        "walls": "Painted concrete blocks or plastered brick with occasional cheerful calendar",
+        "floor": "Smooth poured concrete or simple patterned vinyl linoleum mat",
+        "roof": "Corrugated metal or asbestos-free fiber sheets with wooden rafters",
+        "windows": "Metal-barred window with thin cotton curtain",
+        "art_prompt_en": "2.5D first-person cutaway interior of a Tier 2 working-class home, painted concrete block walls, smooth cement floor with a colorful woven plastic mat, curtained window, warm lived-in storybook gouache."
+      },
+      "objects": {
+        "bed": {
+          "id": "t2_bed",
+          "category": "bed",
+          "name_zh": "簡易木架海綿床",
+          "dollar_street_grounding": "Simple wooden or metal bed frame with a thin foam mattress, patterned sheets, often shared by two children.",
+          "encyclopedia_zh": "有了離地的木頭床架和柔軟海綿墊，再鋪上彩色花布床單，兄弟姊妹一起睡在上面感覺溫暖又安穩。",
+          "hotspot_coords_hint": {
+            "x": 0.08,
+            "y": 0.52,
+            "w": 0.3,
+            "h": 0.26
+          },
+          "art_prompt_en": "Simple wooden bed frame with a thin foam mattress, colorful patterned cotton sheet, and two pillows against a painted wall, 2.5D storybook style."
+        },
+        "wash_area": {
+          "id": "t2_wash_area",
+          "category": "wash_area",
+          "name_zh": "塑膠牙刷與水瓢",
+          "dollar_street_grounding": "Standard plastic nylon-bristle toothbrushes in a plastic cup, shared toothpaste tube, and a bucket with dipper.",
+          "encyclopedia_zh": "全家的彩色塑膠牙刷都插在同一個杯子裡，旁邊放著牙膏和水瓢，每天早上大家排隊刷牙洗臉。",
+          "hotspot_coords_hint": {
+            "x": 0.72,
+            "y": 0.54,
+            "w": 0.18,
+            "h": 0.22
+          },
+          "art_prompt_en": "Plastic cup holding colorful nylon toothbrushes and a squeezed toothpaste tube beside a large water bucket with a plastic dipper, 2.5D storybook illustration."
+        },
+        "stove_table": {
+          "id": "t2_stove_table",
+          "category": "stove_table",
+          "name_zh": "單口瓦斯爐與矮桌",
+          "dollar_street_grounding": "Single- or two-burner portable gas stove connected to a small blue/red LPG cylinder, beside a low folding dining table.",
+          "encyclopedia_zh": "用小瓦斯桶接上單口瓦斯爐煮飯，比燒木柴快很多也乾淨許多，家人會圍著矮桌一起吃飯。",
+          "hotspot_coords_hint": {
+            "x": 0.38,
+            "y": 0.55,
+            "w": 0.26,
+            "h": 0.25
+          },
+          "art_prompt_en": "Compact two-burner gas cooktop connected by hose to a small LPG gas cylinder on a tiled counter, next to a low plastic dining table, 2.5D storybook style."
+        },
+        "water_source": {
+          "id": "t2_water_source",
+          "category": "water_source",
+          "name_zh": "有蓋儲水大桶",
+          "dollar_street_grounding": "Large covered plastic drum or ceramic filter pot filled from a nearby outdoor tap or neighborhood standpipe.",
+          "encyclopedia_zh": "屋外巷口附近有公用自來水龍頭，提回來的水會倒進有蓋的大塑膠水桶或陶土濾水器裡保存。",
+          "hotspot_coords_hint": {
+            "x": 0.64,
+            "y": 0.48,
+            "w": 0.12,
+            "h": 0.24
+          },
+          "art_prompt_en": "Large blue covered plastic water storage drum with a ceramic water filter pot on top, clean ladle hanging nearby, 2.5D storybook illustration."
+        },
+        "lighting": {
+          "id": "t2_lighting",
+          "category": "lighting",
+          "name_zh": "懸掛式省電燈泡",
+          "dollar_street_grounding": "Single bare CFL or LED bulb hanging from a ceiling wire, sometimes flickering during evening load-shedding, plus a shared basic phone charger.",
+          "encyclopedia_zh": "天花板垂下一顆明亮的省電燈泡，雖然偶爾會停電，但晚上已經能清楚看書和幫手機充電。",
+          "hotspot_coords_hint": {
+            "x": 0.48,
+            "y": 0.18,
+            "w": 0.1,
+            "h": 0.14
+          },
+          "art_prompt_en": "Single warm-white LED bulb hanging from a ceiling cord, illuminating the room evenly with a wall outlet charging a basic keypad phone, 2.5D storybook style."
+        },
+        "school_or_work_gear": {
+          "id": "t2_school_or_work_gear",
+          "category": "school_or_work_gear",
+          "name_zh": "尼龍後背書包",
+          "dollar_street_grounding": "Inexpensive zippered nylon backpack with a few subject notebooks, ballpoint pens, and a folded school uniform.",
+          "encyclopedia_zh": "背著有拉鍊的尼龍書包去上學，裡面裝著幾本作業簿、原子筆，還有摺得整齊的學校制服。",
+          "hotspot_coords_hint": {
+            "x": 0.22,
+            "y": 0.42,
+            "w": 0.15,
+            "h": 0.18
+          },
+          "art_prompt_en": "Well-used blue nylon zippered backpack leaning against a plastic chair, neatly folded school shirt beside it, 2.5D storybook illustration."
+        },
+        "toys": {
+          "id": "t2_toys",
+          "category": "toys",
+          "name_zh": "二手塑膠車與橡膠球",
+          "dollar_street_grounding": "A few mass-produced plastic toy cars, a rubber ball, or a well-loved doll shared among siblings.",
+          "encyclopedia_zh": "家裡有幾台彩色塑膠小汽車和一顆橡膠球，雖然數量不多，卻是下課後和朋友最棒的寶貝。",
+          "hotspot_coords_hint": {
+            "x": 0.82,
+            "y": 0.7,
+            "w": 0.14,
+            "h": 0.14
+          },
+          "art_prompt_en": "Brightly colored plastic toy truck and a scuffed rubber bouncy ball sitting beside a woven mat, 2.5D storybook style."
+        }
+      }
+    },
+    "tier_3": {
+      "tier_id": "tier_3",
+      "name_zh": "級距三：中等收入（日均 $6.85–$32.00 PPP）",
+      "ppp_range_usd_day": "6.85 - 32.00",
+      "monthly_equiv_usd": "~$205 - $960/month",
+      "room_skeleton": {
+        "walls": "Smooth painted plaster walls with framed family photos and bookshelves",
+        "floor": "Ceramic floor tiles or laminated wood flooring with a woven rug",
+        "roof": "Finished flat plaster ceiling with ceiling fan or recessed light",
+        "windows": "Glass sliding or casement windows with printed curtains",
+        "art_prompt_en": "2.5D first-person cutaway interior of a cozy Tier 3 middle-income home, tiled floor with rug, smooth pastel painted walls, glass window with curtains, tidy furniture, warm storybook gouache."
+      },
+      "objects": {
+        "bed": {
+          "id": "t3_bed",
+          "category": "bed",
+          "name_zh": "獨立單人床與書桌",
+          "dollar_street_grounding": "Dedicated child's wooden or metal bed with thick spring/foam mattress, duvet, and a small study desk nearby.",
+          "encyclopedia_zh": "終於擁有屬於自己的單人床和柔軟棉被，床邊還擺了一張小木書桌，放學後可以安靜地寫作業。",
+          "hotspot_coords_hint": {
+            "x": 0.08,
+            "y": 0.48,
+            "w": 0.3,
+            "h": 0.28
+          },
+          "art_prompt_en": "Cozy single wooden bed with thick mattress, quilted duvet, and plush pillow next to a small study desk, 2.5D storybook style."
+        },
+        "wash_area": {
+          "id": "t3_wash_area",
+          "category": "wash_area",
+          "name_zh": "室內磁磚洗手台",
+          "dollar_street_grounding": "Indoor tiled sink with running tap water, mirror, individual toothbrushes, soap dispenser, and cotton towels.",
+          "encyclopedia_zh": "室內浴室有磁磚洗手台和鏡子，轉開水龍頭就有乾淨的自來水，每個人都有自己的牙刷和毛巾。",
+          "hotspot_coords_hint": {
+            "x": 0.72,
+            "y": 0.48,
+            "w": 0.2,
+            "h": 0.24
+          },
+          "art_prompt_en": "Clean ceramic bathroom sink with chrome faucet, mirror above, individual colorful toothbrushes in a holder, and folded cotton towels, 2.5D storybook illustration."
+        },
+        "stove_table": {
+          "id": "t3_stove_table",
+          "category": "stove_table",
+          "name_zh": "四口瓦斯爐與冰箱",
+          "dollar_street_grounding": "Multi-burner gas or electric stove with oven, medium refrigerator, rice cooker/kettle, and four-chair dining table.",
+          "encyclopedia_zh": "廚房裡有四口瓦斯爐、電鍋和冰箱，食材可以冰起來保鮮，全家人每天坐在餐桌旁一起吃飯。",
+          "hotspot_coords_hint": {
+            "x": 0.38,
+            "y": 0.5,
+            "w": 0.28,
+            "h": 0.28
+          },
+          "art_prompt_en": "Modern practical kitchen counter with a four-burner gas stove, humming refrigerator, electric kettle, and a wooden dining table with chairs, 2.5D storybook style."
+        },
+        "water_source": {
+          "id": "t3_water_source",
+          "category": "water_source",
+          "name_zh": "室內過濾水龍頭",
+          "dollar_street_grounding": "Indoor piped running water with a countertop pitcher filter or boiled-water kettle for safe drinking.",
+          "encyclopedia_zh": "家裡浴室和廚房都有自來水管線，水龍頭的水經過濾水壺或煮沸後，隨時都能喝到乾淨的水。",
+          "hotspot_coords_hint": {
+            "x": 0.62,
+            "y": 0.45,
+            "w": 0.12,
+            "h": 0.18
+          },
+          "art_prompt_en": "Kitchen sink faucet filling a clear plastic water-filter pitcher beside neat drinking glasses, 2.5D storybook illustration."
+        },
+        "lighting": {
+          "id": "t3_lighting",
+          "category": "lighting",
+          "name_zh": "吸頂燈與桌邊檯燈",
+          "dollar_street_grounding": "Reliable grid electricity with ceiling light fixtures, ceiling fan, and an adjustable desk lamp for homework.",
+          "encyclopedia_zh": "天花板裝有明亮的吸頂燈，書桌上還有專屬的護眼小檯燈，晚上不管看書或畫畫都非常清楚。",
+          "hotspot_coords_hint": {
+            "x": 0.48,
+            "y": 0.14,
+            "w": 0.14,
+            "h": 0.14
+          },
+          "art_prompt_en": "Warm ceiling light fixture and a cheerful yellow articulated desk lamp glowing on a wooden study table, 2.5D storybook style."
+        },
+        "school_or_work_gear": {
+          "id": "t3_school_or_work_gear",
+          "category": "school_or_work_gear",
+          "name_zh": "分層書包與文具組",
+          "dollar_street_grounding": "Multi-compartment padded school backpack with textbooks, geometry ruler set, colored pencils, and a shared family tablet.",
+          "encyclopedia_zh": "多夾層的減壓書包裡裝滿各科課本、鉛筆盒和彩色筆，有時還能用家裡的平板電腦查資料。",
+          "hotspot_coords_hint": {
+            "x": 0.22,
+            "y": 0.4,
+            "w": 0.16,
+            "h": 0.18
+          },
+          "art_prompt_en": "Sturdy padded school backpack beside a neat stack of textbooks, zippered pencil case, and a shared tablet on the desk, 2.5D storybook illustration."
+        },
+        "toys": {
+          "id": "t3_toys",
+          "category": "toys",
+          "name_zh": "積木盒、桌遊與腳踏車",
+          "dollar_street_grounding": "Boxed building blocks, board games, a leather soccer ball, and a bicycle parked by the entrance.",
+          "encyclopedia_zh": "書架上放著拼圖、積木盒和桌遊，門外還停著自己的腳踏車，假日可以騎去公園找朋友玩。",
+          "hotspot_coords_hint": {
+            "x": 0.82,
+            "y": 0.66,
+            "w": 0.14,
+            "h": 0.18
+          },
+          "art_prompt_en": "Open plastic bin of colorful building bricks, a board game box, and a kids' bicycle helmet resting on a shelf, 2.5D storybook style."
+        }
+      }
+    },
+    "tier_4": {
+      "tier_id": "tier_4",
+      "name_zh": "級距四：高收入（日均 > $32.00 PPP）",
+      "ppp_range_usd_day": "> 32.00",
+      "monthly_equiv_usd": "> ~$960/month",
+      "room_skeleton": {
+        "walls": "Smooth finished drywall with framed art prints, floating shelves, and warm wood accents",
+        "floor": "Polished hardwood flooring with plush woven area rug",
+        "roof": "Recessed ceiling lights with climate-control vents",
+        "windows": "Large double-glazed floor-to-ceiling or wide bay windows",
+        "art_prompt_en": "2.5D first-person cutaway interior of a bright Tier 4 high-income modern home, polished oak floor with soft rug, wide double-glazed windows, minimalist built-in shelves, warm storybook gouache."
+      },
+      "objects": {
+        "bed": {
+          "id": "t4_bed",
+          "category": "bed",
+          "name_zh": "兒童獨立套房大床",
+          "dollar_street_grounding": "Private bedroom with plush upholstered headboard, thick orthopedic mattress, fluffy duvet, and themed wall decor.",
+          "encyclopedia_zh": "住在寬敞的個人房間裡，有柔軟舒適的彈簧大床和厚棉被，牆上還貼著自己喜歡的宇宙海報。",
+          "hotspot_coords_hint": {
+            "x": 0.08,
+            "y": 0.46,
+            "w": 0.3,
+            "h": 0.28
+          },
+          "art_prompt_en": "Spacious child's bedroom corner with plush upholstered bed, fluffy duvet, decorative cushions, and framed planet posters on the wall, 2.5D storybook style."
+        },
+        "wash_area": {
+          "id": "t4_wash_area",
+          "category": "wash_area",
+          "name_zh": "電動牙刷與冷熱水浴室",
+          "dollar_street_grounding": "Private modern bathroom with hot/cold mixer tap, electric toothbrush on charging dock, and fluffy bath towels.",
+          "encyclopedia_zh": "現代化的浴室裡冷熱水隨時切換，洗手台上放著電動牙刷和洗臉慕斯，洗完澡還有蓬鬆大浴巾。",
+          "hotspot_coords_hint": {
+            "x": 0.72,
+            "y": 0.46,
+            "w": 0.2,
+            "h": 0.26
+          },
+          "art_prompt_en": "Modern marble-topped vanity sink with hot/cold mixer faucet, electric toothbrush on charging stand, and plush rolled towels, 2.5D storybook illustration."
+        },
+        "stove_table": {
+          "id": "t4_stove_table",
+          "category": "stove_table",
+          "name_zh": "感應爐、烤箱與洗碗機",
+          "dollar_street_grounding": "Built-in induction cooktop, range hood, convection oven, dishwasher, double-door fridge, and kitchen island.",
+          "encyclopedia_zh": "開放式廚房裝有平面的電磁感應爐、大烤箱和自動洗碗機，雙門大冰箱裡裝滿各種新鮮食物。",
+          "hotspot_coords_hint": {
+            "x": 0.38,
+            "y": 0.48,
+            "w": 0.28,
+            "h": 0.28
+          },
+          "art_prompt_en": "Sleek modern kitchen with flat glass induction cooktop, stainless range hood, built-in oven, and bright kitchen island with barstools, 2.5D storybook style."
+        },
+        "water_source": {
+          "id": "t4_water_source",
+          "category": "water_source",
+          "name_zh": "冷熱飲水與淨水器",
+          "dollar_street_grounding": "Under-sink RO filtration tap and refrigerator ice/water dispenser providing instant filtered cold or hot water.",
+          "encyclopedia_zh": "只要打開淨水器專用龍頭或冰箱門上的飲水機，不用煮沸就能直接裝到冰涼又安心的過濾水。",
+          "hotspot_coords_hint": {
+            "x": 0.62,
+            "y": 0.44,
+            "w": 0.12,
+            "h": 0.2
+          },
+          "art_prompt_en": "Sleek double-door refrigerator with built-in filtered water and ice dispenser beside a stainless steel filtered kitchen tap, 2.5D storybook illustration."
+        },
+        "lighting": {
+          "id": "t4_lighting",
+          "category": "lighting",
+          "name_zh": "智慧調光崁燈與閱讀燈",
+          "dollar_street_grounding": "Multi-zone warm LED recessed lighting, smart dimmer switch, and ergonomic LED study lamp.",
+          "encyclopedia_zh": "屋裡有多組可以調整亮度的智慧嵌燈，書桌旁還有設計精巧的閱讀燈，隨時保持最舒服的光線。",
+          "hotspot_coords_hint": {
+            "x": 0.48,
+            "y": 0.12,
+            "w": 0.16,
+            "h": 0.14
+          },
+          "art_prompt_en": "Soft warm recessed ceiling spotlights paired with a sleek minimalist LED desk lamp and wall dimmer panel, 2.5D storybook style."
+        },
+        "school_or_work_gear": {
+          "id": "t4_school_or_work_gear",
+          "category": "school_or_work_gear",
+          "name_zh": "個人筆電與人體工學書包",
+          "dollar_street_grounding": "Ergonomic branded backpack with personal laptop/tablet, noise-canceling headphones, and full art/science kit.",
+          "encyclopedia_zh": "人體工學書包裡有個人筆記型電腦、全套繪畫文具和課外讀物，寫作業或線上學習都很方便。",
+          "hotspot_coords_hint": {
+            "x": 0.22,
+            "y": 0.38,
+            "w": 0.16,
+            "h": 0.2
+          },
+          "art_prompt_en": "Ergonomic padded backpack beside an open laptop, wireless headphones, and organized stationery caddy on a clean desk, 2.5D storybook illustration."
+        },
+        "toys": {
+          "id": "t4_toys",
+          "category": "toys",
+          "name_zh": "遊戲主機、樂高與運動器材",
+          "dollar_street_grounding": "Dedicated play corner with handheld/TV game console, detailed LEGO sets, musical instrument, and sports gear.",
+          "encyclopedia_zh": "個人房間角落擺滿精密積木組、電動遊戲機和直排輪等運動器材，還有專屬的故事繪本與玩具櫃。",
+          "hotspot_coords_hint": {
+            "x": 0.82,
+            "y": 0.64,
+            "w": 0.14,
+            "h": 0.2
+          },
+          "art_prompt_en": "Neat toy shelf displaying a detailed brick castle model, handheld game controller, acoustic guitar, and skateboard, 2.5D storybook style."
+        }
+      }
+    }
+  },
+  "layer_3_cultural_overlays": {
+    "dishes": [
+      {
+        "id": "dish_halal_pilaf_flatbread",
+        "category": "dish",
+        "name_zh": "清真香料飯與烤餅",
+        "trigger_tags": {
+          "religions": [
+            "muslim"
+          ],
+          "sub_regions": [
+            "Western Asia",
+            "Northern Africa",
+            "Central Asia",
+            "South-Eastern Asia",
+            "Southern Asia"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.16,
+          "h": 0.12
+        },
+        "encyclopedia_zh": "遵守清真飲食規範，餐桌上常見香氣十足的燉肉香料飯、烤餅與鷹嘴豆泥，絕對不會出現豬肉料理。",
+        "art_prompt_en": "Warm ceramic platter of fragrant spiced lamb or chicken rice pilaf with golden flatbread, roasted vegetables, and dates, 2.5D storybook food illustration."
+      },
+      {
+        "id": "dish_hindu_veg_thali",
+        "category": "dish",
+        "name_zh": "印度教素食塔利餐盤",
+        "trigger_tags": {
+          "religions": [
+            "hindu"
+          ],
+          "sub_regions": [
+            "Southern Asia"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.16,
+          "h": 0.12
+        },
+        "encyclopedia_zh": "許多印度教家庭吃素食，不鏽鋼圓盤裡盛著扁豆咖哩、優格、白飯和烤餅，色彩繽紛又營養均衡。",
+        "art_prompt_en": "Polished stainless steel thali plate holding small bowls of golden dal lentils, vegetable curry, yogurt raita, steamed rice, and warm chapati flatbread, 2.5D storybook illustration."
+      },
+      {
+        "id": "dish_buddhist_veg_rice_soup",
+        "category": "dish",
+        "name_zh": "清淡米飯與季節蔬食",
+        "trigger_tags": {
+          "religions": [
+            "buddhist"
+          ],
+          "sub_regions": [
+            "Eastern Asia",
+            "South-Eastern Asia"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.16,
+          "h": 0.12
+        },
+        "encyclopedia_zh": "熱騰騰的白米飯搭配豆腐、青菜與熱湯，部分虔誠的佛教家庭也會在初一、十五吃全素表達敬意。",
+        "art_prompt_en": "Steaming bowl of white rice alongside braised tofu, stir-fried greens, and clear vegetable soup with wooden chopsticks, 2.5D storybook illustration."
+      },
+      {
+        "id": "dish_east_asian_breakfast",
+        "category": "dish",
+        "name_zh": "東亞熱粥、豆漿與包子",
+        "trigger_tags": {
+          "sub_regions": [
+            "Eastern Asia"
+          ],
+          "religions": [
+            "unaffiliated",
+            "buddhist",
+            "christian",
+            "other"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.16,
+          "h": 0.12
+        },
+        "encyclopedia_zh": "早上常常吃熱呼呼的稀飯配小菜，或是買一杯熱豆漿配蒸包子、飯糰，暖胃又有精神去上學。",
+        "art_prompt_en": "Ceramic bowl of warm rice congee with pickled vegetables, steamed bun on a small plate, and a mug of warm soy milk, 2.5D storybook illustration."
+      },
+      {
+        "id": "dish_latam_maize_beans",
+        "category": "dish",
+        "name_zh": "拉美玉米餅與黑豆飯",
+        "trigger_tags": {
+          "sub_regions": [
+            "Central America",
+            "South America",
+            "Caribbean"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.16,
+          "h": 0.12
+        },
+        "encyclopedia_zh": "金黃色的玉米餅、燉煮黑豆、米飯和煎芭蕉是餐桌主角，提供滿滿的能量迎接一整天的活動。",
+        "art_prompt_en": "Plate of warm corn tortillas, simmered black beans, white rice, fresh avocado slices, and golden fried plantains, 2.5D storybook illustration."
+      },
+      {
+        "id": "dish_africa_porridge_stew",
+        "category": "dish",
+        "name_zh": "非洲玉米糊與番茄燉菜",
+        "trigger_tags": {
+          "sub_regions": [
+            "Eastern Africa",
+            "Western Africa",
+            "Middle Africa",
+            "Southern Africa"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.16,
+          "h": 0.12
+        },
+        "encyclopedia_zh": "用白玉米粉煮成香濃紮實的玉米糊，沾著番茄洋蔥燉葉菜或豆類一起吃，是非洲家庭溫暖的家常味。",
+        "art_prompt_en": "Enamel bowl of smooth white maize porridge (ugali/fufu) beside a rich tomato and leafy-green stew, 2.5D storybook illustration."
+      },
+      {
+        "id": "dish_euro_bread_dairy",
+        "category": "dish",
+        "name_zh": "歐美雜糧麵包與乳酪",
+        "trigger_tags": {
+          "sub_regions": [
+            "Northern Europe",
+            "Western Europe",
+            "Southern Europe",
+            "Eastern Europe",
+            "Northern America",
+            "Australia/New Zealand"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.16,
+          "h": 0.12
+        },
+        "encyclopedia_zh": "早餐桌上擺著切片雜糧麵包、起司、果醬和牛奶燕麥片，搭配一顆新鮮蘋果就可以快速出門上學。",
+        "art_prompt_en": "Wooden board with sliced whole-grain bread, cheese, fruit jam, a bowl of oat cereal with milk, and a fresh red apple, 2.5D storybook illustration."
+      }
+    ],
+    "wall_decor": [
+      {
+        "id": "decor_islamic_calligraphy",
+        "category": "wall_decor",
+        "name_zh": "伊斯蘭幾何與阿拉伯書法",
+        "trigger_tags": {
+          "religions": [
+            "muslim"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.5,
+          "y": 0.24,
+          "w": 0.14,
+          "h": 0.14
+        },
+        "encyclopedia_zh": "牆上掛著精緻的幾何圖騰與阿拉伯文書法掛畫，搭配新月圖案的裝飾，為家裡帶來平靜祝福。",
+        "art_prompt_en": "Framed geometric star pattern and graceful Arabic calligraphy wall art in warm gold and teal tones, 2.5D storybook style."
+      },
+      {
+        "id": "decor_hindu_marigold_toran",
+        "category": "wall_decor",
+        "name_zh": "萬壽菊門飾與吉祥圖騰",
+        "trigger_tags": {
+          "religions": [
+            "hindu"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.5,
+          "y": 0.24,
+          "w": 0.14,
+          "h": 0.14
+        },
+        "encyclopedia_zh": "家門口門框上掛著亮橘色的萬壽菊花串，小供桌上點著小油燈，象徵歡迎好運與保護全家平安。",
+        "art_prompt_en": "Bright orange marigold flower garland draped above a doorway and a small brass oil diya lamp on a wall shelf, 2.5D storybook style."
+      },
+      {
+        "id": "decor_buddhist_flags_lotus",
+        "category": "wall_decor",
+        "name_zh": "蓮花掛畫與祈福彩旗",
+        "trigger_tags": {
+          "religions": [
+            "buddhist"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.5,
+          "y": 0.24,
+          "w": 0.14,
+          "h": 0.14
+        },
+        "encyclopedia_zh": "客廳牆上掛著清雅的蓮花水墨畫或五色祈福小旗，提醒全家人時常保持善良、平靜與感恩的心。",
+        "art_prompt_en": "Serene framed lotus blossom painting and small five-colored prayer flags strung neatly along a high beam, 2.5D storybook style."
+      },
+      {
+        "id": "decor_christian_cross_photos",
+        "category": "wall_decor",
+        "name_zh": "木製十字架與全家福",
+        "trigger_tags": {
+          "religions": [
+            "christian"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.5,
+          "y": 0.24,
+          "w": 0.14,
+          "h": 0.14
+        },
+        "encyclopedia_zh": "牆上掛著簡樸的木頭十字架，旁邊貼滿家人的合照和節慶卡片，記錄著一家人一起度過的時光。",
+        "art_prompt_en": "Simple carved wooden wall cross hung beside framed family photographs and a colorful holiday greeting card, 2.5D storybook style."
+      },
+      {
+        "id": "decor_secular_world_map",
+        "category": "wall_decor",
+        "name_zh": "世界地圖與月曆海報",
+        "trigger_tags": {
+          "religions": [
+            "unaffiliated",
+            "other",
+            "jewish"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.5,
+          "y": 0.24,
+          "w": 0.14,
+          "h": 0.14
+        },
+        "encyclopedia_zh": "牆上貼著彩色的世界地圖、月曆和手繪功課表，上面圈出了考試日期和最期待的周末出遊。",
+        "art_prompt_en": "Colorful children's world map poster, wall calendar, and handwritten weekly school timetable pinned to the wall, 2.5D storybook style."
+      }
+    ],
+    "commute_transport": [
+      {
+        "id": "commute_dirt_footpath",
+        "category": "commute_transport",
+        "name_zh": "徒步走過鄉間小路",
+        "trigger_tags": {
+          "urban_rural": [
+            "rural"
+          ],
+          "tiers": [
+            "tier_1",
+            "tier_2"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.14,
+          "y": 0.68,
+          "w": 0.14,
+          "h": 0.14
+        },
+        "encyclopedia_zh": "每天清晨穿過田邊小路走三十分鐘去上學，沿途會和鄰居小朋友會合，邊走邊聊天特別熱鬧。",
+        "art_prompt_en": "Pair of dusty canvas sneakers or sandals beside a small wooden walking stick by the doorway, 2.5D storybook illustration."
+      },
+      {
+        "id": "commute_bicycle",
+        "category": "commute_transport",
+        "name_zh": "通勤腳踏車",
+        "trigger_tags": {
+          "tiers": [
+            "tier_2",
+            "tier_3",
+            "tier_4"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.14,
+          "y": 0.64,
+          "w": 0.18,
+          "h": 0.18
+        },
+        "encyclopedia_zh": "騎著腳踏車迎著風去學校，車頭菜籃剛好可以放書包和水壺，既環保又能自己控制出發時間。",
+        "art_prompt_en": "Sturdy everyday bicycle with a front wire basket parked just inside the entryway, 2.5D storybook illustration."
+      },
+      {
+        "id": "commute_tuktuk_minibus",
+        "category": "commute_transport",
+        "name_zh": "嘟嘟車與社區小巴",
+        "trigger_tags": {
+          "urban_rural": [
+            "urban"
+          ],
+          "tiers": [
+            "tier_1",
+            "tier_2",
+            "tier_3"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.14,
+          "y": 0.64,
+          "w": 0.18,
+          "h": 0.18
+        },
+        "encyclopedia_zh": "在巷口搭上彩繪嘟嘟車或社區小巴士，車上擠滿穿制服的學生，大家一起穿過熱鬧的早市去學校。",
+        "art_prompt_en": "View through the open doorway of a colorful three-wheeled auto-rickshaw or neighborhood minibus waiting on the street, 2.5D storybook illustration."
+      },
+      {
+        "id": "commute_metro_schoolbus",
+        "category": "commute_transport",
+        "name_zh": "地鐵捷運與校車",
+        "trigger_tags": {
+          "urban_rural": [
+            "urban"
+          ],
+          "tiers": [
+            "tier_3",
+            "tier_4"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.14,
+          "y": 0.64,
+          "w": 0.16,
+          "h": 0.16
+        },
+        "encyclopedia_zh": "嗶一聲刷交通卡搭上準時的捷運或校車，車廂裡有冷氣和電子螢幕，很快就能抵達學校大門。",
+        "art_prompt_en": "Plastic smart transit card and key lanyard resting on an entryway tray, with a yellow school bus or metro sign visible through the window, 2.5D storybook illustration."
+      }
+    ],
+    "occupation_tools": [
+      {
+        "id": "occ_agriculture_tools",
+        "category": "occupation_tool",
+        "name_zh": "農用鋤頭與竹編背簍",
+        "trigger_tags": {
+          "occupations": [
+            "agriculture"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.84,
+          "y": 0.48,
+          "w": 0.12,
+          "h": 0.24
+        },
+        "encyclopedia_zh": "家門牆角靠著爸媽下田用的小鋤頭和竹編背簍，每到農忙收成季節，孩子放學後也會幫忙曬穀物。",
+        "art_prompt_en": "Wooden-handled garden hoe, woven bamboo harvest basket, and straw sun hat leaning neatly in the entryway corner, 2.5D storybook illustration."
+      },
+      {
+        "id": "occ_industry_tools",
+        "category": "occupation_tool",
+        "name_zh": "工地安全帽與縫紉機",
+        "trigger_tags": {
+          "occupations": [
+            "industry"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.84,
+          "y": 0.48,
+          "w": 0.12,
+          "h": 0.24
+        },
+        "encyclopedia_zh": "門邊放著爸爸的黃色工地安全帽，或是媽媽用來接單趕工的踏板縫紉機，雙手忙著打造生活物品。",
+        "art_prompt_en": "Yellow construction hard hat and metal lunchbox on a shelf next to a classic home sewing machine with colorful thread spools, 2.5D storybook illustration."
+      },
+      {
+        "id": "occ_services_tools",
+        "category": "occupation_tool",
+        "name_zh": "市集磅秤與工作筆電",
+        "trigger_tags": {
+          "occupations": [
+            "services"
+          ]
+        },
+        "hotspot_coords_hint": {
+          "x": 0.84,
+          "y": 0.48,
+          "w": 0.14,
+          "h": 0.22
+        },
+        "encyclopedia_zh": "可能是擺攤做生意的磅秤與零錢盒，也可能是辦公室用的筆記型電腦，爸媽靠著服務他人維持家計。",
+        "art_prompt_en": "Compact market spring scale and coin pouch alongside a tidy work notebook and headset on a side table, 2.5D storybook illustration."
+      }
+    ]
+  },
+  "layer_4_first_person_hands": {
+    "skin_tone_palettes": [
+      {
+        "id": "skin_fair_warm",
+        "name_zh": "淺暖膚色",
+        "hex_base": "#F5D0B5",
+        "hex_shadow": "#D9A78A",
+        "sub_regions_hint": [
+          "Northern Europe",
+          "Western Europe",
+          "Eastern Europe",
+          "Northern America",
+          "Australia/New Zealand"
+        ]
+      },
+      {
+        "id": "skin_light_olive",
+        "name_zh": "淺橄欖膚色",
+        "hex_base": "#E8BE96",
+        "hex_shadow": "#C6956B",
+        "sub_regions_hint": [
+          "Eastern Asia",
+          "Southern Europe",
+          "Central Asia",
+          "Western Asia"
+        ]
+      },
+      {
+        "id": "skin_golden_tan",
+        "name_zh": "小麥金黃膚色",
+        "hex_base": "#D29B6E",
+        "hex_shadow": "#A97349",
+        "sub_regions_hint": [
+          "South-Eastern Asia",
+          "Central America",
+          "South America",
+          "Northern Africa",
+          "Polynesia",
+          "Micronesia"
+        ]
+      },
+      {
+        "id": "skin_warm_brown",
+        "name_zh": "暖棕色膚色",
+        "hex_base": "#A86E44",
+        "hex_shadow": "#804E2B",
+        "sub_regions_hint": [
+          "Southern Asia",
+          "Caribbean",
+          "Melanesia",
+          "South America"
+        ]
+      },
+      {
+        "id": "skin_deep_umber",
+        "name_zh": "深邃棕黑膚色",
+        "hex_base": "#6F4329",
+        "hex_shadow": "#4B2B18",
+        "sub_regions_hint": [
+          "Eastern Africa",
+          "Western Africa",
+          "Middle Africa",
+          "Southern Africa",
+          "Caribbean"
+        ]
+      }
+    ],
+    "sleeve_variants": [
+      {
+        "id": "sleeve_cotton_tee",
+        "name_zh": "短袖棉質T恤",
+        "sex_hint": [
+          "male",
+          "female"
+        ],
+        "climate_hint": [
+          "tropical_wet",
+          "tropical_dry",
+          "arid",
+          "mediterranean"
+        ],
+        "tier_hint": [
+          "tier_1",
+          "tier_2",
+          "tier_3",
+          "tier_4"
+        ],
+        "art_prompt_en": "First-person foreground child's bare forearms with short cotton t-shirt sleeve cuffs at the bottom corners of the frame, 2.5D storybook illustration."
+      },
+      {
+        "id": "sleeve_uniform_shirt",
+        "name_zh": "校服襯衫袖口",
+        "sex_hint": [
+          "male",
+          "female"
+        ],
+        "climate_hint": [
+          "tropical_wet",
+          "tropical_dry",
+          "temperate",
+          "mediterranean",
+          "highland"
+        ],
+        "tier_hint": [
+          "tier_2",
+          "tier_3",
+          "tier_4"
+        ],
+        "art_prompt_en": "First-person foreground child's hands with crisp buttoned white or light-blue school uniform shirt cuffs, 2.5D storybook illustration."
+      },
+      {
+        "id": "sleeve_knit_sweater",
+        "name_zh": "溫暖針織毛衣袖",
+        "sex_hint": [
+          "male",
+          "female"
+        ],
+        "climate_hint": [
+          "temperate",
+          "continental_cold",
+          "highland"
+        ],
+        "tier_hint": [
+          "tier_1",
+          "tier_2",
+          "tier_3",
+          "tier_4"
+        ],
+        "art_prompt_en": "First-person foreground child's hands emerging from cozy ribbed knit sweater cuffs in warm autumn colors, 2.5D storybook illustration."
+      },
+      {
+        "id": "sleeve_traditional_tunic",
+        "name_zh": "傳統棉布長袖與手環",
+        "sex_hint": [
+          "female",
+          "male"
+        ],
+        "climate_hint": [
+          "tropical_dry",
+          "arid",
+          "highland"
+        ],
+        "tier_hint": [
+          "tier_1",
+          "tier_2",
+          "tier_3"
+        ],
+        "art_prompt_en": "First-person foreground child's hands with embroidered cotton tunic cuffs and a simple woven friendship bracelet on the wrist, 2.5D storybook illustration."
+      }
+    ],
+    "held_props": [
+      {
+        "id": "prop_pencil",
+        "name_zh": "木頭鉛筆",
+        "tier_hint": [
+          "tier_1",
+          "tier_2",
+          "tier_3",
+          "tier_4"
+        ],
+        "art_prompt_en": "First-person right hand holding a sharpened yellow wooden pencil ready to write or draw, warm storybook gouache."
+      },
+      {
+        "id": "prop_water_jug",
+        "name_zh": "提水壺",
+        "tier_hint": [
+          "tier_1",
+          "tier_2"
+        ],
+        "art_prompt_en": "First-person hands gripping the sturdy handle of a plastic or metal water jug, warm storybook gouache."
+      },
+      {
+        "id": "prop_lunchbox",
+        "name_zh": "午餐便當盒",
+        "tier_hint": [
+          "tier_2",
+          "tier_3",
+          "tier_4"
+        ],
+        "art_prompt_en": "First-person hands holding a colorful plastic or stainless-steel tiffin lunchbox, warm storybook gouache."
+      },
+      {
+        "id": "prop_smartphone",
+        "name_zh": "智慧型手機",
+        "tier_hint": [
+          "tier_3",
+          "tier_4"
+        ],
+        "art_prompt_en": "First-person hands holding a child-safe smartphone or small tablet showing a friendly map screen, warm storybook gouache."
+      },
+      {
+        "id": "prop_broom",
+        "name_zh": "竹掃把",
+        "tier_hint": [
+          "tier_1",
+          "tier_2",
+          "tier_3"
+        ],
+        "art_prompt_en": "First-person hands gripping the smooth wooden handle of a hand-bound straw or coconut-rib broom, warm storybook gouache."
+      },
+      {
+        "id": "prop_ball",
+        "name_zh": "遊戲球",
+        "tier_hint": [
+          "tier_1",
+          "tier_2",
+          "tier_3",
+          "tier_4"
+        ],
+        "art_prompt_en": "First-person hands cradling a well-loved soccer ball (or twine-wrapped ball in Tier 1), warm storybook gouache."
+      }
+    ]
+  }
+}
