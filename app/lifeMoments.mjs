@@ -357,7 +357,9 @@ export function getLifeBeatForSlot(character, slot, rawCtx, opts = {}) {
       ? sc.displacement_cause === "cross_border_refugee"
         ? "你在安置社區裡和同樣新來的夥伴一起出門，練習聽懂當地的路標與語言。"
         : "你在臨時安置區裡和鄰近的夥伴一起出門，慢慢記住每條巷子的路。"
-      : `今天你和${ctx.companion.label_zh}一起準備開始上午的活動。`;
+      : opts.blueprintSlot?.location === "home"
+        ? `今天你和${ctx.companion.label_zh}一起準備開始上午的活動。`
+        : "";
     const activityPart =
       schedule === "shift_school_morning"
         ? "早上你背起書包出門去上上午班了，路上還能看見其他穿著整齊的同學。"
@@ -403,16 +405,19 @@ export function getLifeBeatForSlot(character, slot, rawCtx, opts = {}) {
         text_zh: `中午放學了，你先回到家準備吃午飯。${noonPrayer}${labor ? "吃完後下午還得去幫忙工作。" : "吃完後下午還得幫忙分擔家務。"}`,
       };
     }
-    const isHomeNoon = opts.blueprintSlot?.location === "home";
-    const lunchPeer = isHomeNoon
-      ? ctx.companion.has_siblings
+    const loc = opts.blueprintSlot?.location ?? (inSchool ? "school" : "home");
+    let lunchPeer = "";
+    if (loc === "school") {
+      lunchPeer = "你在學校和同學一起吃午餐、聊著上午課堂上的趣事。";
+    } else if (loc === "workplace") {
+      lunchPeer = `你在「${workPlace}」旁趁午休短暫吃午飯、補充體力。`;
+    } else if (loc === "center") {
+      lunchPeer = "你在中心食堂安靜地吃午餐、稍作休息。";
+    } else {
+      lunchPeer = ctx.companion.has_siblings
         ? `你和${ctx.companion.label_zh}在家裡熱好簡單午飯，一邊休息一邊補充體力。`
-        : "你在家裡熱好簡單午飯，一邊休息一邊補充體力。"
-      : ctx.companion.has_siblings
-        ? `你正和${ctx.companion.label_zh}一起吃午餐、聊著今天遇見的小事。`
-        : inSchool
-          ? "你正和同學或朋友一邊吃午餐，一邊聊著今天的趣事。"
-          : "你安靜地享用午餐，一邊觀察周圍的動靜。";
+        : "你在家裡熱好簡單午飯，一邊休息一邊補充體力。";
+    }
     return {
       icon: "🍽️",
       title_zh: "中午的生活實景",

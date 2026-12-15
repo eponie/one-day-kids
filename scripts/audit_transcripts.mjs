@@ -147,6 +147,9 @@ for (let i = 0; i < TOTAL_RUNS; i++) {
     if (bpSlot.caregiver_presence === "absent" && /全家圍坐/.test(ev.narration_zh)) {
       errors.push(`[${seed}] caregiver absent but 全家圍坐 in ${ev.id}`);
     }
+    if ((bpSlot.location === "school" || bpSlot.location === "workplace") && /家裡的兄弟姊妹|在家裡熱好|在家裡吃/.test(lifeBeat.text_zh)) {
+      errors.push(`[${seed}] ${bpSlot.slot_id} (${bpSlot.location}) lifeBeat leaked home/siblings: ${lifeBeat.text_zh}`);
+    }
     if (dayBlueprint.flags.day_schedule === "detention_center") {
       const slotBlob = lines.slice(-6).join(" ");
       if (/媽媽回來|放學/.test(slotBlob)) {
